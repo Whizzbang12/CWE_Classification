@@ -1,0 +1,17 @@
+protocol,sets,shared_row_ids,shared_projects,shared_normalized_project_names,shared_commits,identical_normalized_codes,near_duplicate_pairs
+historical,train and val,0,0.0,1.0,0,0,99.0
+historical,train and test,0,0.0,2.0,0,0,7.0
+historical,val and test,0,0.0,0.0,0,0,0.0
+historical,train and strict external,0,,,0,0,
+controlled,train and val,0,0.0,0.0,0,0,0.0
+controlled,train and test,0,0.0,0.0,0,0,0.0
+controlled,val and test,0,0.0,0.0,0,0,0.0
+controlled,train and strict external,0,,,0,0,
+confirmation,train and val,0,0.0,0.0,0,0,0.0
+confirmation,train and test,0,0.0,0.0,0,0,0.0
+confirmation,val and test,0,0.0,0.0,0,0,0.0
+confirmation,train and strict external,0,,,0,0,
+single_label,train and val,0,0.0,0.0,0,0,0.0
+single_label,train and test,0,0.0,0.0,0,0,0.0
+single_label,val and test,0,0.0,0.0,0,0,0.0
+single_label,train and strict external,0,,,0,0,

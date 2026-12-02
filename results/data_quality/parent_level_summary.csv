@@ -1,0 +1,3 @@
+mapping,fine_classes,fine_classes_mapped,parent_classes,functions_mapped,functions_unmapped,functions_with_several_parents,rare_parent_classes_10_to_49,common_parent_classes,parent_classes_under_10_train,train_classes,val_classes,test_classes
+pillar,82,74,9,13861,1736,1534,1,8,0,9,9,9
+view_1003_class,82,65,32,12897,2700,1534,13,19,0,32,26,27

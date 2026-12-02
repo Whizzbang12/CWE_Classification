@@ -1,0 +1,4 @@
+dataset_a,dataset_b,identical_functions_with_labels,same_cwe_list,different_list_with_a_shared_cwe,no_shared_cwe_but_parent_or_child,unrelated
+diversevul,bigvul,3838,1735,2053,19,31
+diversevul,megavul,5123,3029,1882,45,167
+bigvul,megavul,2751,2294,204,81,172

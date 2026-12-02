@@ -1,0 +1,19 @@
+dataset,scope,level,functions,empty_functions,duplicate_groups,affected_functions,duplicate_pairs,removable_functions
+diversevul,all functions,raw,330492,15,0,0,0,0
+diversevul,all functions,whitespace,330492,15,3509,7094,3664,3585
+diversevul,all functions,normalized,330492,15,4390,8910,4793,4520
+diversevul,vulnerable functions,raw,18945,0,0,0,0,0
+diversevul,vulnerable functions,whitespace,18945,0,35,70,35,35
+diversevul,vulnerable functions,normalized,18945,0,44,88,44,44
+bigvul,all functions,raw,188636,0,0,0,0,0
+bigvul,all functions,whitespace,188636,0,2977,6058,3186,3081
+bigvul,all functions,normalized,188636,0,3150,6423,3398,3273
+bigvul,vulnerable functions,raw,10900,0,0,0,0,0
+bigvul,vulnerable functions,whitespace,10900,0,48,96,48,48
+bigvul,vulnerable functions,normalized,10900,0,74,148,74,74
+megavul,all functions,raw,353873,0,11136,23885,15253,12749
+megavul,all functions,whitespace,353873,0,13110,28531,18840,15421
+megavul,all functions,normalized,353873,0,13586,29544,19455,15958
+megavul,vulnerable functions,raw,17975,0,272,655,732,383
+megavul,vulnerable functions,whitespace,17975,0,284,700,793,416
+megavul,vulnerable functions,normalized,17975,0,290,713,801,423

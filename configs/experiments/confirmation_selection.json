@@ -1,0 +1,66 @@
+{
+  "variant": "ssllong",
+  "chosen": "2026-11-30 19:51:40",
+  "rule_fingerprint": "80d4ad7365af46d1",
+  "mean_validation_macro_f1_and_rare_f1": {
+    "sslclass": [
+      0.019601404802171988,
+      0.008786181077781622
+    ],
+    "ssllong": [
+      0.025798687210500236,
+      0.009699956427645214
+    ],
+    "sslpool": [
+      0.022925429540681604,
+      0.0044417338971471515
+    ]
+  },
+  "runs_used": {
+    "controlled-codebert-sslclass-f05-s0": "e147e6880eb15e92",
+    "controlled-codebert-sslclass-f05-s1": "ba84cbbd6b9a628e",
+    "controlled-codebert-sslclass-f05-s2": "cefc91378d070919",
+    "controlled-codebert-sslclass-f05-s3": "248f2426fd39c292",
+    "controlled-codebert-sslclass-f05-s4": "aa4dfa99d6508973",
+    "controlled-codebert-sslclass-f10-s0": "176dd926d392b6cb",
+    "controlled-codebert-sslclass-f10-s1": "76d27c1a5e80078c",
+    "controlled-codebert-sslclass-f10-s2": "c09c5973f6521413",
+    "controlled-codebert-sslclass-f10-s3": "c63a71725314fed8",
+    "controlled-codebert-sslclass-f10-s4": "0c82a9cd5d7452a8",
+    "controlled-codebert-sslclass-f25-s0": "c351670092f05f53",
+    "controlled-codebert-sslclass-f25-s1": "7f881f1916857266",
+    "controlled-codebert-sslclass-f25-s2": "e6e6a83d61f0f15c",
+    "controlled-codebert-sslclass-f25-s3": "8c0757dda9061401",
+    "controlled-codebert-sslclass-f25-s4": "dbd51a95b1a6baac",
+    "controlled-codebert-ssllong-f05-s0": "bc9d5853e6c3381b",
+    "controlled-codebert-ssllong-f05-s1": "cecb403ccd61fe82",
+    "controlled-codebert-ssllong-f05-s2": "85655fa2cc11f0ec",
+    "controlled-codebert-ssllong-f05-s3": "28d07c0b5dbe1dec",
+    "controlled-codebert-ssllong-f05-s4": "d06ae088180433d4",
+    "controlled-codebert-ssllong-f10-s0": "1ba4c20c27d3da8c",
+    "controlled-codebert-ssllong-f10-s1": "1e1ef0678727c961",
+    "controlled-codebert-ssllong-f10-s2": "a4d2e8a79059c066",
+    "controlled-codebert-ssllong-f10-s3": "2cb4ee697bc5c436",
+    "controlled-codebert-ssllong-f10-s4": "d1bd9209aeba2ee9",
+    "controlled-codebert-ssllong-f25-s0": "b3de84f34d0363cf",
+    "controlled-codebert-ssllong-f25-s1": "e513e8817bf3105e",
+    "controlled-codebert-ssllong-f25-s2": "96d251961e090e26",
+    "controlled-codebert-ssllong-f25-s3": "22e687978efae88b",
+    "controlled-codebert-ssllong-f25-s4": "96faa472d03c1b90",
+    "controlled-codebert-sslpool-f05-s0": "8f8e12a0492e873b",
+    "controlled-codebert-sslpool-f05-s1": "c169b6df45d56aab",
+    "controlled-codebert-sslpool-f05-s2": "72695781174c0974",
+    "controlled-codebert-sslpool-f05-s3": "289f475a4dfda26a",
+    "controlled-codebert-sslpool-f05-s4": "b6b09f02c496c416",
+    "controlled-codebert-sslpool-f10-s0": "1b86044aa0a6203d",
+    "controlled-codebert-sslpool-f10-s1": "bca28c6f3b5efb9c",
+    "controlled-codebert-sslpool-f10-s2": "00a97e0e9b11d6ab",
+    "controlled-codebert-sslpool-f10-s3": "19fbfe32857e6fca",
+    "controlled-codebert-sslpool-f10-s4": "569259534ea3983a",
+    "controlled-codebert-sslpool-f25-s0": "61e9454f63ccdb56",
+    "controlled-codebert-sslpool-f25-s1": "5fe8d23f7f515b0e",
+    "controlled-codebert-sslpool-f25-s2": "5c50a45204b967e4",
+    "controlled-codebert-sslpool-f25-s3": "bf9b8cc69e5c2d1a",
+    "controlled-codebert-sslpool-f25-s4": "99a6cffe1b02d820"
+  }
+}

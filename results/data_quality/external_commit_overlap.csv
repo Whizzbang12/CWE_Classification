@@ -1,0 +1,7 @@
+dataset,diversevul_split,shared_commits,external_functions_in_them_all_vulnerable,in_original_evaluation_set
+bigvul,train,1590,3313,263
+bigvul,val,119,319,43
+bigvul,test,255,441,104
+megavul,train,2888,5470,1365
+megavul,val,275,536,194
+megavul,test,754,1255,345

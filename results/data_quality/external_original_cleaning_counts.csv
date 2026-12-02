@@ -1,0 +1,11 @@
+dataset,step,functions
+bigvul,vulnerable rows,10900
+bigvul,with a valid CWE and code,8783
+bigvul,after removing copies inside the dataset,8737
+bigvul,after removing copies of DiverseVul functions,5064
+bigvul,after keeping the 82 classes,4975
+megavul,vulnerable rows,17975
+megavul,with a valid CWE and code,16458
+megavul,after removing copies inside the dataset,16078
+megavul,after removing copies of DiverseVul functions,10883
+megavul,after keeping the 82 classes,10394

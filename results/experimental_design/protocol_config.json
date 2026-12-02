@@ -1,0 +1,67 @@
+{
+  "dataset": {
+    "repository": "claudios/DiverseVul",
+    "revision": "98c294b3caaa94170e77282f1587ea20c3d59784"
+  },
+  "label_rule": "rarest CWE, frequencies over all labeled data (original rule)",
+  "original_split": {
+    "seed": 1060,
+    "project_shares": [
+      0.7,
+      0.15,
+      0.15
+    ]
+  },
+  "second_split": {
+    "seed": 2026,
+    "project_shares": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "chosen": "before any split or score with this seed existed; no other seed was tried",
+    "project_names": "names that differ only in case or signs are merged before shuffling (added after a first version showed one such project in train and test; same seed)",
+    "role": "robustness check on the same dataset, not an independent test dataset"
+  },
+  "classes": {
+    "min_train_functions": 10,
+    "rare_below": 50
+  },
+  "duplicates": {
+    "shingle_tokens": 5,
+    "reported_thresholds": [
+      0.8,
+      0.9,
+      0.95
+    ],
+    "filter_threshold": 0.8,
+    "min_tokens_for_near": 30,
+    "priority": [
+      "train",
+      "val",
+      "test"
+    ],
+    "exhaustive_check_queries": 2000,
+    "exhaustive_check_seed": 0
+  },
+  "label_budgets": {
+    "fractions": [
+      0.05,
+      0.1,
+      0.25
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "per_class": "max(1, int(fraction * count + 0.5))"
+  },
+  "validation_budget": {
+    "rule": "same fraction and seed as the training labels, per class at least 1",
+    "use": "checkpoint and setting selection only; identical for all compared methods",
+    "test_labels_for_selection": "never"
+  }
+}

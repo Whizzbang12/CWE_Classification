@@ -1,0 +1,19 @@
+level,scope,groups,pairs,affected_functions
+raw,within train,0,0,0
+raw,within val,0,0,0
+raw,within test,0,0,0
+raw,between train and val,0,0,0
+raw,between train and test,0,0,0
+raw,between val and test,0,0,0
+whitespace,within train,15,15,30
+whitespace,within val,0,0,0
+whitespace,within test,6,6,12
+whitespace,between train and val,0,0,0
+whitespace,between train and test,0,0,0
+whitespace,between val and test,0,0,0
+normalized,within train,20,20,40
+normalized,within val,3,3,6
+normalized,within test,7,7,14
+normalized,between train and val,0,0,0
+normalized,between train and test,0,0,0
+normalized,between val and test,0,0,0

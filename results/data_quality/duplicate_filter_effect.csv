@@ -1,0 +1,4 @@
+split,original,kept,classes_original,classes_kept,removed
+train,11484,11464,82,82,20
+val,1689,1617,55,54,72
+test,2424,2403,65,65,21

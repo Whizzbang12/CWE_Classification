@@ -1,0 +1,15 @@
+dataset,part,group,size,mean
+diversevul,train,common,10374,0.5369192211297474
+diversevul,train,rare,1110,0.5459459459459459
+diversevul,val,common,1553,0.634900193174501
+diversevul,test,common,2118,0.7063267233238905
+diversevul,val,rare,136,0.625
+diversevul,test,rare,306,0.7418300653594772
+bigvul,original,common,4678,0.4275331338178709
+bigvul,original,rare,297,0.41414141414141414
+megavul,original,common,9119,0.6213400592170194
+megavul,original,rare,1275,0.5827450980392157
+bigvul,strict,rare,207,0.3526570048309179
+bigvul,strict,common,3152,0.37468274111675126
+megavul,strict,common,4177,0.6025855877423989
+megavul,strict,rare,721,0.5866851595006934

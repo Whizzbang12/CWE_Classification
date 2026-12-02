@@ -1,0 +1,10 @@
+{
+  "config": {
+    "settings": "diagnosis.ipynb cell 15",
+    "max_iter": 1000,
+    "seed": 42
+  },
+  "finished": "2026-11-29 19:59:14",
+  "seconds": 152.9,
+  "iterations": 37
+}

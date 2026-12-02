@@ -1,0 +1,4 @@
+split in seed 1060,test,train,val
+test,16,74,22
+train,83,362,72
+val,12,81,17

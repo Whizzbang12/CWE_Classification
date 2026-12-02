@@ -1,0 +1,151 @@
+cwe,pillar,pillar_name,pillar_status,parents_in_view_1000,view_1003_class,view_1003_status,one_of_82_classes
+CWE-1021,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,2,CWE-610,child in view 1003,False
+CWE-113,CWE-707,Improper Neutralization,mapped,2,,not in view 1003,False
+CWE-116,CWE-707,Improper Neutralization,mapped,1,CWE-116,is a top entry of view 1003,False
+CWE-1187,,,deprecated,0,,not in view 1003,False
+CWE-119,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-119,is a top entry of view 1003,True
+CWE-120,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-119,child in view 1003,True
+CWE-121,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,2,,not in view 1003,False
+CWE-122,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,2,,not in view 1003,True
+CWE-125,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-119,child in view 1003,True
+CWE-126,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,2,,not in view 1003,False
+CWE-129,CWE-707,Improper Neutralization,mapped,1,CWE-20,child in view 1003,True
+CWE-131,CWE-682,Incorrect Calculation,mapped,1,CWE-682,child in view 1003,False
+CWE-134,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-668,child in view 1003,True
+CWE-16,,,"category, not a weakness",0,,not a weakness,False
+CWE-17,,,"category, not a weakness",0,,not a weakness,True
+CWE-18,,,"category, not a weakness",0,,not a weakness,True
+CWE-189,,,"category, not a weakness",0,,not a weakness,True
+CWE-19,,,"category, not a weakness",0,,not a weakness,True
+CWE-190,CWE-682,Incorrect Calculation,mapped,1,CWE-682,child in view 1003,True
+CWE-191,CWE-682,Incorrect Calculation,mapped,1,CWE-682,child in view 1003,True
+CWE-193,CWE-682,Incorrect Calculation,mapped,1,CWE-682,child in view 1003,True
+CWE-197,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,,not in view 1003,False
+CWE-20,CWE-707,Improper Neutralization,mapped,1,CWE-20,is a top entry of view 1003,True
+CWE-200,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-200,is a top entry of view 1003,True
+CWE-203,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-200,child in view 1003,True
+CWE-209,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,2,CWE-200,child in view 1003,False
+CWE-212,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-669,child in view 1003,False
+CWE-216,,,deprecated,0,,not in view 1003,False
+CWE-22,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-706,child in view 1003,True
+CWE-241,CWE-707,Improper Neutralization,mapped,1,,not in view 1003,True
+CWE-252,CWE-703,Improper Check or Handling of Exceptional Conditions,mapped,1,CWE-754,child in view 1003,True
+CWE-254,,,"category, not a weakness",0,,not a weakness,True
+CWE-255,,,"category, not a weakness",0,,not a weakness,False
+CWE-264,,,"category, not a weakness",0,,not a weakness,True
+CWE-266,CWE-284,Improper Access Control,mapped,1,,not in view 1003,False
+CWE-269,CWE-284,Improper Access Control,mapped,1,CWE-269,is a top entry of view 1003,True
+CWE-273,CWE-703,Improper Check or Handling of Exceptional Conditions,mapped,2,CWE-754,child in view 1003,False
+CWE-276,CWE-284,Improper Access Control,mapped,1,CWE-732,child in view 1003,True
+CWE-281,CWE-284,Improper Access Control,mapped,1,CWE-732,child in view 1003,False
+CWE-284,CWE-284,Improper Access Control,mapped,0,,not in view 1003,True
+CWE-285,CWE-284,Improper Access Control,mapped,1,,not in view 1003,True
+CWE-287,CWE-284,Improper Access Control,mapped,1,CWE-287,is a top entry of view 1003,True
+CWE-288,CWE-284,Improper Access Control,mapped,1,,not in view 1003,False
+CWE-290,CWE-284,Improper Access Control,mapped,1,CWE-287,child in view 1003,False
+CWE-294,CWE-284,Improper Access Control,mapped,1,CWE-287,child in view 1003,False
+CWE-295,CWE-284,Improper Access Control,mapped,1,CWE-287,child in view 1003,True
+CWE-297,CWE-284,Improper Access Control,mapped,2,,not in view 1003,False
+CWE-303,CWE-284,Improper Access Control,mapped,1,,not in view 1003,False
+CWE-307,CWE-284,Improper Access Control,mapped,2,CWE-287,child in view 1003,False
+CWE-310,,,"category, not a weakness",0,,not a weakness,True
+CWE-311,CWE-693,Protection Mechanism Failure,mapped,1,CWE-311,is a top entry of view 1003,False
+CWE-319,CWE-693,Protection Mechanism Failure,mapped,1,CWE-311,child in view 1003,True
+CWE-320,,,"category, not a weakness",0,,not a weakness,False
+CWE-323,CWE-693,Protection Mechanism Failure,mapped,1,,not in view 1003,True
+CWE-326,CWE-693,Protection Mechanism Failure,mapped,1,CWE-326,is a top entry of view 1003,False
+CWE-327,CWE-693,Protection Mechanism Failure,mapped,1,CWE-327,is a top entry of view 1003,True
+CWE-330,CWE-693,Protection Mechanism Failure,mapped,1,CWE-330,is a top entry of view 1003,True
+CWE-331,CWE-693,Protection Mechanism Failure,mapped,1,CWE-330,child in view 1003,False
+CWE-335,CWE-693,Protection Mechanism Failure,mapped,1,CWE-330,child in view 1003,False
+CWE-345,CWE-693,Protection Mechanism Failure,mapped,1,CWE-345,is a top entry of view 1003,False
+CWE-346,CWE-693,Protection Mechanism Failure,mapped,2,CWE-345,child in view 1003,False
+CWE-347,CWE-693,Protection Mechanism Failure,mapped,1,CWE-345,child in view 1003,True
+CWE-349,CWE-693,Protection Mechanism Failure,mapped,1,,not in view 1003,False
+CWE-352,CWE-693,Protection Mechanism Failure,mapped,1,CWE-345,child in view 1003,False
+CWE-354,CWE-693,Protection Mechanism Failure,mapped,2,CWE-345,child in view 1003,True
+CWE-358,CWE-710,Improper Adherence to Coding Standards,mapped,2,,not in view 1003,False
+CWE-362,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-362,is a top entry of view 1003,True
+CWE-367,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-362,child in view 1003,False
+CWE-369,CWE-682,Incorrect Calculation,mapped,1,CWE-682,child in view 1003,True
+CWE-388,,,"category, not a weakness",0,,not a weakness,False
+CWE-399,,,"category, not a weakness",0,,not a weakness,True
+CWE-400,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-400,is a top entry of view 1003,True
+CWE-401,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-404,child in view 1003,True
+CWE-404,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-404,is a top entry of view 1003,True
+CWE-406,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,,not in view 1003,True
+CWE-415,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,3,CWE-672,child in view 1003,True
+CWE-416,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-672,child in view 1003,True
+CWE-417,,,"category, not a weakness",0,,not a weakness,False
+CWE-426,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,2,CWE-668,child in view 1003,False
+CWE-428,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-668,child in view 1003,False
+CWE-434,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-669,child in view 1003,True
+CWE-436,CWE-435,Improper Interaction Between Multiple Correctly-Behaving Entities,mapped,1,CWE-436,is a top entry of view 1003,False
+CWE-444,CWE-435,Improper Interaction Between Multiple Correctly-Behaving Entities,mapped,1,CWE-436,child in view 1003,True
+CWE-457,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,,not in view 1003,False
+CWE-459,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-404,child in view 1003,True
+CWE-475,CWE-710,Improper Adherence to Coding Standards,mapped,1,,not in view 1003,False
+CWE-476,CWE-710,Improper Adherence to Coding Standards,mapped,2,CWE-754,child in view 1003,True
+CWE-502,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-913,child in view 1003,True
+CWE-522,CWE-284,Improper Access Control,mapped,2,CWE-287,child in view 1003,False
+CWE-532,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-200,child in view 1003,False
+CWE-552,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,2,CWE-668,child in view 1003,False
+CWE-565,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,2,CWE-669,child in view 1003,False
+CWE-59,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-706,child in view 1003,True
+CWE-601,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-610,child in view 1003,True
+CWE-61,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,,not in view 1003,True
+CWE-611,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-610,child in view 1003,False
+CWE-613,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-672,child in view 1003,True
+CWE-617,CWE-691,Insufficient Control Flow Management,mapped,1,CWE-670,child in view 1003,True
+CWE-662,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,2,CWE-662,is a top entry of view 1003,True
+CWE-665,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-665,is a top entry of view 1003,True
+CWE-667,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-662,child in view 1003,True
+CWE-668,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-668,is a top entry of view 1003,True
+CWE-670,CWE-691,Insufficient Control Flow Management,mapped,1,CWE-670,is a top entry of view 1003,False
+CWE-672,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-672,is a top entry of view 1003,False
+CWE-674,CWE-691,Insufficient Control Flow Management,mapped,1,CWE-674,is a top entry of view 1003,True
+CWE-680,CWE-682,Incorrect Calculation,mapped,1,,not in view 1003,False
+CWE-681,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-704,child in view 1003,True
+CWE-682,CWE-682,Incorrect Calculation,mapped,0,CWE-682,is a top entry of view 1003,False
+CWE-693,CWE-693,Protection Mechanism Failure,mapped,0,,not in view 1003,False
+CWE-697,CWE-697,Incorrect Comparison,mapped,0,CWE-697,is a top entry of view 1003,False
+CWE-703,CWE-703,Improper Check or Handling of Exceptional Conditions,mapped,0,,not in view 1003,True
+CWE-704,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-704,is a top entry of view 1003,False
+CWE-706,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-706,is a top entry of view 1003,False
+CWE-707,CWE-707,Improper Neutralization,mapped,0,,not in view 1003,False
+CWE-732,CWE-284,Improper Access Control,mapped,2,CWE-732,is a top entry of view 1003,True
+CWE-74,CWE-707,Improper Neutralization,mapped,1,CWE-74,is a top entry of view 1003,True
+CWE-754,CWE-703,Improper Check or Handling of Exceptional Conditions,mapped,1,CWE-754,is a top entry of view 1003,True
+CWE-755,CWE-703,Improper Check or Handling of Exceptional Conditions,mapped,1,CWE-755,is a top entry of view 1003,True
+CWE-763,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-404,child in view 1003,True
+CWE-77,CWE-707,Improper Neutralization,mapped,1,CWE-74,child in view 1003,True
+CWE-770,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,2,CWE-400,child in view 1003,True
+CWE-772,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-404,child in view 1003,True
+CWE-776,CWE-691,Insufficient Control Flow Management,mapped,2,CWE-674,child in view 1003,False
+CWE-78,CWE-707,Improper Neutralization,mapped,1,CWE-74,child in view 1003,True
+CWE-786,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,,not in view 1003,False
+CWE-787,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-119,child in view 1003,True
+CWE-788,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,,not in view 1003,True
+CWE-79,CWE-707,Improper Neutralization,mapped,1,CWE-74,child in view 1003,True
+CWE-798,CWE-284,Improper Access Control,mapped,3,CWE-287,child in view 1003,False
+CWE-805,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,,not in view 1003,False
+CWE-823,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,,not in view 1003,False
+CWE-824,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-119,child in view 1003,True
+CWE-825,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,2,,not in view 1003,False
+CWE-834,CWE-691,Insufficient Control Flow Management,mapped,1,CWE-834,is a top entry of view 1003,True
+CWE-835,CWE-691,Insufficient Control Flow Management,mapped,1,CWE-834,child in view 1003,True
+CWE-843,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-704,child in view 1003,False
+CWE-862,CWE-284,Improper Access Control,mapped,1,CWE-862,is a top entry of view 1003,True
+CWE-863,CWE-284,Improper Access Control,mapped,1,CWE-863,is a top entry of view 1003,True
+CWE-88,CWE-707,Improper Neutralization,mapped,1,CWE-74,child in view 1003,False
+CWE-89,CWE-707,Improper Neutralization,mapped,1,CWE-74,child in view 1003,True
+CWE-90,CWE-707,Improper Neutralization,mapped,1,,not in view 1003,False
+CWE-908,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-665,child in view 1003,True
+CWE-909,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-665,child in view 1003,True
+CWE-91,CWE-707,Improper Neutralization,mapped,1,CWE-74,child in view 1003,False
+CWE-913,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-913,is a top entry of view 1003,True
+CWE-918,CWE-664,Improper Control of a Resource Through its Lifetime,mapped,1,CWE-610,child in view 1003,False
+CWE-924,CWE-693,Protection Mechanism Failure,mapped,1,CWE-345,child in view 1003,False
+CWE-93,CWE-707,Improper Neutralization,mapped,1,,not in view 1003,False
+CWE-94,CWE-707,Improper Neutralization,mapped,2,CWE-74,child in view 1003,True
+CWE-943,CWE-707,Improper Neutralization,mapped,1,,not in view 1003,False

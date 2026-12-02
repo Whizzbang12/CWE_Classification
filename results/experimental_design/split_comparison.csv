@@ -1,0 +1,5 @@
+protocol,classes,rare_classes,common_classes,train_functions,train_projects,train_commits,train_classes,train_rare_classes,train_rare_functions,val_functions,val_projects,val_commits,val_classes,val_rare_classes,val_rare_functions,test_functions,test_projects,test_commits,test_classes,test_rare_classes,test_rare_functions,rare_test_classes_from_one_commit
+original (seed 1060),82,47,35,11484,509,4620,82,47,1110,1689,107,625,55,21,136,2424,108,1105,65,33,306,14
+original with duplicate rule,82,47,35,11464,509,4612,82,47,1108,1617,106,576,54,20,126,2403,105,1094,65,33,306,14
+"second (seed 2026), no duplicate rule",90,54,36,13374,508,5359,90,54,1282,1036,109,468,53,22,99,1326,108,571,62,28,257,8
+"second (seed 2026), with duplicate rule",90,54,36,13350,508,5350,90,54,1281,1026,107,465,53,22,97,1316,106,567,62,28,254,8

@@ -1,0 +1,4 @@
+threshold,pairs_of_codes,groups,functions_in_groups,largest_group,labelled_pairs,pairs_with_different_cwe_lists,pairs_with_no_shared_cwe
+0.8,10129,4268,13219,53,8944,4666,3377
+0.9,6519,3653,10591,48,5864,3002,1929
+0.95,4445,3069,8365,24,4056,1990,1072

@@ -1,0 +1,6 @@
+loose,projects,splits
+cimg,CImg;cimg,test;train
+gimp,GIMP;gimp,test;train
+imagemagick,ImageMagick;ImageMagick6,train;val
+mongocdriver,mongo-c-driver;mongo-c-driver-legacy,train;val
+varnishcache,Varnish-Cache;varnish-cache,train;val

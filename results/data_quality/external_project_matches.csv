@@ -1,0 +1,972 @@
+dataset,target_project,target_repository,diversevul_project,status,evidence,diversevul_split,functions_in_original_set
+bigvul,3proxy,3proxy,3proxy,confirmed,same raw name; 1 shared commits,train,0
+bigvul,Espruino,espruino,Espruino,confirmed,same raw name; 6 shared commits,train,9
+bigvul,FFmpeg,ffmpeg,FFmpeg,confirmed,same raw name; 79 shared commits,test,27
+bigvul,FreeRDP,freerdp,FreeRDP,confirmed,same raw name; 9 shared commits,train,1
+bigvul,ImageMagick,imagemagick,ImageMagick,confirmed,same raw name; 88 shared commits,train,196
+bigvul,ImageMagick,imagemagick6,ImageMagick,confirmed,same raw name,train,0
+bigvul,ImageMagick,imagemagick6,ImageMagick6,confirmed,3 shared commits,val,0
+bigvul,ImageMagick6,imagemagick,ImageMagick6,confirmed,same raw name,val,0
+bigvul,ImageMagick6,imagemagick,ImageMagick,confirmed,13 shared commits,train,0
+bigvul,ImageMagick6,imagemagick6,ImageMagick6,confirmed,same raw name; 16 shared commits,val,0
+bigvul,LibRaw-demosaic-pack-GPL2,librawdemosaicpackgpl2,LibRaw-demosaic-pack-GPL2,confirmed,same raw name; 1 shared commits,train,0
+bigvul,Little-CMS,littlecms,Little-CMS,confirmed,same raw name; 4 shared commits,val,1
+bigvul,NetworkManager,,NetworkManager,confirmed,same raw name,train,3
+bigvul,OpenJK,ioq3,ioq3,confirmed,1 shared commits,train,5
+bigvul,OpenSC,opensc,OpenSC,confirmed,same raw name; 3 shared commits,val,0
+bigvul,Openswan,openswan,Openswan,confirmed,same raw name; 1 shared commits,train,0
+bigvul,Varnish-Cache,varnishcache,Varnish-Cache,confirmed,same raw name; 1 shared commits,train,0
+bigvul,Varnish-Cache,varnishcache,varnish-cache,confirmed,same normalized name,val,0
+bigvul,VeraCrypt,veracrypt,VeraCrypt,confirmed,same raw name; 1 shared commits,train,1
+bigvul,WavPack,wavpack,WavPack,confirmed,same raw name; 12 shared commits,test,15
+bigvul,abrt,abrt,abrt,confirmed,same raw name; 5 shared commits,val,7
+bigvul,acpica,acpica,acpica,confirmed,same raw name; 1 shared commits,train,2
+bigvul,aircrack-ng,aircrackng,aircrack-ng,confirmed,same raw name; 2 shared commits,train,0
+bigvul,atheme,atheme,atheme,confirmed,same raw name; 2 shared commits,val,0
+bigvul,axtls-8266,axtls8266,axtls-8266,confirmed,same raw name; 1 shared commits,train,0
+bigvul,bdwgc,bdwgc,bdwgc,confirmed,same raw name; 4 shared commits,val,0
+bigvul,bitlbee,bitlbee,bitlbee,confirmed,same raw name; 2 shared commits,train,0
+bigvul,bubblewrap,bubblewrap,bubblewrap,confirmed,same raw name; 2 shared commits,train,0
+bigvul,busybox,,busybox,confirmed,same raw name; 6 shared commits,train,7
+bigvul,bzrtp,bzrtp,bzrtp,confirmed,same raw name; 1 shared commits,train,0
+bigvul,cJSON,cjson,cJSON,confirmed,same raw name; 1 shared commits,test,1
+bigvul,capstone,capstone,capstone,confirmed,same raw name; 1 shared commits,test,2
+bigvul,cgminer,cgminer,cgminer,confirmed,same raw name; 1 shared commits,test,0
+bigvul,cgminer,sgminer,cgminer,confirmed,same raw name,test,0
+bigvul,cgminer,sgminer,sgminer,confirmed,1 shared commits,test,0
+bigvul,charybdis,charybdis,charybdis,confirmed,same raw name; 1 shared commits,test,0
+bigvul,collectd,collectd,collectd,confirmed,same raw name; 2 shared commits,train,0
+bigvul,corosync,corosync,corosync,confirmed,same raw name; 1 shared commits,train,0
+bigvul,cups,cups,cups,confirmed,same raw name; 2 shared commits,train,0
+bigvul,curl,curl,curl,confirmed,same raw name; 7 shared commits,test,4
+bigvul,cyrus-imapd,cyrusimapd,cyrus-imapd,confirmed,same raw name; 1 shared commits,train,1
+bigvul,das_watchdog,daswatchdog,das_watchdog,confirmed,same raw name; 1 shared commits,train,0
+bigvul,dbus,,dbus,confirmed,same raw name,val,50
+bigvul,domoticz,domoticz,domoticz,confirmed,same raw name; 1 shared commits,train,0
+bigvul,dosfstools,dosfstools,dosfstools,confirmed,same raw name; 2 shared commits,test,0
+bigvul,ettercap,ettercap,ettercap,confirmed,same raw name; 2 shared commits,test,0
+bigvul,evince,evince,evince,confirmed,same raw name,test,0
+bigvul,exim,exim,exim,confirmed,same raw name,val,1
+bigvul,ext-http,exthttp,ext-http,confirmed,same raw name; 1 shared commits,test,0
+bigvul,faad2,faad2,faad2,confirmed,same raw name; 1 shared commits,train,1
+bigvul,feh,feh,feh,confirmed,same raw name; 1 shared commits,train,0
+bigvul,file,file,file,confirmed,same raw name; 22 shared commits,train,16
+bigvul,firejail,firejail,firejail,confirmed,same raw name; 5 shared commits,train,17
+bigvul,flatpak,flatpak,flatpak,confirmed,same raw name; 1 shared commits,test,0
+bigvul,frr,frr,frr,confirmed,same raw name; 1 shared commits,train,0
+bigvul,ghostscript,ghostpdl,ghostpdl,confirmed,13 shared commits,val,20
+bigvul,ghostscript,mujs,mujs,confirmed,3 shared commits,train,0
+bigvul,ghostscript,mupdf,mupdf,confirmed,2 shared commits,train,13
+bigvul,gifsicle,gifsicle,gifsicle,confirmed,same raw name; 1 shared commits,train,0
+bigvul,gimp,gimp,GIMP,confirmed,same normalized name,test,0
+bigvul,gimp,gimp,gimp,confirmed,same raw name; 1 shared commits,train,0
+bigvul,git,git,git,confirmed,same raw name; 4 shared commits,train,0
+bigvul,gnome-session,gnomesession,gnome-session,confirmed,same raw name; 1 shared commits,train,0
+bigvul,gnulib,gnulib,gnulib,confirmed,same raw name; 1 shared commits,train,0
+bigvul,gnupg,gnupg,gnupg,confirmed,same raw name; 1 shared commits,train,1
+bigvul,gnupg,gpgme,gnupg,confirmed,same raw name,train,2
+bigvul,gnupg,libgcrypt,gnupg,confirmed,same raw name,train,3
+bigvul,gnupg,libgcrypt,libgcrypt,confirmed,3 shared commits,test,3
+bigvul,gnupg,libksba,gnupg,confirmed,same raw name,train,6
+bigvul,gpac,gpac,gpac,confirmed,same raw name; 3 shared commits,train,8
+bigvul,gpmf-parser,gpmfparser,gpmf-parser,confirmed,same raw name; 1 shared commits,train,4
+bigvul,gst-plugins-ugly,gstpluginsugly,gst-plugins-ugly,confirmed,same raw name; 1 shared commits,train,0
+bigvul,gstreamer,,gstreamer,confirmed,same raw name,train,5
+bigvul,h2o,h2o,h2o,confirmed,same raw name; 1 shared commits,train,0
+bigvul,haproxy,haproxy,haproxy,confirmed,same raw name; 3 shared commits,train,3
+bigvul,haproxy,haproxy15,haproxy,confirmed,same raw name,train,4
+bigvul,haproxy,haproxy18,haproxy,confirmed,same raw name,train,1
+bigvul,harfbuzz,,harfbuzz,confirmed,same raw name,train,1
+bigvul,heimdal,heimdal,heimdal,confirmed,same raw name; 3 shared commits,test,0
+bigvul,hexchat,hexchat,hexchat,confirmed,same raw name; 1 shared commits,train,0
+bigvul,htcondor,condor,htcondor,confirmed,same raw name,test,24
+bigvul,httpd,httpd,httpd,confirmed,same raw name,train,4
+bigvul,ioq3,ioq3,ioq3,confirmed,same raw name; 1 shared commits,train,4
+bigvul,iperf,iperf,iperf,confirmed,same raw name; 1 shared commits,train,2
+bigvul,ippusbxd,ippusbxd,ippusbxd,confirmed,same raw name; 1 shared commits,train,2
+bigvul,irssi,irssi,irssi,confirmed,same raw name,train,7
+bigvul,irssi-proxy,irssiproxy,irssi-proxy,confirmed,same raw name; 1 shared commits,val,0
+bigvul,jabberd2,jabberd2,jabberd2,confirmed,same raw name; 2 shared commits,train,1
+bigvul,jansson,jansson,jansson,confirmed,same raw name; 1 shared commits,train,0
+bigvul,jasper,jasper,jasper,confirmed,same raw name; 22 shared commits,val,18
+bigvul,jerryscript,jerryscript,jerryscript,confirmed,same raw name,test,0
+bigvul,jq,jq,jq,confirmed,same raw name; 1 shared commits,train,1
+bigvul,json-c,jsonc,json-c,confirmed,same raw name; 1 shared commits,train,1
+bigvul,kamailio,kamailio,kamailio,confirmed,same raw name; 2 shared commits,train,0
+bigvul,kde,smb4k,smb4k,confirmed,1 shared commits,train,3
+bigvul,keepalived,keepalived,keepalived,confirmed,same raw name; 4 shared commits,train,1
+bigvul,knc,knc,knc,confirmed,same raw name; 1 shared commits,val,0
+bigvul,krb5,krb5,krb5,confirmed,same raw name; 32 shared commits,train,3
+bigvul,kvm-guest-drivers-windows,kvmguestdriverswindows,kvm-guest-drivers-windows,confirmed,same raw name; 2 shared commits,train,5
+bigvul,leptonica,leptonica,leptonica,confirmed,same raw name; 2 shared commits,train,0
+bigvul,libarchive,libarchive,libarchive,confirmed,same raw name; 22 shared commits,train,0
+bigvul,libass,libass,libass,confirmed,same raw name; 2 shared commits,test,0
+bigvul,libav,libav,libav,confirmed,same raw name; 3 shared commits,train,8
+bigvul,libbsd,,libbsd,confirmed,same raw name,train,1
+bigvul,libcomps,libcomps,libcomps,confirmed,same raw name; 1 shared commits,train,1
+bigvul,libetpan,libetpan,libetpan,confirmed,same raw name; 1 shared commits,train,0
+bigvul,libevent,libevent,libevent,confirmed,same raw name; 3 shared commits,test,0
+bigvul,libexpat,libexpat,libexpat,confirmed,same raw name; 2 shared commits,val,0
+bigvul,libfep,libfep,libfep,confirmed,same raw name,train,0
+bigvul,libgcrypt,libgcrypt,libgcrypt,confirmed,same raw name,test,7
+bigvul,libgd,libgd,libgd,confirmed,same raw name; 16 shared commits,train,1
+bigvul,libgd,phpsrc,libgd,confirmed,same raw name,train,1
+bigvul,libgit2,libgit2,libgit2,confirmed,same raw name; 12 shared commits,train,0
+bigvul,libgsf,libgsf,libgsf,confirmed,same raw name; 1 shared commits,test,0
+bigvul,libimobiledevice,libimobiledevice,libimobiledevice,confirmed,same raw name; 1 shared commits,train,0
+bigvul,libimobiledevice,libusbmuxd,libimobiledevice,confirmed,same raw name,train,0
+bigvul,libimobiledevice,libusbmuxd,libusbmuxd,confirmed,1 shared commits,train,0
+bigvul,libinfinity,libinfinity,libinfinity,confirmed,same raw name; 1 shared commits,train,0
+bigvul,libjpeg-turbo,libjpegturbo,libjpeg-turbo,confirmed,same raw name; 2 shared commits,train,3
+bigvul,liblouis,liblouis,liblouis,confirmed,same raw name; 1 shared commits,train,0
+bigvul,libming,libming,libming,confirmed,same raw name,train,0
+bigvul,libmodbus,libmodbus,libmodbus,confirmed,same raw name; 1 shared commits,train,0
+bigvul,libmspack,libmspack,libmspack,confirmed,same raw name; 6 shared commits,train,0
+bigvul,libmysofa,libmysofa,libmysofa,confirmed,same raw name; 1 shared commits,test,0
+bigvul,libndp,libndp,libndp,confirmed,same raw name; 2 shared commits,val,1
+bigvul,libpcap,libpcap,libpcap,confirmed,same raw name; 6 shared commits,train,2
+bigvul,libplist,libplist,libplist,confirmed,same raw name; 4 shared commits,val,1
+bigvul,libpng,libpng,libpng,confirmed,same raw name; 1 shared commits,train,0
+bigvul,libreport,libreport,libreport,confirmed,same raw name; 1 shared commits,train,2
+bigvul,libreswan,libreswan,libreswan,confirmed,same raw name; 1 shared commits,test,0
+bigvul,librsvg,librsvg,librsvg,confirmed,same raw name; 1 shared commits,train,0
+bigvul,libsndfile,libsndfile,libsndfile,confirmed,same raw name; 6 shared commits,train,0
+bigvul,libssh,libssh,libssh,confirmed,same raw name,train,0
+bigvul,libtiff,libtiff,libtiff,confirmed,same raw name; 16 shared commits,val,2
+bigvul,libtomcrypt,libtomcrypt,libtomcrypt,confirmed,same raw name,train,0
+bigvul,libu2f-host,libu2fhost,libu2f-host,confirmed,same raw name; 1 shared commits,train,0
+bigvul,libuv,libuv,libuv,confirmed,same raw name; 1 shared commits,test,0
+bigvul,libvips,libvips,libvips,confirmed,same raw name; 3 shared commits,train,0
+bigvul,libvirt,libvirt,libvirt,confirmed,same raw name; 1 shared commits,train,0
+bigvul,libx11,,libx11,confirmed,same raw name,train,4
+bigvul,libxkbcommon,libxkbcommon,libxkbcommon,confirmed,same raw name; 9 shared commits,train,0
+bigvul,libxml2,libxml2,libxml2,confirmed,same raw name; 1 shared commits,train,0
+bigvul,libxsmm,libxsmm,libxsmm,confirmed,same raw name; 1 shared commits,test,0
+bigvul,libzip,libzip,libzip,confirmed,same raw name; 2 shared commits,test,0
+bigvul,lighttpd1.4,lighttpd14,lighttpd1.4,confirmed,same raw name; 2 shared commits,train,0
+bigvul,linux,acpica,linux,confirmed,same raw name,train,0
+bigvul,linux,acpica,acpica,confirmed,1 shared commits,train,0
+bigvul,linux,linux,linux,confirmed,same raw name; 750 shared commits,train,172
+bigvul,linux,linux,net-next,confirmed,1 shared commits,train,172
+bigvul,linux,linux,net,confirmed,14 shared commits,train,172
+bigvul,linux,linux,sound,confirmed,4 shared commits,train,172
+bigvul,linux,linux,kvm,confirmed,6 shared commits,train,172
+bigvul,linux,linux,linux-2.6,confirmed,20 shared commits,train,172
+bigvul,linux,linux,tip,confirmed,1 shared commits,val,172
+bigvul,linux,linux,linux-stable,confirmed,5 shared commits,train,172
+bigvul,linux,linux,linux-next,confirmed,2 shared commits,test,172
+bigvul,linux,linux,tty,confirmed,1 shared commits,train,172
+bigvul,linux,linux,user-namespace,confirmed,2 shared commits,train,172
+bigvul,linux,linux,nf,confirmed,1 shared commits,train,172
+bigvul,linux,linux,media_tree,confirmed,1 shared commits,train,172
+bigvul,linux,linux,target-pending,confirmed,1 shared commits,train,172
+bigvul,lxc,lxc,lxc,confirmed,same raw name; 5 shared commits,train,1
+bigvul,lxde,lxdemenucache,menu-cache,confirmed,1 shared commits,test,0
+bigvul,lynx-snapshots,lynxsnapshots,lynx-snapshots,confirmed,same raw name; 1 shared commits,train,0
+bigvul,mapserver,mapserver,mapserver,confirmed,same raw name; 2 shared commits,train,0
+bigvul,matio,matio,matio,confirmed,same raw name; 1 shared commits,train,0
+bigvul,mbedtls,mbedtls,mbedtls,confirmed,same raw name; 7 shared commits,test,10
+bigvul,media-tree,mediatree,media_tree,confirmed,same normalized name,train,0
+bigvul,media-tree,mediatree,media-tree,confirmed,same raw name; 1 shared commits,train,0
+bigvul,memcached,memcached,memcached,confirmed,same raw name; 3 shared commits,val,0
+bigvul,miniupnp,miniupnp,miniupnp,confirmed,same raw name; 9 shared commits,train,2
+bigvul,mod_auth_mellon,modauthmellon,mod_auth_mellon,confirmed,same raw name; 1 shared commits,val,0
+bigvul,mongo-c-driver,mongocdriver,mongo-c-driver,confirmed,same raw name; 1 shared commits,train,0
+bigvul,monkey,monkey,monkey,confirmed,same raw name; 2 shared commits,train,0
+bigvul,mosquitto,mosquitto,mosquitto,confirmed,same raw name; 1 shared commits,train,0
+bigvul,mruby,mruby,mruby,confirmed,same raw name; 7 shared commits,train,0
+bigvul,mujs,mujs,mujs,confirmed,same raw name; 3 shared commits,train,0
+bigvul,nagioscore,nagioscore,nagioscore,confirmed,same raw name; 1 shared commits,train,2
+bigvul,nautilus,nautilus,nautilus,confirmed,same raw name; 1 shared commits,train,0
+bigvul,nbd,nbd,nbd,confirmed,same raw name; 2 shared commits,train,0
+bigvul,nefarious2,nefarious2,nefarious2,confirmed,same raw name; 1 shared commits,train,0
+bigvul,neomutt,neomutt,neomutt,confirmed,same raw name; 10 shared commits,train,0
+bigvul,netdata,netdata,netdata,confirmed,same raw name; 1 shared commits,test,1
+bigvul,nfdump,nfdump,nfdump,confirmed,same raw name; 1 shared commits,train,2
+bigvul,nmap,nmap,nmap,confirmed,same raw name; 1 shared commits,test,1
+bigvul,nspluginwrapper,nspluginwrapper,nspluginwrapper,confirmed,same raw name; 1 shared commits,train,1
+bigvul,ntp,ntp,ntp,confirmed,same raw name; 2 shared commits,train,1
+bigvul,oniguruma,oniguruma,oniguruma,confirmed,same raw name; 6 shared commits,train,1
+bigvul,opa-ff,opafm,opa-fm,confirmed,1 shared commits,train,3
+bigvul,openjpeg,openjpeg,openjpeg,confirmed,same raw name; 16 shared commits,train,3
+bigvul,openmpt,openmpt,openmpt,confirmed,same raw name; 1 shared commits,train,4
+bigvul,openssh-portable,opensshportable,openssh-portable,confirmed,same raw name; 4 shared commits,test,0
+bigvul,openssl,openssl,openssl,confirmed,same raw name; 67 shared commits,test,63
+bigvul,openvpn,openvpn,openvpn,confirmed,same raw name; 2 shared commits,train,0
+bigvul,optee_os,opteeos,optee_os,confirmed,same raw name; 7 shared commits,train,0
+bigvul,ovs,ovs,ovs,confirmed,same raw name; 2 shared commits,train,1
+bigvul,pacemaker,pacemaker,pacemaker,confirmed,same raw name; 1 shared commits,train,4
+bigvul,pam-u2f,pamu2f,pam-u2f,confirmed,same raw name; 2 shared commits,val,3
+bigvul,pango,pango,pango,confirmed,same raw name; 1 shared commits,train,1
+bigvul,pdfresurrect,pdfresurrect,pdfresurrect,confirmed,same raw name; 1 shared commits,test,0
+bigvul,pgbouncer,pgbouncer,pgbouncer,confirmed,same raw name; 3 shared commits,train,0
+bigvul,php,phpsrc,php-src,confirmed,33 shared commits,train,51
+bigvul,php-radius,phpradius,php-radius,confirmed,same raw name; 1 shared commits,train,0
+bigvul,php-src,file,php-src,confirmed,same raw name,train,0
+bigvul,php-src,file,file,confirmed,1 shared commits,train,0
+bigvul,php-src,libgd,php-src,confirmed,same raw name,train,0
+bigvul,php-src,libgd,libgd,confirmed,1 shared commits,train,0
+bigvul,php-src,phpsrc,php-src,confirmed,same raw name; 23 shared commits,train,81
+bigvul,picocom,picocom,picocom,confirmed,same raw name; 1 shared commits,train,0
+bigvul,pigz,pigz,pigz,confirmed,same raw name; 1 shared commits,train,0
+bigvul,pngquant,pngquant,pngquant,confirmed,same raw name; 1 shared commits,train,1
+bigvul,polarssl,polarssl,polarssl,confirmed,same raw name; 1 shared commits,val,0
+bigvul,polkit,,polkit,confirmed,same raw name,train,3
+bigvul,poppler,,poppler,confirmed,same raw name,train,38
+bigvul,postgres,postgres,postgres,confirmed,same raw name; 2 shared commits,val,3
+bigvul,ppp,ppp,ppp,confirmed,same raw name; 1 shared commits,val,0
+bigvul,profanity,profanity,profanity,confirmed,same raw name; 1 shared commits,test,0
+bigvul,proftpd,proftpd,proftpd,confirmed,same raw name; 2 shared commits,train,0
+bigvul,proxychains-ng,proxychainsng,proxychains-ng,confirmed,same raw name,train,0
+bigvul,pupnp-code,pupnpcode,pupnp-code,confirmed,same raw name; 1 shared commits,val,0
+bigvul,pure-ftpd,pureftpd,pure-ftpd,confirmed,same raw name; 1 shared commits,test,0
+bigvul,pyfribidi,pyfribidi,pyfribidi,confirmed,same raw name; 1 shared commits,train,0
+bigvul,qemu,qemu,qemu,confirmed,same raw name; 46 shared commits,train,89
+bigvul,quagga,quagga,quagga,confirmed,same raw name; 1 shared commits,train,0
+bigvul,quassel,quassel,quassel,confirmed,same raw name,train,6
+bigvul,radare2,radare2,radare2,confirmed,same raw name; 39 shared commits,train,36
+bigvul,radvd,radvd,radvd,confirmed,same raw name; 1 shared commits,train,0
+bigvul,raptor,raptor,raptor,confirmed,same raw name,val,7
+bigvul,rawstudio,rawstudio,rawstudio,confirmed,same raw name; 2 shared commits,train,0
+bigvul,rdesktop,rdesktop,rdesktop,confirmed,same raw name; 1 shared commits,train,2
+bigvul,redis,redis,redis,confirmed,same raw name; 8 shared commits,test,0
+bigvul,rpm,rpm,rpm,confirmed,same raw name; 3 shared commits,val,0
+bigvul,rsyslog,rsyslog,rsyslog,confirmed,same raw name,train,2
+bigvul,rufus,rufus,rufus,confirmed,same raw name,train,0
+bigvul,samba,cifsutils,samba,confirmed,same raw name,train,0
+bigvul,samba,cifsutils,cifs-utils,confirmed,1 shared commits,train,0
+bigvul,samba,ctdb,samba,confirmed,same raw name,train,1
+bigvul,samba,rsync,samba,confirmed,same raw name,train,6
+bigvul,samba,rsync,rsync,confirmed,4 shared commits,train,6
+bigvul,samba,samba,samba,confirmed,same raw name; 15 shared commits,train,13
+bigvul,savannah,freetype2demos,freetype2-demos,confirmed,1 shared commits,train,0
+bigvul,savannah,gnutls,gnutls,confirmed,4 shared commits,train,5
+bigvul,savannah,grep,grep,confirmed,2 shared commits,train,2
+bigvul,savannah,libidn,libidn,confirmed,2 shared commits,train,3
+bigvul,savannah,libtasn1,libtasn1,confirmed,3 shared commits,train,2
+bigvul,savannah,patch,patch,confirmed,4 shared commits,test,6
+bigvul,savannah,quagga,quagga,confirmed,3 shared commits,train,1
+bigvul,savannah,tar,tar,confirmed,1 shared commits,train,2
+bigvul,savannah,weechat,weechat,confirmed,1 shared commits,test,3
+bigvul,savannah,wget,wget,confirmed,1 shared commits,train,4
+bigvul,sgminer,sgminer,sgminer,confirmed,same raw name; 2 shared commits,test,0
+bigvul,shadowsocks-libev,shadowsockslibev,shadowsocks-libev,confirmed,same raw name; 1 shared commits,train,1
+bigvul,sleuthkit,sleuthkit,sleuthkit,confirmed,same raw name; 1 shared commits,train,2
+bigvul,slurm,slurm,slurm,confirmed,same raw name; 1 shared commits,train,0
+bigvul,spice,,spice,confirmed,same raw name,train,4
+bigvul,squashfs-tools,squashfstools,squashfs-tools,confirmed,same raw name; 1 shared commits,test,0
+bigvul,src,src,src,confirmed,2 shared commits,train,18
+bigvul,ssdp-responder,ssdpresponder,ssdp-responder,confirmed,same raw name; 1 shared commits,train,0
+bigvul,stb,stb,stb,confirmed,same raw name,train,7
+bigvul,suhosin,suhosin,suhosin,confirmed,same raw name; 1 shared commits,train,0
+bigvul,suricata,suricata,suricata,confirmed,same raw name; 5 shared commits,test,1
+bigvul,systemd,,systemd,confirmed,same raw name,train,1
+bigvul,systemd,systemd,systemd,confirmed,same raw name; 3 shared commits,train,5
+bigvul,t1utils,t1utils,t1utils,confirmed,same raw name; 1 shared commits,train,0
+bigvul,tcmu-runner,tcmurunner,tcmu-runner,confirmed,same raw name; 3 shared commits,val,0
+bigvul,tcpdump,tcpdump,tcpdump,confirmed,same raw name; 109 shared commits,train,2
+bigvul,tcpreplay,tcpreplay,tcpreplay,confirmed,same raw name; 2 shared commits,train,0
+bigvul,texlive-source,texlivesource,texlive-source,confirmed,same raw name; 1 shared commits,train,0
+bigvul,tinc,tinc,tinc,confirmed,same raw name; 1 shared commits,train,0
+bigvul,tor,tor,tor,confirmed,same raw name; 5 shared commits,test,2
+bigvul,torque,torque,torque,confirmed,same raw name,val,1
+bigvul,tpm2.0-tools,tpm20tools,tpm2.0-tools,confirmed,same raw name; 1 shared commits,val,0
+bigvul,u-boot,uboot,u-boot,confirmed,same raw name,train,18
+bigvul,udisks,,udisks,confirmed,same raw name,val,2
+bigvul,unixODBC,unixodbc,unixODBC,confirmed,same raw name,train,0
+bigvul,uriparser,uriparser,uriparser,confirmed,same raw name; 2 shared commits,train,0
+bigvul,util-linux,utillinux,util-linux,confirmed,same raw name; 3 shared commits,train,0
+bigvul,varnish-cache,varnishcache,Varnish-Cache,confirmed,same normalized name,train,1
+bigvul,varnish-cache,varnishcache,varnish-cache,confirmed,same raw name; 1 shared commits,val,1
+bigvul,virglrenderer,,virglrenderer,confirmed,same raw name,train,12
+bigvul,w3m,w3m,w3m,confirmed,same raw name; 3 shared commits,train,1
+bigvul,webserver,webserver,webserver,confirmed,same raw name; 1 shared commits,train,0
+bigvul,weechat,weechat,weechat,confirmed,same raw name; 2 shared commits,test,0
+bigvul,wildmidi,wildmidi,wildmidi,confirmed,same raw name; 1 shared commits,train,6
+bigvul,wireshark,wireshark,wireshark,confirmed,same raw name; 13 shared commits,test,0
+bigvul,wolfssl,wolfssl,wolfssl,confirmed,same raw name; 1 shared commits,train,0
+bigvul,xserver,,xserver,confirmed,same raw name,train,32
+bigvul,yara,yara,yara,confirmed,same raw name; 9 shared commits,train,16
+bigvul,yodl,yodl,yodl,confirmed,same raw name; 1 shared commits,val,0
+bigvul,yubico-pam,yubicopam,yubico-pam,confirmed,same raw name; 1 shared commits,train,0
+bigvul,zfs,zfs,zfs,confirmed,same raw name,train,2
+bigvul,zlib,zlib,zlib,confirmed,same raw name; 4 shared commits,train,0
+bigvul,zstd,zstd,zstd,confirmed,same raw name; 1 shared commits,test,0
+bigvul,Android,flac,flac,uncertain,repository name in link,train,1
+bigvul,Android,jhead,jhead,uncertain,repository name in link,test,1
+bigvul,Android,libpng,libpng,uncertain,repository name in link,train,0
+bigvul,Android,libvpx,libvpx,uncertain,repository name in link,train,402
+bigvul,Android,libxml2,libxml2,uncertain,repository name in link,train,1
+bigvul,ImageMagick,imagemagick,ImageMagick6,uncertain,similar name,val,196
+bigvul,ImageMagick6,imagemagick6,ImageMagick,uncertain,similar name,train,0
+bigvul,ghostscript,jbig2dec,jbig2dec,uncertain,repository name in link,train,21
+bigvul,git,git,libgit2,uncertain,similar name,train,0
+bigvul,kde,ark,ark,uncertain,repository name in link,train,1
+bigvul,libgd,phpsrc,php-src,uncertain,repository name in link,train,1
+bigvul,libgit2,libgit2,git,uncertain,similar name,train,0
+bigvul,libssh,libssh,libssh2,uncertain,similar name,train,0
+bigvul,linux,acpica,linux-2.6,uncertain,similar name,train,0
+bigvul,mongo-c-driver,mongocdriver,mongo-c-driver-legacy,uncertain,similar name,val,0
+bigvul,moodle,ghostpdl,ghostpdl,uncertain,repository name in link,val,0
+bigvul,nbd,nbd,libnbd,uncertain,similar name,train,0
+bigvul,pengutronix,barebox,barebox,uncertain,repository name in link,train,2
+bigvul,savannah,bash,bash,uncertain,repository name in link,val,2
+bigvul,savannah,gnash,gnash,uncertain,repository name in link,test,1
+bigvul,savannah,gnulib,gnulib,uncertain,repository name in link,train,0
+bigvul,savannah,libcdio,libcdio,uncertain,repository name in link,test,1
+megavul,389ds/389-ds-base,389dsbase,389-ds-base,confirmed,2 shared commits,train,5
+megavul,3proxy,3proxy,3proxy,confirmed,same raw name; 1 shared commits,train,0
+megavul,AOMediaCodec/libavif,libavif,libavif,confirmed,1 shared commits,val,0
+megavul,ARMmbed/mbed-os,mbedos,mbed-os,confirmed,1 shared commits,val,2
+megavul,AXDOOMER/doom-vanille,doomvanille,doom-vanille,confirmed,1 shared commits,val,0
+megavul,AcademySoftwareFoundation/openexr,openexr,openexr,confirmed,5 shared commits,test,22
+megavul,AntonKueltz/fastecdsa,fastecdsa,fastecdsa,confirmed,1 shared commits,train,0
+megavul,ArtifexSoftware/ghostpdl,ghostpdl,ghostpdl,confirmed,33 shared commits,val,80
+megavul,ArtifexSoftware/jbig2dec,jbig2dec,jbig2dec,confirmed,1 shared commits,train,1
+megavul,ArtifexSoftware/mujs,mujs,mujs,confirmed,4 shared commits,train,11
+megavul,ArtifexSoftware/mupdf,mupdf,mupdf,confirmed,4 shared commits,train,73
+megavul,AttorneyOnline/akashi,akashi,akashi,confirmed,1 shared commits,train,0
+megavul,BelledonneCommunications/bzrtp,bzrtp,bzrtp,confirmed,1 shared commits,train,0
+megavul,Blosc/c-blosc2,cblosc2,c-blosc2,confirmed,1 shared commits,train,10
+megavul,CESNET/libyang,libyang,libyang,confirmed,12 shared commits,val,50
+megavul,CendioOssman/tigervnc,tigervnc,tigervnc,confirmed,2 shared commits,test,4
+megavul,Cisco-Talos/clamav,clamav,clamav-devel,confirmed,5 shared commits,train,5
+megavul,ClusterLabs/booth,booth,booth,confirmed,1 shared commits,val,0
+megavul,CrowCpp/Crow,crow,Crow,confirmed,2 shared commits,train,6
+megavul,DCMTK/dcmtk,dcmtk,dcmtk,confirmed,2 shared commits,val,5
+megavul,DPDK/dpdk,dpdk,dpdk,confirmed,3 shared commits,train,4
+megavul,DanBloomberg/leptonica,leptonica,leptonica,confirmed,6 shared commits,train,19
+megavul,DaveGamble/cJSON,cjson,cJSON,confirmed,1 shared commits,test,5
+megavul,Duncaen/OpenDoas,opendoas,OpenDoas,confirmed,2 shared commits,test,4
+megavul,Ettercap/ettercap,ettercap,ettercap,confirmed,1 shared commits,test,4
+megavul,Exiv2/exiv2,exiv2,exiv2,confirmed,7 shared commits,val,76
+megavul,FRRouting/frr,frr,frr,confirmed,4 shared commits,train,10
+megavul,FreeRADIUS/freeradius-server,freeradiusserver,freeradius-server,confirmed,1 shared commits,train,2
+megavul,FreeRDP,freerdp,FreeRDP,confirmed,same raw name; 34 shared commits,train,16
+megavul,FreeRTOS/FreeRTOS-Kernel,freertoskernel,FreeRTOS-Kernel,confirmed,3 shared commits,val,0
+megavul,Fstark-prog/jhead,jhead,jhead,confirmed,1 shared commits,test,0
+megavul,GNOME/eog,eog,eog,confirmed,1 shared commits,train,2
+megavul,GNOME/epiphany,epiphany,epiphany,confirmed,1 shared commits,train,2
+megavul,GNOME/evince,evince,evince,confirmed,1 shared commits,test,4
+megavul,GNOME/evolution-data-server,evolutiondataserver,evolution-data-server,confirmed,3 shared commits,test,7
+megavul,GNOME/file-roller,fileroller,file-roller,confirmed,5 shared commits,train,6
+megavul,GNOME/gdk-pixbuf,gdkpixbuf,gdk-pixbuf,confirmed,6 shared commits,test,21
+megavul,GNOME/gimp,gimp,gimp,confirmed,7 shared commits,train,28
+megavul,GNOME/gimp,gimp,GIMP,confirmed,5 shared commits,test,28
+megavul,GNOME/glib,glib,glib,confirmed,5 shared commits,train,51
+megavul,GNOME/gnome-autoar,gnomeautoar,gnome-autoar,confirmed,2 shared commits,train,4
+megavul,GNOME/gnome-online-accounts,gnomeonlineaccounts,gnome-online-accounts,confirmed,1 shared commits,train,4
+megavul,GNOME/gnome-session,gnomesession,gnome-session,confirmed,1 shared commits,train,5
+megavul,GNOME/gnumeric,gnumeric,gnumeric,confirmed,1 shared commits,train,1
+megavul,GNOME/gthumb,gthumb,gthumb,confirmed,1 shared commits,train,2
+megavul,GNOME/libgdata,libgdata,libgdata,confirmed,2 shared commits,train,2
+megavul,GNOME/libgsf,libgsf,libgsf,confirmed,1 shared commits,test,1
+megavul,GNOME/librsvg,librsvg,librsvg,confirmed,3 shared commits,train,13
+megavul,GNOME/libsoup,libsoup,libsoup,confirmed,2 shared commits,val,2
+megavul,GNOME/libxml2,libxml2,libxml2,confirmed,36 shared commits,train,84
+megavul,GNOME/libxslt,libxslt,libxslt,confirmed,5 shared commits,train,6
+megavul,GNOME/nautilus,nautilus,nautilus,confirmed,1 shared commits,train,4
+megavul,GNOME/network-manager-applet,networkmanagerapplet,network-manager-applet,confirmed,2 shared commits,test,9
+megavul,GNOME/pango,pango,pango,confirmed,2 shared commits,train,2
+megavul,GNS3/ubridge,ubridge,ubridge,confirmed,1 shared commits,train,0
+megavul,GNUAspell/aspell,aspell,aspell,confirmed,1 shared commits,train,7
+megavul,GStreamer/gst-plugins-ugly,gstpluginsugly,gst-plugins-ugly,confirmed,1 shared commits,train,1
+megavul,ImageMagick,imagemagick,ImageMagick,confirmed,same raw name; 149 shared commits,train,245
+megavul,ImageMagick,imagemagick,ImageMagick6,confirmed,1 shared commits,val,245
+megavul,ImageMagick/ImageMagick6,imagemagick6,ImageMagick6,confirmed,9 shared commits,val,6
+megavul,ImageMagick/rsvg,rsvg,librsvg,confirmed,1 shared commits,train,0
+megavul,KDE/ark,ark,ark,confirmed,1 shared commits,train,0
+megavul,LINBIT/csync2,csync2,csync2,confirmed,1 shared commits,train,1
+megavul,LawnGnome/php-radius,phpradius,php-radius,confirmed,1 shared commits,train,1
+megavul,LibRaw,libraw,LibRaw,confirmed,same raw name; 20 shared commits,train,13
+megavul,LibRaw/LibRaw-demosaic-pack-GPL2,librawdemosaicpackgpl2,LibRaw-demosaic-pack-GPL2,confirmed,1 shared commits,train,0
+megavul,LibVNC/libvncserver,libvncserver,libvncserver,confirmed,16 shared commits,train,15
+megavul,LibVNC/x11vnc,x11vnc,x11vnc,confirmed,1 shared commits,train,0
+megavul,LibreDWG/libredwg,libredwg,libredwg,confirmed,2 shared commits,train,24
+megavul,LocutusOfBorg/ettercap,ettercap,ettercap,confirmed,1 shared commits,test,0
+megavul,Lora-net/LoRaMac-node,loramacnode,LoRaMac-node,confirmed,1 shared commits,train,1
+megavul,LuaJIT,luajit,LuaJIT,confirmed,same raw name,train,0
+megavul,MapServer,mapserver,mapserver,confirmed,same normalized name; 2 shared commits,train,3
+megavul,MariaDB/server,server,server,confirmed,5 shared commits,train,8
+megavul,Matroska-Org/libebml,libebml,libebml,confirmed,5 shared commits,val,4
+megavul,Matroska-Org/libmatroska,libmatroska,libmatroska,confirmed,1 shared commits,train,0
+megavul,Mbed-TLS/mbedtls,mbedtls,mbedtls,confirmed,7 shared commits,test,2
+megavul,Mbed-TLS/mbedtls,mbedtls,polarssl,confirmed,1 shared commits,val,2
+megavul,Mindwerks/wildmidi,wildmidi,wildmidi,confirmed,1 shared commits,train,0
+megavul,Moddable-OpenSource/moddable,moddable,moddable,confirmed,1 shared commits,train,11
+megavul,MonetDB,monetdb,MonetDB,confirmed,same raw name; 1 shared commits,train,4
+megavul,NLnetLabs/ldns,ldns,ldns,confirmed,1 shared commits,train,2
+megavul,NagiosEnterprises/nagioscore,nagioscore,nagioscore,confirmed,1 shared commits,train,0
+megavul,NetworkBlockDevice/nbd,nbd,nbd,confirmed,2 shared commits,train,0
+megavul,NetworkManager,,NetworkManager,confirmed,same raw name,train,0
+megavul,OISF/suricata,suricata,suricata,confirmed,6 shared commits,test,3
+megavul,OP-TEE/optee_os,opteeos,optee_os,confirmed,8 shared commits,train,4
+megavul,OSGeo/gdal,gdal,gdal,confirmed,2 shared commits,train,2
+megavul,OSGeo/shapelib,shapelib,shapelib,confirmed,1 shared commits,train,0
+megavul,OpenIDC/mod_auth_openidc,modauthopenidc,mod_auth_openidc,confirmed,9 shared commits,val,0
+megavul,OpenMPT/openmpt,openmpt,openmpt,confirmed,2 shared commits,train,2
+megavul,OpenSC,opensc,OpenSC,confirmed,same raw name; 10 shared commits,val,10
+megavul,OpenSIPS/opensips,opensips,opensips,confirmed,1 shared commits,test,8
+megavul,OpenVPN/openvpn,openvpn,openvpn,confirmed,3 shared commits,train,3
+megavul,PCRE2Project/pcre2,pcre2,pcre2,confirmed,1 shared commits,test,1
+megavul,PackageKit,packagekit,PackageKit,confirmed,same raw name,train,1
+megavul,Perl/perl5,perl5,perl5,confirmed,2 shared commits,test,4
+megavul,PowerDNS/pdns,pdns,pdns,confirmed,1 shared commits,test,12
+megavul,SELinuxProject/selinux,selinux,selinux,confirmed,4 shared commits,test,0
+megavul,SchedMD/slurm,slurm,slurm,confirmed,1 shared commits,train,1
+megavul,Sigil-Ebook/Sigil,sigil,Sigil,confirmed,3 shared commits,train,0
+megavul,Singular,singular,Singular,confirmed,same raw name; 1 shared commits,train,0
+megavul,TeX-Live/texlive-source,texlivesource,texlive-source,confirmed,1 shared commits,train,0
+megavul,ThomasDickey/lynx-snapshots,lynxsnapshots,lynx-snapshots,confirmed,1 shared commits,train,0
+megavul,ThomasDickey/xterm-snapshots,xtermsnapshots,xterm-snapshots,confirmed,1 shared commits,train,0
+megavul,TurboVNC/turbovnc,turbovnc,turbovnc,confirmed,1 shared commits,train,0
+megavul,Uninett/mod_auth_mellon,modauthmellon,mod_auth_mellon,confirmed,2 shared commits,val,2
+megavul,ValveSoftware/GameNetworkingSockets,gamenetworkingsockets,GameNetworkingSockets,confirmed,3 shared commits,train,0
+megavul,VirusTotal/yara,yara,yara,confirmed,5 shared commits,train,19
+megavul,YanVugenfirer/kvm-guest-drivers-windows,kvmguestdriverswindows,kvm-guest-drivers-windows,confirmed,2 shared commits,train,5
+megavul,Yeraze/ytnef,ytnef,ytnef,confirmed,3 shared commits,train,1
+megavul,Yubico/libu2f-host,libu2fhost,libu2f-host,confirmed,1 shared commits,train,1
+megavul,Yubico/pam-u2f,pamu2f,pam-u2f,confirmed,2 shared commits,val,0
+megavul,Yubico/yubico-pam,yubicopam,yubico-pam,confirmed,1 shared commits,train,1
+megavul,ZLMediaKit,zlmediakit,ZLMediaKit,confirmed,same raw name; 1 shared commits,train,0
+megavul,abrt,abrt,abrt,confirmed,same raw name; 9 shared commits,val,2
+megavul,abrt/libreport,libreport,libreport,confirmed,2 shared commits,train,0
+megavul,acassen/keepalived,keepalived,keepalived,confirmed,4 shared commits,train,20
+megavul,accel-ppp,accelppp,accel-ppp,confirmed,same raw name; 2 shared commits,val,0
+megavul,acpica,acpica,acpica,confirmed,same raw name; 2 shared commits,train,4
+megavul,admesh,admesh,admesh,confirmed,same raw name; 1 shared commits,train,3
+megavul,adrienverge/openfortivpn,openfortivpn,openfortivpn,confirmed,3 shared commits,val,0
+megavul,aircrack-ng,aircrackng,aircrack-ng,confirmed,same raw name; 3 shared commits,train,0
+megavul,akheron/jansson,jansson,jansson,confirmed,2 shared commits,train,0
+megavul,akrennmair/newsbeuter,newsbeuter,newsbeuter,confirmed,1 shared commits,test,0
+megavul,alandekok/freeradius-server,freeradiusserver,freeradius-server,confirmed,3 shared commits,train,0
+megavul,alanxz/rabbitmq-c,rabbitmqc,rabbitmq-c,confirmed,1 shared commits,train,0
+megavul,albertodemichelis/squirrel,squirrel,squirrel,confirmed,2 shared commits,test,0
+megavul,antlarr/audiofile,audiofile,audiofile,confirmed,1 shared commits,train,6
+megavul,apache/httpd,httpd,httpd,confirmed,4 shared commits,train,5
+megavul,apple/cups,cups,cups,confirmed,2 shared commits,train,1
+megavul,appneta/tcpreplay,tcpreplay,tcpreplay,confirmed,2 shared commits,train,41
+megavul,arangodb,arangodb,arangodb,confirmed,same raw name; 2 shared commits,val,7
+megavul,arvidn/libtorrent,libtorrent,libtorrent,confirmed,1 shared commits,train,3
+megavul,atheme,atheme,atheme,confirmed,same raw name; 3 shared commits,val,3
+megavul,att/ast,ast,ast,confirmed,1 shared commits,train,0
+megavul,autotrace,autotrace,autotrace,confirmed,same raw name,val,1
+megavul,avahi,avahi,avahi,confirmed,same raw name; 1 shared commits,val,2
+megavul,axiomatic-systems/Bento4,bento4,Bento4,confirmed,3 shared commits,train,39
+megavul,babelouest/glewlwyd,glewlwyd,glewlwyd,confirmed,2 shared commits,val,2
+megavul,babelouest/rhonabwy,rhonabwy,rhonabwy,confirmed,2 shared commits,val,2
+megavul,barebox,barebox,barebox,confirmed,same raw name; 2 shared commits,train,0
+megavul,bash,bash,bash,confirmed,same raw name,val,2
+megavul,bblanchon/ArduinoJson,arduinojson,ArduinoJson,confirmed,1 shared commits,train,0
+megavul,bfabiszewski/libmobi,libmobi,libmobi,confirmed,8 shared commits,test,3
+megavul,binutils-gdb,binutilsgdb,binutils-gdb,confirmed,same raw name,train,116
+megavul,bitcoin,bitcoin,bitcoin,confirmed,same raw name,train,5
+megavul,bitlbee,bitlbee,bitlbee,confirmed,same raw name; 2 shared commits,train,0
+megavul,bluez,bluez,bluez,confirmed,same raw name; 5 shared commits,train,1
+megavul,bminor/bash,bash,bash,confirmed,1 shared commits,val,0
+megavul,bminor/glibc,glibc,glibc,confirmed,1 shared commits,train,3
+megavul,bonzini/qemu,qemu,qemu,confirmed,2 shared commits,train,0
+megavul,brackeen/ok-file-formats,okfileformats,ok-file-formats,confirmed,4 shared commits,train,11
+megavul,brave/muon,muon,muon,confirmed,1 shared commits,test,0
+megavul,brianmario/yajl-ruby,yajlruby,yajl-ruby,confirmed,1 shared commits,val,0
+megavul,bro,bro,bro,confirmed,same raw name; 2 shared commits,val,1
+megavul,c-ares,cares,c-ares,confirmed,same raw name; 1 shared commits,val,1
+megavul,cairo,,cairo,confirmed,same raw name,train,2
+megavul,capnproto,capnproto,capnproto,confirmed,same raw name,train,1
+megavul,capstone-engine/capstone,capstone,capstone,confirmed,1 shared commits,test,1
+megavul,ccxvii/mujs,mujs,mujs,confirmed,6 shared commits,train,5
+megavul,ceph,ceph,ceph,confirmed,same raw name; 2 shared commits,train,10
+megavul,cesanta/mongoose,mongoose,mongoose,confirmed,2 shared commits,val,4
+megavul,charybdis-ircd/charybdis,charybdis,charybdis,confirmed,1 shared commits,test,1
+megavul,cherokee/webserver,webserver,webserver,confirmed,1 shared commits,train,9
+megavul,ckolivas/cgminer,cgminer,cgminer,confirmed,1 shared commits,test,0
+megavul,ckolivas/lrzip,lrzip,lrzip,confirmed,1 shared commits,val,0
+megavul,cockpit-project/cockpit,cockpit,cockpit,confirmed,1 shared commits,train,1
+megavul,collectd,collectd,collectd,confirmed,same raw name; 3 shared commits,train,3
+megavul,connman,connman,connman,confirmed,same raw name; 2 shared commits,train,0
+megavul,connman,networkconnmanconnman,connman,confirmed,same raw name,train,6
+megavul,containers/bubblewrap,bubblewrap,bubblewrap,confirmed,2 shared commits,train,3
+megavul,containers/crun,crun,crun,confirmed,1 shared commits,train,1
+megavul,contiki-ng,contiking,contiki-ng,confirmed,same raw name; 4 shared commits,train,37
+megavul,coreboot,coreboot,coreboot,confirmed,same raw name; 1 shared commits,train,0
+megavul,coreutils/gnulib,gnulib,gnulib,confirmed,1 shared commits,train,1
+megavul,cornelisnetworks/opa-fm,opafm,opa-fm,confirmed,1 shared commits,train,4
+megavul,corosync,corosync,corosync,confirmed,same raw name; 1 shared commits,train,0
+megavul,crawl,crawl,crawl,confirmed,same raw name; 2 shared commits,train,0
+megavul,curl,curl,curl,confirmed,same raw name; 11 shared commits,test,4
+megavul,cyrusimap/cyrus-imapd,cyrusimapd,cyrus-imapd,confirmed,1 shared commits,train,1
+megavul,darktable-org/rawspeed,rawspeed,rawspeed,confirmed,1 shared commits,train,0
+megavul,davea42/libdwarf-code,libdwarfcode,libdwarf-code,confirmed,2 shared commits,train,9
+megavul,davidben/nspluginwrapper,nspluginwrapper,nspluginwrapper,confirmed,1 shared commits,train,1
+megavul,dbry/WavPack,wavpack,WavPack,confirmed,15 shared commits,test,2
+megavul,dbus,,dbus,confirmed,same raw name; 1 shared commits,val,9
+megavul,derf/feh,feh,feh,confirmed,1 shared commits,train,0
+megavul,dinhvh/libetpan,libetpan,libetpan,confirmed,1 shared commits,train,3
+megavul,domoticz,domoticz,domoticz,confirmed,same raw name; 1 shared commits,train,0
+megavul,dosfstools,dosfstools,dosfstools,confirmed,same raw name; 2 shared commits,test,0
+megavul,drogonframework/drogon,drogon,drogon,confirmed,1 shared commits,val,0
+megavul,dropbox/lepton,lepton,lepton,confirmed,2 shared commits,train,7
+megavul,eclipse/mosquitto,mosquitto,mosquitto,confirmed,1 shared commits,train,9
+megavul,electron,electron,electron,confirmed,same raw name; 3 shared commits,train,1
+megavul,elric1/knc,knc,knc,confirmed,1 shared commits,val,2
+megavul,enferex/pdfresurrect,pdfresurrect,pdfresurrect,confirmed,2 shared commits,test,0
+megavul,ensc/irssi-proxy,irssiproxy,irssi-proxy,confirmed,1 shared commits,val,0
+megavul,envoyproxy/envoy,envoy,envoy,confirmed,8 shared commits,train,19
+megavul,espruino/Espruino,espruino,Espruino,confirmed,8 shared commits,train,21
+megavul,evilnet/nefarious2,nefarious2,nefarious2,confirmed,1 shared commits,train,0
+megavul,ext2/e2fsprogs,e2fsprogs,e2fsprogs,confirmed,1 shared commits,train,0
+megavul,facebook/fbthrift,fbthrift,fbthrift,confirmed,4 shared commits,train,1
+megavul,facebook/folly,folly,folly,confirmed,3 shared commits,val,0
+megavul,facebook/hermes,hermes,hermes,confirmed,5 shared commits,train,29
+megavul,facebook/hhvm,hhvm,hhvm,confirmed,2 shared commits,train,63
+megavul,facebook/mcrouter,mcrouter,mcrouter,confirmed,1 shared commits,train,0
+megavul,facebook/mvfst,mvfst,mvfst,confirmed,1 shared commits,train,0
+megavul,facebook/proxygen,proxygen,proxygen,confirmed,3 shared commits,train,11
+megavul,facebook/wangle,wangle,wangle,confirmed,2 shared commits,val,0
+megavul,facebook/zstd,zstd,zstd,confirmed,1 shared commits,test,7
+megavul,facebookincubator/fizz,fizz,fizz,confirmed,3 shared commits,train,1
+megavul,fbb-git/yodl,yodl,yodl,confirmed,1 shared commits,val,0
+megavul,ffmpeg,,FFmpeg,confirmed,same normalized name,test,2
+megavul,ffmpeg,ffmpeg,FFmpeg,confirmed,same normalized name; 120 shared commits,test,178
+megavul,file,file,file,confirmed,same raw name; 23 shared commits,train,38
+megavul,flatpak,flatpak,flatpak,confirmed,same raw name; 8 shared commits,test,15
+megavul,flori/json,json,json,confirmed,1 shared commits,train,0
+megavul,fluent/fluent-bit,fluentbit,fluent-bit,confirmed,2 shared commits,train,10
+megavul,fmtlib/fmt,fmt,fmt,confirmed,1 shared commits,train,1
+megavul,fontforge,fontforge,fontforge,confirmed,same raw name; 1 shared commits,train,9
+megavul,freetype/freetype2-demos,freetype2demos,freetype2-demos,confirmed,1 shared commits,train,5
+megavul,freifunk-gluon/ecdsautils,ecdsautils,ecdsautils,confirmed,1 shared commits,train,0
+megavul,fribidi,fribidi,fribidi,confirmed,same raw name; 1 shared commits,val,2
+megavul,fwdillema/totd,totd,totd,confirmed,1 shared commits,train,0
+megavul,gdraheim/zziplib,zziplib,zziplib,confirmed,4 shared commits,train,7
+megavul,gemini-testing/png-img,pngimg,png-img,confirmed,1 shared commits,test,0
+megavul,gerbv,gerbv,gerbv,confirmed,same raw name,val,4
+megavul,git,git,git,confirmed,same raw name; 7 shared commits,train,0
+megavul,git,gitgit,git,confirmed,same raw name; 1 shared commits,train,0
+megavul,glibc,glibc,glibc,confirmed,same raw name; 3 shared commits,train,26
+megavul,gnash,gnash,gnash,confirmed,same raw name; 1 shared commits,test,1
+megavul,gnulib,gnulib,gnulib,confirmed,same raw name; 1 shared commits,train,2
+megavul,gnutls,gnutls,gnutls,confirmed,same raw name; 6 shared commits,train,12
+megavul,gobby/libinfinity,libinfinity,libinfinity,confirmed,1 shared commits,train,1
+megavul,godotengine/godot,godot,godot,confirmed,1 shared commits,test,6
+megavul,google/asylo,asylo,asylo,confirmed,14 shared commits,test,0
+megavul,googlefonts/sfntly,sfntly,sfntly,confirmed,2 shared commits,val,0
+megavul,gost-engine/engine,engine,engine,confirmed,3 shared commits,train,0
+megavul,gpac,gpac,gpac,confirmed,same raw name; 71 shared commits,train,363
+megavul,graphviz,graphviz,graphviz,confirmed,same raw name,train,3
+megavul,grep,grep,grep,confirmed,same raw name; 1 shared commits,train,1
+megavul,grub,grub,grub,confirmed,same raw name; 1 shared commits,test,3
+megavul,gsasl,gsasl,gsasl,confirmed,same raw name; 1 shared commits,train,1
+megavul,gsliepen/tinc,tinc,tinc,confirmed,1 shared commits,train,0
+megavul,gssapi/gssproxy,gssproxy,gssproxy,confirmed,1 shared commits,train,0
+megavul,gstreamer,,gstreamer,confirmed,same raw name,train,4
+megavul,h2o,h2o,h2o,confirmed,same raw name; 1 shared commits,train,11
+megavul,haproxy,haproxy,haproxy,confirmed,same raw name; 2 shared commits,train,4
+megavul,harfbuzz,,harfbuzz,confirmed,same raw name,train,1
+megavul,harfbuzz,harfbuzz,harfbuzz,confirmed,same raw name; 2 shared commits,train,22
+megavul,heimdal,heimdal,heimdal,confirmed,same raw name; 3 shared commits,test,4
+megavul,hexchat,hexchat,hexchat,confirmed,same raw name; 1 shared commits,train,1
+megavul,hoene/libmysofa,libmysofa,libmysofa,confirmed,3 shared commits,test,6
+megavul,hotplug/udev,linuxhotplugudev,udev,confirmed,3 shared commits,train,0
+megavul,hpjansson/chafa,chafa,chafa,confirmed,3 shared commits,test,2
+megavul,htacg/tidy-html5,tidyhtml5,tidy-html5,confirmed,1 shared commits,train,4
+megavul,hughsie/colord,colord,colord,confirmed,1 shared commits,val,1
+megavul,icoutils,icoutils,icoutils,confirmed,same raw name; 2 shared commits,train,2
+megavul,igrr/axtls-8266,axtls8266,axtls-8266,confirmed,1 shared commits,train,0
+megavul,inspircd,inspircd,inspircd,confirmed,same raw name; 6 shared commits,train,0
+megavul,ioquake/ioq3,ioq3,ioq3,confirmed,2 shared commits,train,0
+megavul,ipmitool,ipmitool,ipmitool,confirmed,same raw name; 1 shared commits,val,2
+megavul,iproute2,iproute2,iproute2,confirmed,same raw name; 1 shared commits,val,0
+megavul,irssi,irssi,irssi,confirmed,same raw name,train,1
+megavul,istio/envoy,envoy,envoy,confirmed,1 shared commits,train,0
+megavul,jabberd2,jabberd2,jabberd2,confirmed,same raw name; 2 shared commits,train,0
+megavul,jasper-software/jasper,jasper,jasper,confirmed,27 shared commits,val,2
+megavul,jcupitt/libvips,libvips,libvips,confirmed,1 shared commits,train,1
+megavul,jedisct1/pure-ftpd,pureftpd,pure-ftpd,confirmed,4 shared commits,test,0
+megavul,jerryscript-project/jerryscript,jerryscript,jerryscript,confirmed,1 shared commits,test,51
+megavul,jktjkt/trojita,trojita,trojita,confirmed,1 shared commits,val,0
+megavul,jpirko/libndp,libndp,libndp,confirmed,2 shared commits,val,0
+megavul,jqlang/jq,jq,jq,confirmed,1 shared commits,train,3
+megavul,json-c,jsonc,json-c,confirmed,same raw name; 1 shared commits,train,5
+megavul,jsummers/deark,deark,deark,confirmed,2 shared commits,val,1
+megavul,k-takata/Onigmo,onigmo,Onigmo,confirmed,1 shared commits,train,2
+megavul,kamailio,kamailio,kamailio,confirmed,same raw name; 2 shared commits,train,1
+megavul,keepkey/keepkey-firmware,keepkeyfirmware,keepkey-firmware,confirmed,3 shared commits,train,3
+megavul,kernel/git/avi/kvm,linuxkernelgitavikvm,kvm,confirmed,1 shared commits,train,1
+megavul,kernel/git/avi/kvm,linuxkernelgitavikvm,linux-2.6,confirmed,1 shared commits,train,1
+megavul,kernel/git/bpf/bpf,bpf,bpf,confirmed,4 shared commits,train,2
+megavul,kernel/git/chris/linux,linuxkernelgitchrislinux,linux-2.6,confirmed,1 shared commits,train,1
+megavul,kernel/git/davem/sparc,sparc,sparc,confirmed,1 shared commits,val,0
+megavul,kernel/git/deller/linux-fbdev,linuxfbdev,linux-fbdev,confirmed,2 shared commits,train,0
+megavul,kernel/git/gregkh/tty,tty,tty,confirmed,3 shared commits,train,3
+megavul,kernel/git/jack/linux-fs,linuxfs,linux-fs,confirmed,1 shared commits,val,0
+megavul,kernel/git/linville/wireless,wireless,wireless,confirmed,1 shared commits,train,0
+megavul,kernel/git/mkp/scsi,scsi,linux,confirmed,1 shared commits,train,1
+megavul,kernel/git/netdev/net,net,net,confirmed,14 shared commits,train,14
+megavul,kernel/git/netdev/net,net,linux,confirmed,2 shared commits,train,14
+megavul,kernel/git/netfilter/nf,nf,nf,confirmed,1 shared commits,train,0
+megavul,kernel/git/powerpc/linux,linux,linux,confirmed,3 shared commits,train,0
+megavul,kernel/git/rt/linux-stable-rt,linuxstablert,linux-stable-rt,confirmed,2 shared commits,train,3
+megavul,kernel/git/sunxi/linux,linux,linux,confirmed,1 shared commits,train,0
+megavul,kernel/git/tip/tip,tip,tip,confirmed,3 shared commits,val,11
+megavul,kernel/git/tip/tip,tip,linux,confirmed,4 shared commits,train,11
+megavul,kernel/git/tiwai/sound,sound,sound,confirmed,1 shared commits,train,0
+megavul,kkos/oniguruma,oniguruma,oniguruma,confirmed,12 shared commits,train,14
+megavul,kmackay/micro-ecc,microecc,micro-ecc,confirmed,1 shared commits,train,0
+megavul,kmatheussen/das_watchdog,daswatchdog,das_watchdog,confirmed,1 shared commits,train,0
+megavul,knik0/faad2,faad2,faad2,confirmed,1 shared commits,train,18
+megavul,kohler/gifsicle,gifsicle,gifsicle,confirmed,2 shared commits,train,8
+megavul,kohler/t1utils,t1utils,t1utils,confirmed,1 shared commits,train,4
+megavul,kornelski/pngquant,pngquant,pngquant,confirmed,1 shared commits,train,0
+megavul,kovidgoyal/kitty,kitty,kitty,confirmed,1 shared commits,train,0
+megavul,kravietz/pam_tacplus,pamtacplus,pam_tacplus,confirmed,1 shared commits,train,3
+megavul,krb5,krb5,krb5,confirmed,same raw name; 34 shared commits,train,58
+megavul,kvm,kvm,kvm,confirmed,same raw name; 2 shared commits,train,0
+megavul,kvm/qemu-kvm,virtkvmqemukvm,qemu-kvm,confirmed,1 shared commits,train,5
+megavul,kyz/libmspack,libmspack,libmspack,confirmed,4 shared commits,train,0
+megavul,landfillbaby/png2webp,png2webp,png2webp,confirmed,1 shared commits,train,0
+megavul,latchset/mod_auth_mellon,modauthmellon,mod_auth_mellon,confirmed,1 shared commits,val,0
+megavul,latchset/tang,tang,tang,confirmed,1 shared commits,train,3
+megavul,laverdet/isolated-vm,isolatedvm,isolated-vm,confirmed,2 shared commits,train,0
+megavul,lavv17/lftp,lftp,lftp,confirmed,1 shared commits,train,0
+megavul,lewdlime/abcm2ps,abcm2ps,abcm2ps,confirmed,3 shared commits,train,2
+megavul,libarchive,libarchive,libarchive,confirmed,same raw name; 27 shared commits,train,53
+megavul,libass,libass,libass,confirmed,same raw name; 4 shared commits,test,9
+megavul,libav,libav,libav,confirmed,same raw name; 3 shared commits,train,0
+megavul,libbsd,,libbsd,confirmed,same raw name; 1 shared commits,train,2
+megavul,libcdio,libcdio,libcdio,confirmed,same raw name,test,1
+megavul,libevent,libevent,libevent,confirmed,same raw name; 3 shared commits,test,3
+megavul,libexif,libexif,libexif,confirmed,same raw name; 5 shared commits,train,13
+megavul,libexif/exif,exif,exif,confirmed,2 shared commits,train,2
+megavul,libexpat,libexpat,libexpat,confirmed,same raw name; 6 shared commits,val,8
+megavul,libgd,libgd,libgd,confirmed,same raw name; 20 shared commits,train,8
+megavul,libgit2,libgit2,libgit2,confirmed,same raw name; 13 shared commits,train,3
+megavul,libguestfs,libguestfs,libguestfs,confirmed,same raw name; 1 shared commits,train,0
+megavul,libguestfs/hivex,hivex,hivex,confirmed,3 shared commits,train,4
+megavul,libidn,libidn,libidn,confirmed,same raw name; 4 shared commits,train,8
+megavul,libidn/libidn2,libidn2,libidn2,confirmed,1 shared commits,train,1
+megavul,libimobiledevice,libimobiledevice,libimobiledevice,confirmed,same raw name; 1 shared commits,train,0
+megavul,libimobiledevice/libplist,libplist,libplist,confirmed,5 shared commits,val,0
+megavul,libjpeg-turbo,libjpegturbo,libjpeg-turbo,confirmed,same raw name; 6 shared commits,train,28
+megavul,libjxl,libjxl,libjxl,confirmed,same raw name; 1 shared commits,val,4
+megavul,liblouis,liblouis,liblouis,confirmed,same raw name; 3 shared commits,train,12
+megavul,libming,libming,libming,confirmed,same raw name; 3 shared commits,train,48
+megavul,libressl/portable,portable,portable,confirmed,1 shared commits,val,3
+megavul,libreswan,libreswan,libreswan,confirmed,same raw name; 2 shared commits,test,2
+megavul,libsdl-org/SDL,sdl,SDL,confirmed,1 shared commits,train,3
+megavul,libsixel,libsixel,libsixel,confirmed,same raw name,train,7
+megavul,libsndfile,libsndfile,libsndfile,confirmed,same raw name; 5 shared commits,train,18
+megavul,libssh2,libssh2,libssh2,confirmed,same raw name; 1 shared commits,train,4
+megavul,libtasn1,libtasn1,libtasn1,confirmed,same raw name; 3 shared commits,train,5
+megavul,libtiff,libtiff,libtiff,confirmed,same raw name; 1 shared commits,val,60
+megavul,libuv,libuv,libuv,confirmed,same raw name; 1 shared commits,test,12
+megavul,libvips,libvips,libvips,confirmed,same raw name; 3 shared commits,train,7
+megavul,libvirt,libvirt,libvirt,confirmed,same raw name; 3 shared commits,train,5
+megavul,libxmljs,libxmljs,libxmljs,confirmed,same raw name; 1 shared commits,test,0
+megavul,libxsmm,libxsmm,libxsmm,confirmed,same raw name; 1 shared commits,test,7
+megavul,lief-project/LIEF,lief,LIEF,confirmed,2 shared commits,train,1
+megavul,linux-pam,linuxpam,linux-pam,confirmed,same raw name,train,0
+megavul,linux4sam/at91bootstrap,at91bootstrap,at91bootstrap,confirmed,2 shared commits,train,0
+megavul,linuxdeepin/deepin-clone,deepinclone,deepin-clone,confirmed,1 shared commits,train,0
+megavul,lldpd,lldpd,lldpd,confirmed,same raw name; 2 shared commits,test,7
+megavul,lua,lua,lua,confirmed,same raw name; 10 shared commits,val,4
+megavul,luke-jr/bfgminer,bfgminer,bfgminer,confirmed,1 shared commits,train,0
+megavul,lurcher/unixODBC,unixodbc,unixODBC,confirmed,1 shared commits,train,0
+megavul,lxc,lxc,lxc,confirmed,same raw name; 3 shared commits,train,0
+megavul,m6w6/ext-http,exthttp,ext-http,confirmed,1 shared commits,test,0
+megavul,madler/pigz,pigz,pigz,confirmed,1 shared commits,train,0
+megavul,maekitalo/tntnet,tntnet,tntnet,confirmed,1 shared commits,test,0
+megavul,mariadb-corporation/mariadb-connector-c,mariadbconnectorc,mariadb-connector-c,confirmed,1 shared commits,train,0
+megavul,memcached,memcached,memcached,confirmed,same raw name; 5 shared commits,val,10
+megavul,merbanan/rtl_433,rtl433,rtl_433,confirmed,2 shared commits,train,0
+megavul,michaelforney/samurai,samurai,samurai,confirmed,2 shared commits,val,5
+megavul,michaelrsweet/htmldoc,htmldoc,htmldoc,confirmed,3 shared commits,train,29
+megavul,milkytracker/MilkyTracker,milkytracker,MilkyTracker,confirmed,3 shared commits,train,1
+megavul,minetest,minetest,minetest,confirmed,same raw name; 2 shared commits,train,0
+megavul,miniupnp,miniupnp,miniupnp,confirmed,same raw name; 9 shared commits,train,7
+megavul,mintty,mintty,mintty,confirmed,same raw name; 1 shared commits,train,1
+megavul,mity/md4c,md4c,md4c,confirmed,1 shared commits,train,7
+megavul,mjg59/pupnp-code,pupnpcode,pupnp-code,confirmed,1 shared commits,val,0
+megavul,mltframework/shotcut,shotcut,shotcut,confirmed,1 shared commits,val,0
+megavul,mm2/Little-CMS,littlecms,Little-CMS,confirmed,4 shared commits,val,2
+megavul,mobile-shell/mosh,mosh,mosh,confirmed,1 shared commits,train,0
+megavul,mongodb/mongo,mongo,mongo,confirmed,2 shared commits,train,0
+megavul,mongodb/mongo-c-driver,mongocdriver,mongo-c-driver,confirmed,1 shared commits,train,1
+megavul,monkey,monkey,monkey,confirmed,same raw name; 2 shared commits,train,0
+megavul,mono,mono,mono,confirmed,same raw name; 7 shared commits,test,8
+megavul,mpv-player/mpv,mpv,mpv,confirmed,1 shared commits,train,1
+megavul,mruby,mruby,mruby,confirmed,same raw name; 13 shared commits,train,30
+megavul,mumble-voip/mumble,mumble,mumble,confirmed,2 shared commits,train,6
+megavul,muttmua/mutt,mutt,mutt,confirmed,6 shared commits,train,2
+megavul,mysql/mysql-server,mysqlserver,mysql-server,confirmed,2 shared commits,test,3
+megavul,mz-automation/libiec61850,libiec61850,libiec61850,confirmed,2 shared commits,train,15
+megavul,nanopb,nanopb,nanopb,confirmed,same raw name; 3 shared commits,train,2
+megavul,nbdkit,nbdkit,nbdkit,confirmed,same raw name; 2 shared commits,train,0
+megavul,nbdkit/libnbd,libnbd,libnbd,confirmed,2 shared commits,train,9
+megavul,neocturne/fastd,fastd,fastd,confirmed,1 shared commits,train,0
+megavul,neomutt,neomutt,neomutt,confirmed,same raw name; 15 shared commits,train,0
+megavul,net-snmp,netsnmp,net-snmp,confirmed,same raw name; 3 shared commits,train,10
+megavul,netblue30/firejail,firejail,firejail,confirmed,3 shared commits,train,0
+megavul,netdata,netdata,netdata,confirmed,same raw name; 1 shared commits,test,0
+megavul,nghttp2,nghttp2,nghttp2,confirmed,same raw name; 1 shared commits,train,0
+megavul,nginx,nginx,nginx,confirmed,same raw name; 3 shared commits,train,3
+megavul,nginx/njs,njs,njs,confirmed,17 shared commits,train,50
+megavul,nih-at/libzip,libzip,libzip,confirmed,2 shared commits,test,2
+megavul,nmap,nmap,nmap,confirmed,same raw name; 1 shared commits,test,0
+megavul,npat-efault/picocom,picocom,picocom,confirmed,1 shared commits,train,2
+megavul,ntop/nDPI,ndpi,nDPI,confirmed,9 shared commits,train,0
+megavul,ntop/ntopng,ntopng,ntopng,confirmed,2 shared commits,val,1
+megavul,ntp-project/ntp,ntp,ntp,confirmed,1 shared commits,train,2
+megavul,nu774/fdkaac,fdkaac,fdkaac,confirmed,1 shared commits,val,4
+megavul,ocaml,ocaml,ocaml,confirmed,same raw name; 1 shared commits,train,0
+megavul,ohler55/agoo,agoo,agoo,confirmed,1 shared commits,train,10
+megavul,ompl,ompl,ompl,confirmed,same raw name; 1 shared commits,train,1
+megavul,open-iscsi/tcmu-runner,tcmurunner,tcmu-runner,confirmed,2 shared commits,val,6
+megavul,open5gs,open5gs,open5gs,confirmed,same raw name; 2 shared commits,train,10
+megavul,open62541,open62541,open62541,confirmed,same raw name; 1 shared commits,train,3
+megavul,openSUSE/libsolv,libsolv,libsolv,confirmed,1 shared commits,val,1
+megavul,openbsd/src,src,src,confirmed,5 shared commits,train,25
+megavul,opencv,opencv,opencv,confirmed,same raw name; 5 shared commits,train,35
+megavul,openenclave,openenclave,openenclave,confirmed,same raw name,test,1
+megavul,openrazer,openrazer,openrazer,confirmed,same raw name; 1 shared commits,train,1
+megavul,openresty/lua-nginx-module,luanginxmodule,lua-nginx-module,confirmed,1 shared commits,train,2
+megavul,openscad,openscad,openscad,confirmed,same raw name; 2 shared commits,test,0
+megavul,openssh/openssh-portable,opensshportable,openssh-portable,confirmed,5 shared commits,test,21
+megavul,openssl,openssl,openssl,confirmed,same raw name; 77 shared commits,test,79
+megavul,openthread,openthread,openthread,confirmed,same raw name; 2 shared commits,test,0
+megavul,openvswitch/ovs,ovs,ovs,confirmed,3 shared commits,train,4
+megavul,openzfs/zfs,zfs,zfs,confirmed,1 shared commits,train,4
+megavul,osquery,osquery,osquery,confirmed,same raw name; 1 shared commits,train,2
+megavul,owasp-modsecurity/ModSecurity,modsecurity,ModSecurity,confirmed,3 shared commits,train,0
+megavul,owntone/owntone-server,owntoneserver,owntone-server,confirmed,1 shared commits,train,1
+megavul,pediapress/pyfribidi,pyfribidi,pyfribidi,confirmed,1 shared commits,train,1
+megavul,perl5-dbi/DBD-mysql,dbdmysql,DBD-mysql,confirmed,4 shared commits,train,3
+megavul,pgbouncer,pgbouncer,pgbouncer,confirmed,same raw name; 2 shared commits,train,0
+megavul,phaag/nfdump,nfdump,nfdump,confirmed,1 shared commits,train,5
+megavul,php/php-src,phpsrc,php-src,confirmed,105 shared commits,train,146
+megavul,phusion/passenger,passenger,passenger,confirmed,5 shared commits,val,2
+megavul,piastry/cifs-utils,cifsutils,cifs-utils,confirmed,1 shared commits,train,1
+megavul,pjsip/pjproject,pjproject,pjproject,confirmed,15 shared commits,test,35
+megavul,plougher/squashfs-tools,squashfstools,squashfs-tools,confirmed,2 shared commits,test,0
+megavul,pnggroup/libpng,libpng,libpng,confirmed,1 shared commits,train,1
+megavul,pocoproject/poco,poco,poco,confirmed,1 shared commits,val,0
+megavul,polkit,,polkit,confirmed,same raw name; 1 shared commits,train,26
+megavul,poppler,,poppler,confirmed,same raw name; 11 shared commits,train,66
+megavul,postgres,postgres,postgres,confirmed,same raw name; 1 shared commits,val,7
+megavul,profanity-im/profanity,profanity,profanity,confirmed,1 shared commits,test,0
+megavul,proftpd,proftpd,proftpd,confirmed,same raw name; 2 shared commits,train,8
+megavul,projectacrn/acrn-hypervisor,acrnhypervisor,acrn-hypervisor,confirmed,2 shared commits,train,21
+megavul,pupnp,pupnp,pupnp,confirmed,same raw name; 1 shared commits,train,0
+megavul,pycrypto,pycrypto,pycrypto,confirmed,same raw name; 1 shared commits,train,1
+megavul,python-pillow/Pillow,pillow,Pillow,confirmed,11 shared commits,train,15
+megavul,python/cpython,cpython,cpython,confirmed,1 shared commits,train,21
+megavul,python/typed_ast,typedast,typed_ast,confirmed,1 shared commits,test,2
+megavul,qbittorrent/qBittorrent,qbittorrent,qBittorrent,confirmed,2 shared commits,val,1
+megavul,qemu,qemu,qemu,confirmed,same raw name; 60 shared commits,train,92
+megavul,qemu-project/qemu,qemu,qemu,confirmed,7 shared commits,train,9
+megavul,qpdf,qpdf,qpdf,confirmed,same raw name; 6 shared commits,train,13
+megavul,quassel,quassel,quassel,confirmed,same raw name; 2 shared commits,train,3
+megavul,radareorg/radare2,radare2,radare2,confirmed,78 shared commits,train,81
+megavul,radvd-project/radvd,radvd,radvd,confirmed,1 shared commits,train,1
+megavul,randombit/botan,botan,botan,confirmed,1 shared commits,train,5
+megavul,rawstudio,rawstudio,rawstudio,confirmed,same raw name; 2 shared commits,train,1
+megavul,redis,redis,redis,confirmed,same raw name; 18 shared commits,test,22
+megavul,resiprocate,resiprocate,resiprocate,confirmed,same raw name; 1 shared commits,train,2
+megavul,rizinorg/rizin,rizin,rizin,confirmed,5 shared commits,train,4
+megavul,roehling/postsrsd,postsrsd,postsrsd,confirmed,2 shared commits,train,1
+megavul,rofl0r/proxychains-ng,proxychainsng,proxychains-ng,confirmed,1 shared commits,train,0
+megavul,rpm-software-management/libcomps,libcomps,libcomps,confirmed,1 shared commits,train,0
+megavul,rpm-software-management/rpm,rpm,rpm,confirmed,5 shared commits,val,0
+megavul,rsyslog,rsyslog,rsyslog,confirmed,same raw name; 1 shared commits,train,3
+megavul,ruby,ruby,ruby,confirmed,same raw name; 2 shared commits,train,7
+megavul,ruby/openssl,openssl,openssl,confirmed,1 shared commits,test,2
+megavul,ruven/iipsrv,iipsrv,iipsrv,confirmed,2 shared commits,train,0
+megavul,rzkn/libtiff,libtiff,libtiff,confirmed,1 shared commits,val,0
+megavul,saitoha/libsixel,libsixel,libsixel,confirmed,3 shared commits,train,18
+megavul,samtools/htslib,htslib,htslib,confirmed,1 shared commits,train,1
+megavul,sass/libsass,libsass,libsass,confirmed,1 shared commits,train,20
+megavul,screen,screen,screen,confirmed,same raw name,train,0
+megavul,sddm,sddm,sddm,confirmed,same raw name; 2 shared commits,train,5
+megavul,sektioneins/suhosin,suhosin,suhosin,confirmed,1 shared commits,train,0
+megavul,sgminer-dev/sgminer,sgminer,sgminer,confirmed,3 shared commits,test,0
+megavul,shadow-maint/shadow,shadow,shadow,confirmed,1 shared commits,train,2
+megavul,shadowsocks/shadowsocks-libev,shadowsockslibev,shadowsocks-libev,confirmed,1 shared commits,train,2
+megavul,shellinabox,shellinabox,shellinabox,confirmed,same raw name; 1 shared commits,train,3
+megavul,silnrsi/graphite,graphite,graphite,confirmed,1 shared commits,test,0
+megavul,sipa/bitcoin,bitcoin,bitcoin,confirmed,1 shared commits,train,0
+megavul,skvadrik/re2c,re2c,re2c,confirmed,1 shared commits,train,0
+megavul,sleuthkit,sleuthkit,sleuthkit,confirmed,same raw name; 2 shared commits,train,6
+megavul,slicer69/doas,doas,doas,confirmed,2 shared commits,test,3
+megavul,snapcore/snapd,snapd,snapd,confirmed,1 shared commits,train,1
+megavul,sonicdoe/detect-character-encoding,detectcharacterencoding,detect-character-encoding,confirmed,2 shared commits,train,0
+megavul,sparklemotion/nokogiri,nokogiri,nokogiri,confirmed,1 shared commits,test,5
+megavul,spice,,spice,confirmed,same raw name,train,3
+megavul,sprinfall/webcc,webcc,webcc,confirmed,1 shared commits,val,1
+megavul,sqlite,sqlite,sqlite,confirmed,same raw name; 10 shared commits,train,0
+megavul,squid-cache/squid,squid,squid,confirmed,1 shared commits,val,15
+megavul,sshock/AFFLIBv3,afflibv3,AFFLIBv3,confirmed,1 shared commits,test,0
+megavul,stachenov/quazip,quazip,quazip,confirmed,1 shared commits,train,0
+megavul,stefanberger/swtpm,swtpm,swtpm,confirmed,1 shared commits,train,1
+megavul,stephane/libmodbus,libmodbus,libmodbus,confirmed,2 shared commits,train,0
+megavul,stoth68000/media-tree,mediatree,media-tree,confirmed,1 shared commits,train,0
+megavul,strukturag/libde265,libde265,libde265,confirmed,3 shared commits,train,18
+megavul,strukturag/libheif,libheif,libheif,confirmed,3 shared commits,train,2
+megavul,swaywm/swaylock,swaylock,swaylock,confirmed,1 shared commits,train,0
+megavul,syoyo/tinyexr,tinyexr,tinyexr,confirmed,1 shared commits,test,14
+megavul,syoyo/tinygltf,tinygltf,tinygltf,confirmed,1 shared commits,train,0
+megavul,sysstat,sysstat,sysstat,confirmed,same raw name; 3 shared commits,train,1
+megavul,systemd,,systemd,confirmed,same raw name,train,4
+megavul,systemd,systemd,systemd,confirmed,same raw name; 10 shared commits,train,18
+megavul,taglib,taglib,taglib,confirmed,same raw name; 3 shared commits,train,0
+megavul,tar,tar,tar,confirmed,same raw name; 2 shared commits,train,8
+megavul,tats/w3m,w3m,w3m,confirmed,17 shared commits,train,41
+megavul,tbeu/matio,matio,matio,confirmed,3 shared commits,train,7
+megavul,teeworlds,teeworlds,teeworlds,confirmed,same raw name; 3 shared commits,train,7
+megavul,tensorflow,tensorflow,tensorflow,confirmed,same raw name; 183 shared commits,test,147
+megavul,tensorflow/tflite-micro,tflitemicro,tflite-micro,confirmed,1 shared commits,train,0
+megavul,the-tcpdump-group/libpcap,libpcap,libpcap,confirmed,6 shared commits,train,4
+megavul,the-tcpdump-group/tcpdump,tcpdump,tcpdump,confirmed,95 shared commits,train,179
+megavul,thorfdbg/libjpeg,libjpeg,libjpeg,confirmed,5 shared commits,val,3
+megavul,tildearrow/furnace,furnace,furnace,confirmed,1 shared commits,train,0
+megavul,tillkamppeter/ippusbxd,ippusbxd,ippusbxd,confirmed,1 shared commits,train,0
+megavul,tindy2013/subconverter,subconverter,subconverter,confirmed,1 shared commits,train,0
+megavul,tinyproxy,tinyproxy,tinyproxy,confirmed,same raw name; 1 shared commits,train,1
+megavul,tmux,tmux,tmux,confirmed,same raw name; 1 shared commits,train,1
+megavul,torproject/tor,tor,tor,confirmed,5 shared commits,test,6
+megavul,torvalds/linux,linux,linux,confirmed,1087 shared commits,train,854
+megavul,torvalds/linux,linux,linux-2.6,confirmed,19 shared commits,train,854
+megavul,torvalds/linux,linux,net,confirmed,15 shared commits,train,854
+megavul,torvalds/linux,linux,sound,confirmed,4 shared commits,train,854
+megavul,torvalds/linux,linux,tip,confirmed,3 shared commits,val,854
+megavul,torvalds/linux,linux,kvm,confirmed,6 shared commits,train,854
+megavul,torvalds/linux,linux,media_tree,confirmed,1 shared commits,train,854
+megavul,torvalds/linux,linux,linux-stable,confirmed,7 shared commits,train,854
+megavul,torvalds/linux,linux,tty,confirmed,1 shared commits,train,854
+megavul,torvalds/linux,linux,linux-next,confirmed,2 shared commits,test,854
+megavul,torvalds/linux,linux,nf,confirmed,1 shared commits,train,854
+megavul,torvalds/linux,linux,net-next,confirmed,1 shared commits,train,854
+megavul,torvalds/linux,linux,user-namespace,confirmed,2 shared commits,train,854
+megavul,torvalds/linux,linux,target-pending,confirmed,1 shared commits,train,854
+megavul,torvalds/linux,linuxkernelgitstablelinux,linux-2.6,confirmed,14 shared commits,train,37
+megavul,torvalds/linux,linuxkernelgittorvaldslinux,linux-2.6,confirmed,48 shared commits,train,345
+megavul,torvalds/linux,linuxstable,linux,confirmed,7 shared commits,train,1
+megavul,transmission,transmission,transmission,confirmed,same raw name; 1 shared commits,train,0
+megavul,troglobit/ssdp-responder,ssdpresponder,ssdp-responder,confirmed,1 shared commits,train,0
+megavul,troglobit/uftpd,uftpd,uftpd,confirmed,2 shared commits,train,1
+megavul,u-boot,uboot,u-boot,confirmed,same raw name; 2 shared commits,train,0
+megavul,uNetworking/uWebSockets,uwebsockets,uWebSockets,confirmed,1 shared commits,train,1
+megavul,uclouvain/openjpeg,openjpeg,openjpeg,confirmed,23 shared commits,train,17
+megavul,udisks,,udisks,confirmed,same raw name,val,4
+megavul,unbit/uwsgi,uwsgi,uwsgi,confirmed,1 shared commits,test,0
+megavul,unicode-org/icu,icu,icu,confirmed,1 shared commits,val,1
+megavul,unicorn-engine/unicorn,unicorn,unicorn,confirmed,2 shared commits,train,1
+megavul,upx,upx,upx,confirmed,same raw name; 9 shared commits,train,48
+megavul,util-linux,utillinux,util-linux,confirmed,same raw name; 6 shared commits,train,1
+megavul,vadz/libtiff,libtiff,libtiff,confirmed,14 shared commits,val,28
+megavul,varnish/Varnish-Cache,varnishcache,Varnish-Cache,confirmed,1 shared commits,train,0
+megavul,varnishcache/varnish-cache,varnishcache,varnish-cache,confirmed,2 shared commits,val,5
+megavul,vgropp/bwm-ng,bwmng,bwm-ng,confirmed,1 shared commits,val,0
+megavul,videolan/vlc,vlc,vlc,confirmed,4 shared commits,train,0
+megavul,vim,vim,vim,confirmed,same raw name; 113 shared commits,test,252
+megavul,virglrenderer,,virglrenderer,confirmed,same raw name; 4 shared commits,train,17
+megavul,vmg/redcarpet,redcarpet,redcarpet,confirmed,1 shared commits,train,1
+megavul,vslavik/winsparkle,winsparkle,winsparkle,confirmed,1 shared commits,train,0
+megavul,wbx-github/uclibc-ng,uclibcng,uclibc-ng,confirmed,1 shared commits,test,2
+megavul,weechat,weechat,weechat,confirmed,same raw name; 6 shared commits,test,8
+megavul,weidai11/cryptopp,cryptopp,cryptopp,confirmed,2 shared commits,train,4
+megavul,wesnoth,wesnoth,wesnoth,confirmed,same raw name; 2 shared commits,train,0
+megavul,wez/atomicparsley,atomicparsley,atomicparsley,confirmed,1 shared commits,train,4
+megavul,wget,wget,wget,confirmed,same raw name; 5 shared commits,train,4
+megavul,winscp,winscp,winscp,confirmed,same raw name; 1 shared commits,val,0
+megavul,wireshark,wireshark,wireshark,confirmed,same raw name; 22 shared commits,test,738
+megavul,wkhtmltopdf,wkhtmltopdf,wkhtmltopdf,confirmed,same raw name; 1 shared commits,train,1
+megavul,wolfSSL/wolfMQTT,wolfmqtt,wolfMQTT,confirmed,1 shared commits,train,0
+megavul,wolfSSL/wolfssh,wolfssh,wolfssh,confirmed,1 shared commits,train,5
+megavul,wolfSSL/wolfssl,wolfssl,wolfssl,confirmed,3 shared commits,train,13
+megavul,wolkykim/qdecoder,qdecoder,qdecoder,confirmed,1 shared commits,train,0
+megavul,xelerance/Openswan,openswan,Openswan,confirmed,1 shared commits,train,0
+megavul,xfce-mirror/thunar,thunar,thunar,confirmed,1 shared commits,train,1
+megavul,xfs/xfs-linux,xfslinux,linux,confirmed,3 shared commits,train,4
+megavul,xkbcommon/libxkbcommon,libxkbcommon,libxkbcommon,confirmed,9 shared commits,train,9
+megavul,xorg/lib/libX11,,libx11,confirmed,1 shared commits,train,29
+megavul,xorg/xserver,,xorg-xserver,confirmed,same normalized name,train,46
+megavul,xorg/xserver,,xserver,confirmed,2 shared commits,train,46
+megavul,xrootd,xrootd,xrootd,confirmed,same raw name; 1 shared commits,train,0
+megavul,yhirose/cpp-peglib,cpppeglib,cpp-peglib,confirmed,2 shared commits,train,0
+megavul,zcash,zcash,zcash,confirmed,same raw name; 1 shared commits,train,0
+megavul,znc,znc,znc,confirmed,same raw name; 9 shared commits,train,0
+megavul,ClusterLabs/libqb,libqb,libqb,uncertain,repository name in link,val,1
+megavul,ClusterLabs/pacemaker,pacemaker,pacemaker,uncertain,repository name in link,train,4
+megavul,FransUrbo/zfs,zfs,zfs,uncertain,repository name in link,train,1
+megavul,GNOME/evolution,evolution,evolution,uncertain,repository name in link,val,1
+megavul,GNOME/gdm,gdm,gdm,uncertain,repository name in link,train,9
+megavul,GNOME/glib-networking,glibnetworking,glib-networking,uncertain,repository name in link,train,1
+megavul,GNOME/gvfs,gvfs,gvfs,uncertain,repository name in link,train,7
+megavul,GNOME/vte,vte,vte,uncertain,repository name in link,train,2
+megavul,Matthias-Wandel/jhead,jhead,jhead,uncertain,repository name in link,test,3
+megavul,OpenPrinting/cups,cups,cups,uncertain,repository name in link,train,0
+megavul,SSSD/sssd,sssd,sssd,uncertain,repository name in link,train,0
+megavul,Seagate/cortx-s3server,cortxs3server,cortx-s3server,uncertain,repository name in link,train,0
+megavul,TigerVNC/tigervnc,tigervnc,tigervnc,uncertain,repository name in link,test,20
+megavul,UIKit0/libplist,libplist,libplist,uncertain,repository name in link,val,0
+megavul,adaptivecomputing/torque,torque,torque,uncertain,repository name in link,val,1
+megavul,android,flac,flac,uncertain,repository name in link,train,1
+megavul,android,jhead,jhead,uncertain,repository name in link,test,1
+megavul,android,libvpx,libvpx,uncertain,repository name in link,train,5
+megavul,android,libxml2,libxml2,uncertain,repository name in link,train,6
+megavul,apache/subversion,subversion,subversion,uncertain,repository name in link,train,1
+megavul,apache/trafficserver,trafficserver,trafficserver,uncertain,repository name in link,train,18
+megavul,birkelund/qemu,qemu,qemu,uncertain,repository name in link,train,1
+megavul,bratsche/pango,pango,pango,uncertain,repository name in link,train,1
+megavul,cacalabs/libcaca,libcaca,libcaca,uncertain,repository name in link,test,7
+megavul,cesanta/mongoose-os,mongooseos,mongoose-os,uncertain,repository name in link,test,1
+megavul,cisco/libsrtp,libsrtp,libsrtp,uncertain,repository name in link,val,3
+megavul,cloudbase/ovs,ovs,ovs,uncertain,repository name in link,train,1
+megavul,cyrusimap/cyrus-sasl,cyrussasl,cyrus-sasl,uncertain,repository name in link,train,1
+megavul,eProsima/Fast-DDS,fastdds,Fast-DDS,uncertain,repository name in link,train,2
+megavul,eclipse-openj9/openj9,openj9,openj9,uncertain,repository name in link,train,26
+megavul,esnet/iperf,iperf,iperf,uncertain,repository name in link,train,1
+megavul,git,git,libgit2,uncertain,similar name,train,0
+megavul,git,gitgit,libgit2,uncertain,similar name,train,0
+megavul,gpg/libgcrypt,libgcrypt,libgcrypt,uncertain,repository name in link,test,7
+megavul,justdan96/tsMuxer,tsmuxer,tsMuxer,uncertain,repository name in link,val,16
+megavul,kennylevinsen/seatd,seatd,seatd,uncertain,repository name in link,train,1
+megavul,kernel/git/arm64/linux,linux,linux,uncertain,repository name in link,train,0
+megavul,kernel/git/broonie/sound,sound,sound,uncertain,repository name in link,train,0
+megavul,kernel/git/chao/linux,linux,linux,uncertain,repository name in link,train,1
+megavul,kernel/git/netfilter/nf-next,nfnext,nf-next,uncertain,repository name in link,train,1
+megavul,kernel/git/pabeni/net-next,netnext,net-next,uncertain,repository name in link,train,2
+megavul,kernel/git/wireless/wireless,wireless,wireless,uncertain,repository name in link,train,7
+megavul,koral--/android-gif-drawable,androidgifdrawable,android-gif-drawable,uncertain,repository name in link,train,0
+megavul,lh3/bwa,bwa,bwa,uncertain,repository name in link,train,0
+megavul,libexif,libexif,exif,uncertain,similar name,train,13
+megavul,libgit2,libgit2,git,uncertain,similar name,train,3
+megavul,libidn,libidn,libidn2,uncertain,similar name,train,8
+megavul,libssh2,libssh2,libssh,uncertain,similar name,train,4
+megavul,libtom/libtomcrypt,libtomcrypt,libtomcrypt,uncertain,repository name in link,train,1
+megavul,litespeedtech/lsquic,lsquic,lsquic,uncertain,repository name in link,train,0
+megavul,madler/zlib,zlib,zlib,uncertain,repository name in link,train,1
+megavul,mjg59/linux,linux,linux,uncertain,repository name in link,train,4
+megavul,nodejs/node,node,node,uncertain,repository name in link,train,5
+megavul,nothings/stb,stb,stb,uncertain,repository name in link,train,15
+megavul,pbatard/rufus,rufus,rufus,uncertain,repository name in link,train,0
+megavul,percona/percona-xtrabackup,perconaxtrabackup,percona-xtrabackup,uncertain,repository name in link,train,1
+megavul,qt/qtbase,qtbase,qtbase,uncertain,repository name in link,train,0
+megavul,rockcarry/ffjpeg,ffjpeg,ffjpeg,uncertain,repository name in link,train,6
+megavul,samba-team/samba,samba,samba,uncertain,repository name in link,train,4
+megavul,storaged-project/udisks,udisks,udisks,uncertain,repository name in link,val,1
+megavul,stoth68000/media-tree,mediatree,media_tree,uncertain,repository name in link,train,0
+megavul,sudo-project/sudo,sudo,sudo,uncertain,repository name in link,train,1
+megavul,swoole/swoole-src,swoolesrc,swoole-src,uncertain,repository name in link,train,8
+megavul,szukw000/openjpeg,openjpeg,openjpeg,uncertain,repository name in link,train,8
+megavul,torvalds/linux,linuxnext,linux-next,uncertain,repository name in link,test,5
+megavul,torvalds/linux,linuxstable,linux-stable,uncertain,repository name in link,train,1
+megavul,ueno/libfep,libfep,libfep,uncertain,repository name in link,train,2
+megavul,umlaeute/v4l2loopback,v4l2loopback,v4l2loopback,uncertain,repository name in link,train,2
+megavul,varnish/Varnish-Cache,varnishcache,varnish-cache,uncertain,repository name in link,val,0
+megavul,varnishcache/varnish-cache,varnishcache,Varnish-Cache,uncertain,repository name in link,train,5
+megavul,webmproject/libvpx,libvpx,libvpx,uncertain,repository name in link,train,3
+megavul,xiph/flac,flac,flac,uncertain,repository name in link,train,2
+megavul,zephyrproject-rtos/zephyr,zephyr,zephyr,uncertain,repository name in link,train,15
+megavul,zherczeg/jerryscript,jerryscript,jerryscript,uncertain,repository name in link,test,1
+megavul,zmanda/amanda,amanda,amanda,uncertain,repository name in link,train,3

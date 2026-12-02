@@ -1,0 +1,10 @@
+dataset_a,dataset_b,level,shared_codes,affected_a,affected_b,pairs
+diversevul,bigvul,raw,0,0,0,0
+diversevul,bigvul,whitespace,4001,4008,4004,4012
+diversevul,bigvul,normalized,4230,4239,4235,4246
+diversevul,megavul,raw,5368,5368,5450,5450
+diversevul,megavul,whitespace,5604,5621,5715,5741
+diversevul,megavul,normalized,5661,5678,5775,5801
+bigvul,megavul,raw,0,0,0,0
+bigvul,megavul,whitespace,2650,2655,2686,2699
+bigvul,megavul,normalized,3128,3135,3172,3190

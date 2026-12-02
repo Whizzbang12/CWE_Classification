@@ -1,0 +1,16 @@
+budget,labeled_historical,labeled_controlled,labeled_in_both
+frac0.05_seed0,580,578,79
+frac0.05_seed1,580,578,67
+frac0.05_seed2,580,578,62
+frac0.05_seed3,580,578,78
+frac0.05_seed4,580,578,65
+frac0.1_seed0,1154,1152,214
+frac0.1_seed1,1154,1152,225
+frac0.1_seed2,1154,1152,205
+frac0.1_seed3,1154,1152,232
+frac0.1_seed4,1154,1152,197
+frac0.25_seed0,2883,2876,926
+frac0.25_seed1,2883,2876,941
+frac0.25_seed2,2883,2876,932
+frac0.25_seed3,2883,2876,1024
+frac0.25_seed4,2883,2876,942

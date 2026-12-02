@@ -1,0 +1,10 @@
+{
+  "config": {
+    "features": "codebert_cls",
+    "max_iter": 1000,
+    "seed": 42
+  },
+  "finished": "2026-11-29 20:03:28",
+  "seconds": 253.9,
+  "iterations": 706
+}

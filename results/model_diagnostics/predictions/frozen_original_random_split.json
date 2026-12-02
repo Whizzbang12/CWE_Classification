@@ -1,0 +1,10 @@
+{
+  "config": {
+    "features": "codebert_cls",
+    "test_size": 0.2,
+    "seed": 42
+  },
+  "finished": "2026-11-29 20:08:28",
+  "seconds": 299.5,
+  "iterations": 804
+}

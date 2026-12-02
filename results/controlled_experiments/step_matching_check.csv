@@ -1,0 +1,61 @@
+protocol,encoder,fraction,seed,arms,steps,same_steps,same_checkpoint_steps,same_loss_and_schedule
+confirmation,codebert,5,0,long ssl ssllong,2010,True,True,True
+confirmation,codebert,5,1,long ssl ssllong,2010,True,True,True
+confirmation,codebert,5,2,long ssl ssllong,2010,True,True,True
+confirmation,codebert,5,3,long ssl ssllong,2010,True,True,True
+confirmation,codebert,5,4,long ssl ssllong,2010,True,True,True
+confirmation,codebert,10,0,long ssl ssllong,2340,True,True,True
+confirmation,codebert,10,1,long ssl ssllong,2340,True,True,True
+confirmation,codebert,10,2,long ssl ssllong,2340,True,True,True
+confirmation,codebert,10,3,long ssl ssllong,2340,True,True,True
+confirmation,codebert,10,4,long ssl ssllong,2340,True,True,True
+confirmation,codebert,25,0,long ssl ssllong,3350,True,True,True
+confirmation,codebert,25,1,long ssl ssllong,3350,True,True,True
+confirmation,codebert,25,2,long ssl ssllong,3350,True,True,True
+confirmation,codebert,25,3,long ssl ssllong,3350,True,True,True
+confirmation,codebert,25,4,long ssl ssllong,3350,True,True,True
+controlled,codebert,5,0,long ssl sslclass ssllong sslpool,1730,True,True,True
+controlled,codebert,5,1,long ssl sslclass ssllong sslpool,1730,True,True,True
+controlled,codebert,5,2,long ssl sslclass ssllong sslpool,1730,True,True,True
+controlled,codebert,5,3,long ssl sslclass ssllong sslpool,1730,True,True,True
+controlled,codebert,5,4,long ssl sslclass ssllong sslpool,1730,True,True,True
+controlled,codebert,10,0,long ssl sslclass ssllong sslpool,2010,True,True,True
+controlled,codebert,10,1,long ssl sslclass ssllong sslpool,2010,True,True,True
+controlled,codebert,10,2,long ssl sslclass ssllong sslpool,2010,True,True,True
+controlled,codebert,10,3,long ssl sslclass ssllong sslpool,2010,True,True,True
+controlled,codebert,10,4,long ssl sslclass ssllong sslpool,2010,True,True,True
+controlled,codebert,25,0,long ssl sslclass ssllong sslpool,2880,True,True,True
+controlled,codebert,25,1,long ssl sslclass ssllong sslpool,2880,True,True,True
+controlled,codebert,25,2,long ssl sslclass ssllong sslpool,2880,True,True,True
+controlled,codebert,25,3,long ssl sslclass ssllong sslpool,2880,True,True,True
+controlled,codebert,25,4,long ssl sslclass ssllong sslpool,2880,True,True,True
+controlled,unixcoder,5,0,long ssl,1730,True,True,True
+controlled,unixcoder,5,1,long ssl,1730,True,True,True
+controlled,unixcoder,5,2,long ssl,1730,True,True,True
+controlled,unixcoder,5,3,long ssl,1730,True,True,True
+controlled,unixcoder,5,4,long ssl,1730,True,True,True
+controlled,unixcoder,10,0,long ssl,2010,True,True,True
+controlled,unixcoder,10,1,long ssl,2010,True,True,True
+controlled,unixcoder,10,2,long ssl,2010,True,True,True
+controlled,unixcoder,10,3,long ssl,2010,True,True,True
+controlled,unixcoder,10,4,long ssl,2010,True,True,True
+controlled,unixcoder,25,0,long ssl,2880,True,True,True
+controlled,unixcoder,25,1,long ssl,2880,True,True,True
+controlled,unixcoder,25,2,long ssl,2880,True,True,True
+controlled,unixcoder,25,3,long ssl,2880,True,True,True
+controlled,unixcoder,25,4,long ssl,2880,True,True,True
+single_label,codebert,5,0,long ssl,1290,True,True,True
+single_label,codebert,5,1,long ssl,1290,True,True,True
+single_label,codebert,5,2,long ssl,1290,True,True,True
+single_label,codebert,5,3,long ssl,1290,True,True,True
+single_label,codebert,5,4,long ssl,1290,True,True,True
+single_label,codebert,10,0,long ssl,1500,True,True,True
+single_label,codebert,10,1,long ssl,1500,True,True,True
+single_label,codebert,10,2,long ssl,1500,True,True,True
+single_label,codebert,10,3,long ssl,1500,True,True,True
+single_label,codebert,10,4,long ssl,1500,True,True,True
+single_label,codebert,25,0,long ssl,2140,True,True,True
+single_label,codebert,25,1,long ssl,2140,True,True,True
+single_label,codebert,25,2,long ssl,2140,True,True,True
+single_label,codebert,25,3,long ssl,2140,True,True,True
+single_label,codebert,25,4,long ssl,2140,True,True,True

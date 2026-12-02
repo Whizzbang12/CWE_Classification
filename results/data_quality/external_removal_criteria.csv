@@ -1,0 +1,13 @@
+dataset,criterion,functions_with_it,removed_when_applied_in_this_order
+bigvul,project_in_train,1041,1041
+bigvul,project_in_val,290,117
+bigvul,uncertain_project_in_train_or_val,627,430
+bigvul,commit_in_train_or_val,323,2
+bigvul,identical_code_in_train_or_val,165,1
+bigvul,near_duplicate_in_train_or_val,307,25
+megavul,project_in_train,4808,4808
+megavul,project_in_val,1574,464
+megavul,uncertain_project_in_train_or_val,238,204
+megavul,commit_in_train_or_val,1603,2
+megavul,identical_code_in_train_or_val,41,0
+megavul,near_duplicate_in_train_or_val,1907,18

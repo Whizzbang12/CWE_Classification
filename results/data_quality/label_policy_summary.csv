@@ -1,0 +1,6 @@
+policy,functions,removed_compared_with_original,added_compared_with_original,changed_labels,classes,rare_classes,common_classes,train_functions,train_classes,train_rare_classes,train_rare_functions,val_functions,val_classes,val_rare_classes,val_rare_functions,test_functions,test_classes,test_rare_classes,test_rare_functions
+original,15597,0.0,0.0,0.0,82,47,35,11484,82,47.0,1110.0,1689,55,21.0,136.0,2424,65,33.0,306.0
+train_rarest,15638,0.0,41.0,18.0,82,47,35,11484,82,47.0,1110.0,1690,54,20.0,137.0,2464,65,33.0,313.0
+train_most_frequent,15643,157.0,203.0,3990.0,66,36,30,11476,66,36.0,868.0,1696,46,16.0,164.0,2471,47,20.0,109.0
+single_label_only,11443,4154.0,0.0,0.0,65,37,28,8550,65,37.0,873.0,1378,45,18.0,197.0,1515,47,22.0,126.0
+all_labels,15821,,,,84,46,38,11565,84,,,1708,57,,,2548,68,,

@@ -1,0 +1,151 @@
+cwe,valid_format,in_list,kind,abstraction,status,mapping_usage,name,broad_or_discouraged,status_in_5_0,deprecated,one_of_82_classes
+CWE-1021,True,True,weakness,Base,Incomplete,Allowed,Improper Restriction of Rendered UI Layers or Frames,False,Incomplete,False,False
+CWE-113,True,True,weakness,Variant,Incomplete,Allowed,Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Request/Response Splitting'),False,Incomplete,False,False
+CWE-116,True,True,weakness,Class,Draft,Allowed-with-Review,Improper Encoding or Escaping of Output,False,Draft,False,False
+CWE-1187,True,True,weakness,Base,Deprecated,Prohibited,DEPRECATED: Use of Uninitialized Resource,True,Deprecated,True,False
+CWE-119,True,True,weakness,Class,Stable,Discouraged,Improper Restriction of Operations within the Bounds of a Memory Buffer,True,Stable,False,True
+CWE-120,True,True,weakness,Base,Incomplete,Allowed-with-Review,Buffer Copy without Checking Size of Input ('Classic Buffer Overflow'),False,Incomplete,False,True
+CWE-121,True,True,weakness,Variant,Draft,Allowed,Stack-based Buffer Overflow,False,Draft,False,False
+CWE-122,True,True,weakness,Variant,Draft,Allowed,Heap-based Buffer Overflow,False,Draft,False,True
+CWE-125,True,True,weakness,Base,Draft,Allowed,Out-of-bounds Read,False,Draft,False,True
+CWE-126,True,True,weakness,Variant,Draft,Allowed,Buffer Over-read,False,Draft,False,False
+CWE-129,True,True,weakness,Variant,Draft,Allowed,Improper Validation of Array Index,False,Draft,False,True
+CWE-131,True,True,weakness,Base,Draft,Allowed,Incorrect Calculation of Buffer Size,False,Draft,False,False
+CWE-134,True,True,weakness,Base,Draft,Allowed,Use of Externally-Controlled Format String,False,Draft,False,True
+CWE-16,True,True,category,Category,Obsolete,Prohibited,Configuration,True,Obsolete,True,False
+CWE-17,True,True,category,Category,Deprecated,Prohibited,DEPRECATED: Code,True,Deprecated,True,True
+CWE-18,True,True,category,Category,Deprecated,Prohibited,DEPRECATED: Source Code,True,Deprecated,True,True
+CWE-189,True,True,category,Category,Draft,Prohibited,Numeric Errors,True,Draft,False,True
+CWE-19,True,True,category,Category,Draft,Prohibited,Data Processing Errors,True,Draft,False,True
+CWE-190,True,True,weakness,Base,Stable,Allowed,Integer Overflow or Wraparound,False,Stable,False,True
+CWE-191,True,True,weakness,Base,Draft,Allowed,Integer Underflow (Wrap or Wraparound),False,Draft,False,True
+CWE-193,True,True,weakness,Base,Draft,Allowed,Off-by-one Error,False,Draft,False,True
+CWE-197,True,True,weakness,Base,Incomplete,Allowed,Numeric Truncation Error,False,Incomplete,False,False
+CWE-20,True,True,weakness,Class,Stable,Discouraged,Improper Input Validation,True,Stable,False,True
+CWE-200,True,True,weakness,Class,Draft,Discouraged,Exposure of Sensitive Information to an Unauthorized Actor,True,Draft,False,True
+CWE-203,True,True,weakness,Base,Incomplete,Allowed,Observable Discrepancy,False,Incomplete,False,True
+CWE-209,True,True,weakness,Base,Draft,Allowed,Generation of Error Message Containing Sensitive Information,False,Draft,False,False
+CWE-212,True,True,weakness,Base,Incomplete,Allowed,Improper Removal of Sensitive Information Before Storage or Transfer,False,Incomplete,False,False
+CWE-216,True,True,weakness,Class,Deprecated,Prohibited,DEPRECATED: Containment Errors (Container Errors),True,Deprecated,True,False
+CWE-22,True,True,weakness,Base,Stable,Allowed-with-Review,Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'),False,Stable,False,True
+CWE-241,True,True,weakness,Base,Draft,Allowed,Improper Handling of Unexpected Data Type,False,Draft,False,True
+CWE-252,True,True,weakness,Base,Draft,Allowed,Unchecked Return Value,False,Draft,False,True
+CWE-254,True,True,category,Category,Incomplete,Prohibited,7PK - Security Features,True,Incomplete,False,True
+CWE-255,True,True,category,Category,Draft,Prohibited,Credentials Management Errors,True,Draft,False,False
+CWE-264,True,True,category,Category,Obsolete,Prohibited,"Permissions, Privileges, and Access Controls",True,Obsolete,True,True
+CWE-266,True,True,weakness,Base,Draft,Allowed,Incorrect Privilege Assignment,False,Draft,False,False
+CWE-269,True,True,weakness,Class,Draft,Discouraged,Improper Privilege Management,True,Draft,False,True
+CWE-273,True,True,weakness,Base,Incomplete,Allowed,Improper Check for Dropped Privileges,False,Incomplete,False,False
+CWE-276,True,True,weakness,Base,Draft,Allowed,Incorrect Default Permissions,False,Draft,False,True
+CWE-281,True,True,weakness,Base,Draft,Allowed,Improper Preservation of Permissions,False,Draft,False,False
+CWE-284,True,True,weakness,Pillar,Incomplete,Discouraged,Improper Access Control,True,Incomplete,False,True
+CWE-285,True,True,weakness,Class,Draft,Discouraged,Improper Authorization,True,Draft,False,True
+CWE-287,True,True,weakness,Class,Draft,Discouraged,Improper Authentication,True,Draft,False,True
+CWE-288,True,True,weakness,Base,Incomplete,Allowed,Authentication Bypass Using an Alternate Path or Channel,False,Incomplete,False,False
+CWE-290,True,True,weakness,Base,Incomplete,Allowed,Authentication Bypass by Spoofing,False,Incomplete,False,False
+CWE-294,True,True,weakness,Base,Incomplete,Allowed,Authentication Bypass by Capture-replay,False,Incomplete,False,False
+CWE-295,True,True,weakness,Base,Draft,Allowed,Improper Certificate Validation,False,Draft,False,True
+CWE-297,True,True,weakness,Variant,Incomplete,Allowed,Improper Validation of Certificate with Host Mismatch,False,Incomplete,False,False
+CWE-303,True,True,weakness,Base,Draft,Allowed,Incorrect Implementation of Authentication Algorithm,False,Draft,False,False
+CWE-307,True,True,weakness,Base,Draft,Allowed,Improper Restriction of Excessive Authentication Attempts,False,Draft,False,False
+CWE-310,True,True,category,Category,Draft,Prohibited,Cryptographic Issues,True,Draft,False,True
+CWE-311,True,True,weakness,Class,Draft,Discouraged,Missing Encryption of Sensitive Data,True,Draft,False,False
+CWE-319,True,True,weakness,Base,Draft,Allowed,Cleartext Transmission of Sensitive Information,False,Draft,False,True
+CWE-320,True,True,category,Category,Obsolete,Prohibited,Key Management Errors,True,Obsolete,True,False
+CWE-323,True,True,weakness,Base,Incomplete,Allowed,"Reusing a Nonce, Key Pair in Encryption",False,Incomplete,False,True
+CWE-326,True,True,weakness,Class,Draft,Allowed-with-Review,Inadequate Encryption Strength,False,Draft,False,False
+CWE-327,True,True,weakness,Class,Draft,Allowed-with-Review,Use of a Broken or Risky Cryptographic Algorithm,False,Draft,False,True
+CWE-330,True,True,weakness,Class,Stable,Discouraged,Use of Insufficiently Random Values,True,Stable,False,True
+CWE-331,True,True,weakness,Base,Draft,Allowed,Insufficient Entropy,False,Draft,False,False
+CWE-335,True,True,weakness,Base,Draft,Allowed,Incorrect Usage of Seeds in Pseudo-Random Number Generator (PRNG),False,Draft,False,False
+CWE-345,True,True,weakness,Class,Draft,Discouraged,Insufficient Verification of Data Authenticity,True,Draft,False,False
+CWE-346,True,True,weakness,Class,Draft,Allowed-with-Review,Origin Validation Error,False,Draft,False,False
+CWE-347,True,True,weakness,Base,Draft,Allowed,Improper Verification of Cryptographic Signature,False,Draft,False,True
+CWE-349,True,True,weakness,Base,Draft,Allowed,Acceptance of Extraneous Untrusted Data With Trusted Data,False,Draft,False,False
+CWE-352,True,True,weakness,Compound,Stable,Allowed,Cross-Site Request Forgery (CSRF),False,Stable,False,False
+CWE-354,True,True,weakness,Base,Draft,Allowed,Improper Validation of Integrity Check Value,False,Draft,False,True
+CWE-358,True,True,weakness,Base,Draft,Allowed,Improperly Implemented Security Check for Standard,False,Draft,False,False
+CWE-362,True,True,weakness,Class,Draft,Allowed-with-Review,Concurrent Execution using Shared Resource with Improper Synchronization ('Race Condition'),False,Draft,False,True
+CWE-367,True,True,weakness,Base,Incomplete,Allowed,Time-of-check Time-of-use (TOCTOU) Race Condition,False,Incomplete,False,False
+CWE-369,True,True,weakness,Base,Draft,Allowed,Divide By Zero,False,Draft,False,True
+CWE-388,True,True,category,Category,Draft,Prohibited,7PK - Errors,True,Draft,False,False
+CWE-399,True,True,category,Category,Draft,Prohibited,Resource Management Errors,True,Draft,False,True
+CWE-400,True,True,weakness,Class,Draft,Discouraged,Uncontrolled Resource Consumption,True,Draft,False,True
+CWE-401,True,True,weakness,Variant,Draft,Allowed,Missing Release of Memory after Effective Lifetime,False,Draft,False,True
+CWE-404,True,True,weakness,Class,Draft,Allowed-with-Review,Improper Resource Shutdown or Release,False,Draft,False,True
+CWE-406,True,True,weakness,Class,Incomplete,Allowed-with-Review,Insufficient Control of Network Message Volume (Network Amplification),False,Incomplete,False,True
+CWE-415,True,True,weakness,Variant,Draft,Allowed,Double Free,False,Draft,False,True
+CWE-416,True,True,weakness,Variant,Stable,Allowed,Use After Free,False,Stable,False,True
+CWE-417,True,True,category,Category,Draft,Prohibited,Communication Channel Errors,True,Draft,False,False
+CWE-426,True,True,weakness,Base,Stable,Allowed-with-Review,Untrusted Search Path,False,Stable,False,False
+CWE-428,True,True,weakness,Base,Draft,Allowed,Unquoted Search Path or Element,False,Draft,False,False
+CWE-434,True,True,weakness,Base,Draft,Allowed,Unrestricted Upload of File with Dangerous Type,False,Draft,False,True
+CWE-436,True,True,weakness,Class,Incomplete,Allowed-with-Review,Interpretation Conflict,False,Incomplete,False,False
+CWE-444,True,True,weakness,Base,Incomplete,Allowed,Inconsistent Interpretation of HTTP Requests ('HTTP Request/Response Smuggling'),False,Incomplete,False,True
+CWE-457,True,True,weakness,Variant,Draft,Allowed,Use of Uninitialized Variable,False,Draft,False,False
+CWE-459,True,True,weakness,Base,Draft,Allowed,Incomplete Cleanup,False,Draft,False,True
+CWE-475,True,True,weakness,Base,Incomplete,Allowed,Undefined Behavior for Input to API,False,Incomplete,False,False
+CWE-476,True,True,weakness,Base,Stable,Allowed,NULL Pointer Dereference,False,Stable,False,True
+CWE-502,True,True,weakness,Base,Draft,Allowed,Deserialization of Untrusted Data,False,Draft,False,True
+CWE-522,True,True,weakness,Class,Incomplete,Allowed-with-Review,Insufficiently Protected Credentials,False,Incomplete,False,False
+CWE-532,True,True,weakness,Base,Incomplete,Allowed,Insertion of Sensitive Information into Log File,False,Incomplete,False,False
+CWE-552,True,True,weakness,Base,Draft,Allowed,Files or Directories Accessible to External Parties,False,Draft,False,False
+CWE-565,True,True,weakness,Base,Incomplete,Allowed,Reliance on Cookies without Validation and Integrity Checking,False,Incomplete,False,False
+CWE-59,True,True,weakness,Base,Draft,Allowed,Improper Link Resolution Before File Access ('Link Following'),False,Draft,False,True
+CWE-601,True,True,weakness,Base,Draft,Allowed,URL Redirection to Untrusted Site ('Open Redirect'),False,Draft,False,True
+CWE-61,True,True,weakness,Compound,Incomplete,Allowed,UNIX Symbolic Link (Symlink) Following,False,Incomplete,False,True
+CWE-611,True,True,weakness,Base,Draft,Allowed,Improper Restriction of XML External Entity Reference,False,Draft,False,False
+CWE-613,True,True,weakness,Base,Incomplete,Allowed-with-Review,Insufficient Session Expiration,False,Deprecated,False,True
+CWE-617,True,True,weakness,Base,Draft,Allowed,Reachable Assertion,False,Draft,False,True
+CWE-662,True,True,weakness,Class,Draft,Discouraged,Improper Synchronization,True,Draft,False,True
+CWE-665,True,True,weakness,Class,Draft,Discouraged,Improper Initialization,True,Draft,False,True
+CWE-667,True,True,weakness,Class,Draft,Allowed-with-Review,Improper Locking,False,Draft,False,True
+CWE-668,True,True,weakness,Class,Draft,Discouraged,Exposure of Resource to Wrong Sphere,True,Draft,False,True
+CWE-670,True,True,weakness,Class,Draft,Allowed-with-Review,Always-Incorrect Control Flow Implementation,False,Draft,False,False
+CWE-672,True,True,weakness,Class,Draft,Allowed-with-Review,Operation on a Resource after Expiration or Release,False,Draft,False,False
+CWE-674,True,True,weakness,Class,Draft,Allowed-with-Review,Uncontrolled Recursion,False,Draft,False,True
+CWE-680,True,True,weakness,Compound,Draft,Discouraged,Integer Overflow to Buffer Overflow,True,Draft,False,False
+CWE-681,True,True,weakness,Base,Draft,Allowed,Incorrect Conversion between Numeric Types,False,Draft,False,True
+CWE-682,True,True,weakness,Pillar,Draft,Discouraged,Incorrect Calculation,True,Draft,False,False
+CWE-693,True,True,weakness,Pillar,Draft,Discouraged,Protection Mechanism Failure,True,Draft,False,False
+CWE-697,True,True,weakness,Pillar,Incomplete,Discouraged,Incorrect Comparison,True,Incomplete,False,False
+CWE-703,True,True,weakness,Pillar,Incomplete,Discouraged,Improper Check or Handling of Exceptional Conditions,True,Incomplete,False,True
+CWE-704,True,True,weakness,Class,Incomplete,Allowed-with-Review,Incorrect Type Conversion or Cast,False,Incomplete,False,False
+CWE-706,True,True,weakness,Class,Incomplete,Allowed-with-Review,Use of Incorrectly-Resolved Name or Reference,False,Incomplete,False,False
+CWE-707,True,True,weakness,Pillar,Incomplete,Discouraged,Improper Neutralization,True,Incomplete,False,False
+CWE-732,True,True,weakness,Class,Draft,Allowed-with-Review,Incorrect Permission Assignment for Critical Resource,False,Draft,False,True
+CWE-74,True,True,weakness,Class,Incomplete,Discouraged,Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection'),True,Incomplete,False,True
+CWE-754,True,True,weakness,Class,Incomplete,Allowed-with-Review,Improper Check for Unusual or Exceptional Conditions,False,Incomplete,False,True
+CWE-755,True,True,weakness,Class,Incomplete,Discouraged,Improper Handling of Exceptional Conditions,True,Incomplete,False,True
+CWE-763,True,True,weakness,Base,Incomplete,Allowed,Release of Invalid Pointer or Reference,False,Incomplete,False,True
+CWE-77,True,True,weakness,Class,Draft,Allowed-with-Review,Improper Neutralization of Special Elements used in a Command ('Command Injection'),False,Draft,False,True
+CWE-770,True,True,weakness,Base,Incomplete,Allowed,Allocation of Resources Without Limits or Throttling,False,Incomplete,False,True
+CWE-772,True,True,weakness,Base,Draft,Allowed,Missing Release of Resource after Effective Lifetime,False,Draft,False,True
+CWE-776,True,True,weakness,Base,Draft,Allowed,Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion'),False,Draft,False,False
+CWE-78,True,True,weakness,Base,Stable,Allowed,Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection'),False,Stable,False,True
+CWE-786,True,True,weakness,Base,Incomplete,Discouraged,Access of Memory Location Before Start of Buffer,True,Incomplete,False,False
+CWE-787,True,True,weakness,Base,Draft,Allowed-with-Review,Out-of-bounds Write,False,Draft,False,True
+CWE-788,True,True,weakness,Base,Incomplete,Discouraged,Access of Memory Location After End of Buffer,True,Incomplete,False,True
+CWE-79,True,True,weakness,Base,Stable,Allowed,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'),False,Stable,False,True
+CWE-798,True,True,weakness,Base,Draft,Allowed-with-Review,Use of Hard-coded Credentials,False,Draft,False,False
+CWE-805,True,True,weakness,Base,Incomplete,Allowed,Buffer Access with Incorrect Length Value,False,Incomplete,False,False
+CWE-823,True,True,weakness,Base,Incomplete,Allowed,Use of Out-of-range Pointer Offset,False,Incomplete,False,False
+CWE-824,True,True,weakness,Base,Incomplete,Allowed,Access of Uninitialized Pointer,False,Incomplete,False,True
+CWE-825,True,True,weakness,Base,Incomplete,Allowed,Expired Pointer Dereference,False,Incomplete,False,False
+CWE-834,True,True,weakness,Class,Incomplete,Discouraged,Excessive Iteration,True,Incomplete,False,True
+CWE-835,True,True,weakness,Base,Incomplete,Allowed,Loop with Unreachable Exit Condition ('Infinite Loop'),False,Incomplete,False,True
+CWE-843,True,True,weakness,Base,Incomplete,Allowed,Access of Resource Using Incompatible Type ('Type Confusion'),False,Incomplete,False,False
+CWE-862,True,True,weakness,Class,Incomplete,Allowed-with-Review,Missing Authorization,False,Incomplete,False,True
+CWE-863,True,True,weakness,Class,Incomplete,Allowed-with-Review,Incorrect Authorization,False,Incomplete,False,True
+CWE-88,True,True,weakness,Base,Draft,Allowed,Improper Neutralization of Argument Delimiters in a Command ('Argument Injection'),False,Draft,False,False
+CWE-89,True,True,weakness,Base,Stable,Allowed,Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'),False,Stable,False,True
+CWE-90,True,True,weakness,Base,Draft,Allowed,Improper Neutralization of Special Elements used in an LDAP Query ('LDAP Injection'),False,Draft,False,False
+CWE-908,True,True,weakness,Base,Incomplete,Allowed,Use of Uninitialized Resource,False,Incomplete,False,True
+CWE-909,True,True,weakness,Class,Incomplete,Allowed-with-Review,Missing Initialization of Resource,False,Incomplete,False,True
+CWE-91,True,True,weakness,Base,Draft,Allowed-with-Review,XML Injection (aka Blind XPath Injection),False,Draft,False,False
+CWE-913,True,True,weakness,Class,Incomplete,Allowed-with-Review,Improper Control of Dynamically-Managed Code Resources,False,Incomplete,False,True
+CWE-918,True,True,weakness,Base,Incomplete,Allowed,Server-Side Request Forgery (SSRF),False,Incomplete,False,False
+CWE-924,True,True,weakness,Base,Incomplete,Allowed,Improper Enforcement of Message Integrity During Transmission in a Communication Channel,False,Incomplete,False,False
+CWE-93,True,True,weakness,Base,Draft,Allowed,Improper Neutralization of CRLF Sequences ('CRLF Injection'),False,Draft,False,False
+CWE-94,True,True,weakness,Base,Draft,Allowed-with-Review,Improper Control of Generation of Code ('Code Injection'),False,Draft,False,True
+CWE-943,True,True,weakness,Class,Incomplete,Allowed-with-Review,Improper Neutralization of Special Elements in Data Query Logic,False,Incomplete,False,False

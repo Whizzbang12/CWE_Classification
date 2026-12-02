@@ -1,0 +1,2 @@
+# Stops pip from replacing the torch build of the image.
+torch==2.8.0

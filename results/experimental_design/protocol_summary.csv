@@ -1,0 +1,5 @@
+protocol,classes,rare_classes,train,val,test,external,strict_external,test_labels_different_from_historical,same_classes_as_historical,fingerprint,description
+historical,82,47,11484,1689,2424,15369,8257,0,True,e7db7cb4b9083d9d,"Setup of the paper: split seed 1060, rarest CWE with frequencies over all data, no duplicate rule."
+controlled,82,47,11464,1619,2445,15369,8257,0,True,97e5d2067b125a93,"Proposed primary setup: split seed 1060, duplicate rule, rarest CWE with training frequencies only."
+confirmation,90,54,13350,1027,1316,15452,7449,0,False,ad50b571adc79ab1,"Predefined second split (seed 2026), duplicate rule, rarest CWE with training frequencies only."
+single_label,65,37,8532,1311,1499,14748,7866,0,False,ee689b6f2a04787a,"Alternative labeling rule: split seed 1060, duplicate rule, only functions with exactly one CWE."

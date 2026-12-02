@@ -1,0 +1,9 @@
+dataset,subset,functions,removed_from_original,projects,classes,rare_classes,common_classes,rare_functions,common_functions
+bigvul,original,4975,0,157,55,24,31,297,4678
+bigvul,unseen_in_training,3934,1041,81,49,19,30,210,3724
+bigvul,unseen_in_training_and_validation,3817,1158,68,49,19,30,208,3609
+bigvul,strict,3359,1616,66,49,19,30,207,3152
+megavul,original,10394,0,797,77,44,33,1275,9119
+megavul,unseen_in_training,5586,4808,541,76,43,33,836,4750
+megavul,unseen_in_training_and_validation,5122,5272,489,71,38,33,785,4337
+megavul,strict,4898,5496,444,70,37,33,721,4177

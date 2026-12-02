@@ -1,0 +1,4 @@
+row_id,true_cwe,predicted_cwe,pair_errors,pair_errors_read_completely,model_tokens,project,test_errors,test_functions,commit_id,all_dataset_cwes,true_name,predicted_name
+dv-15764,CWE-125,CWE-190,116,40,356,tensorflow,2252,2445,1970c2158b1ffa416d159d03c3370b9a462aee35,CWE-125;CWE-787,Out-of-bounds Read,Integer Overflow or Wraparound
+dv-17743,CWE-310,CWE-295,91,6,160,openssl,2252,2445,40e0de03955e218f45a7979cb46fba193f4e7fc2,CWE-310,Cryptographic Issues,Improper Certificate Validation
+dv-13793,CWE-369,CWE-401,57,6,285,tensorflow,2252,2445,ac117ee8a8ea57b73d34665cdf00ef3303bc0b11,CWE-369,Divide By Zero,Missing Release of Memory after Effective Lifetime

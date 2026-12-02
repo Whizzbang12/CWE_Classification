@@ -1,0 +1,30 @@
+{
+  "protocol": "confirmation",
+  "protocol_fingerprint": "ad50b571adc79ab1",
+  "functions": 247787,
+  "projects": 516,
+  "commits": 5608,
+  "functions_under_30_tokens": 35092,
+  "near_duplicate_of_vulnerable_training_kept_and_flagged": 9458,
+  "nonvulnerable_per_vulnerable_unlabeled": {
+    "min": 19.5,
+    "max": 24.8
+  },
+  "median_code_tokens": 95.0,
+  "share_over_510_code_tokens": 0.0745,
+  "largest_project_share": 0.2742,
+  "exhaustive_check": {
+    "functions": 600,
+    "disagreements": 0
+  },
+  "checks_violations": {
+    "no vulnerable row": 0,
+    "no validation or test project": 0,
+    "no commit of a validation or test function": 0,
+    "no normalized code of a validation or test function": 0,
+    "no normalized code of an external evaluation function": 0,
+    "unique row identifiers": 0,
+    "no shared row with the labeled training data": 0
+  },
+  "fingerprint": "a5fd5f38f1935b62"
+}

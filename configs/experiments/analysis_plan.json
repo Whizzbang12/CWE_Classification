@@ -1,0 +1,23 @@
+{
+  "written": "2026-11-30, before any result of the new protocols existed",
+  "primary_comparison": "standard SSL (global top 20%) minus step-matched supervised (long), CodeBERT, protocol controlled, test set eval of the protocol, full-validation checkpoint",
+  "primary_metrics": [
+    "macro_f1",
+    "rare_f1"
+  ],
+  "primary_levels": "each label budget (5, 10, 25%) and the mean over the three budgets",
+  "secondary": "every other comparison (other SSL arms, UniXcoder, second split, single-label rule, parent level, external sets, budget-validation checkpoint). Reported as secondary; no correction for multiple comparisons, and this is stated.",
+  "metric_definition": "macro-F1 over the classes present in the true labels of the evaluated functions (training/metrics.py); rare and common means over the same classes",
+  "bootstrap": {
+    "unit": "project (all functions of a resampled project together)",
+    "paired": "the same resampled functions for both arms and for all seeds",
+    "seeds": "the score difference is computed per seed and then averaged over the 5 seeds inside each resample; seeds are not treated as extra observations",
+    "absent_classes": "each resample is scored over the classes present in it, identically for both arms",
+    "resamples": 10000,
+    "random_seed": 20261130,
+    "interval": "95% percentile"
+  },
+  "effect_size": "mean difference in the metric, with the per-seed differences listed; Cohen d of the per-seed differences as a description only",
+  "wording": "if the interval includes 0: 'no clear difference'",
+  "variability_not_covered": "the bootstrap covers sampling of test projects, not other labeled sets or training seeds beyond the 5 used"
+}

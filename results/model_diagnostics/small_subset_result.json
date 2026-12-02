@@ -1,0 +1,24 @@
+{
+  "config": {
+    "functions": 246,
+    "classes": 82,
+    "per_class": 3,
+    "seed": 0,
+    "epochs": 30,
+    "precision": "fp32",
+    "batch_size": 16,
+    "learning_rate": 2e-05,
+    "warmup": 0.1,
+    "split_seed": 1060
+  },
+  "train_accuracy": 0.975609756097561,
+  "train_macro_f1": 0.9753484320557492,
+  "best_epoch": 26,
+  "best_macro_f1_in_history": 0.9753484320557492,
+  "best_weights_loaded": true,
+  "same_as_last_epoch": false,
+  "tensors": 201,
+  "tensors_changed": 201,
+  "seconds": 708,
+  "peak_gpu_gib": 6.88
+}

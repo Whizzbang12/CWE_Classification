@@ -1,0 +1,14 @@
+# For the RunPod image runpod/pytorch with torch 2.8.0 (CUDA 12.8) on Ubuntu 24.04, Python 3.12.
+# torch is NOT listed: the build in the image is used. Install into a virtual environment made with --system-site-packages.
+# Versions are those of the verified Windows environment. Do not upgrade them without a new check.
+transformers==5.17.0
+accelerate==1.15.0
+tokenizers==0.23.2
+safetensors==0.8.0
+huggingface_hub==1.32.0
+numpy==2.5.5
+pandas==3.0.3
+pyarrow==26.0.1
+scikit-learn==1.9.0
+scipy==1.18.0
+psutil==7.2.2

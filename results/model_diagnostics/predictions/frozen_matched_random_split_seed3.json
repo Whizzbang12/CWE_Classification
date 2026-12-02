@@ -1,0 +1,10 @@
+{
+  "config": {
+    "features": "codebert_cls",
+    "seed": 3,
+    "design": "same class counts per part as the project split"
+  },
+  "finished": "2026-11-29 20:43:14",
+  "seconds": 247.3,
+  "iterations": 758
+}

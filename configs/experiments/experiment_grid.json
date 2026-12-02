@@ -1,0 +1,7411 @@
+{
+  "status": "PROPOSED - needs approval before execution",
+  "nonvulnerable_ratio": 15,
+  "defaults": {},
+  "runs": [
+    {
+      "run_id": "controlled-codebert-sup-f05-s0",
+      "arm": "sup",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "predict_nonvulnerable_ratio": 15,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-long-f05-s0",
+      "arm": "long",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssl-f05-s0",
+      "arm": "ssl",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f05-s0"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sup-f05-s1",
+      "arm": "sup",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "predict_nonvulnerable_ratio": 15,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-long-f05-s1",
+      "arm": "long",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssl-f05-s1",
+      "arm": "ssl",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f05-s1"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sup-f05-s2",
+      "arm": "sup",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "predict_nonvulnerable_ratio": 15,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-long-f05-s2",
+      "arm": "long",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssl-f05-s2",
+      "arm": "ssl",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f05-s2"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sup-f05-s3",
+      "arm": "sup",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "predict_nonvulnerable_ratio": 15,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-long-f05-s3",
+      "arm": "long",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssl-f05-s3",
+      "arm": "ssl",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f05-s3"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sup-f05-s4",
+      "arm": "sup",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "predict_nonvulnerable_ratio": 15,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-long-f05-s4",
+      "arm": "long",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssl-f05-s4",
+      "arm": "ssl",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f05-s4"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sup-f10-s0",
+      "arm": "sup",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "predict_nonvulnerable_ratio": 15,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-long-f10-s0",
+      "arm": "long",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssl-f10-s0",
+      "arm": "ssl",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f10-s0"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sup-f10-s1",
+      "arm": "sup",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "predict_nonvulnerable_ratio": 15,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-long-f10-s1",
+      "arm": "long",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssl-f10-s1",
+      "arm": "ssl",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f10-s1"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sup-f10-s2",
+      "arm": "sup",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "predict_nonvulnerable_ratio": 15,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-long-f10-s2",
+      "arm": "long",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssl-f10-s2",
+      "arm": "ssl",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f10-s2"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sup-f10-s3",
+      "arm": "sup",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "predict_nonvulnerable_ratio": 15,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-long-f10-s3",
+      "arm": "long",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssl-f10-s3",
+      "arm": "ssl",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f10-s3"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sup-f10-s4",
+      "arm": "sup",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "predict_nonvulnerable_ratio": 15,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-long-f10-s4",
+      "arm": "long",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssl-f10-s4",
+      "arm": "ssl",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f10-s4"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sup-f25-s0",
+      "arm": "sup",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "predict_nonvulnerable_ratio": 15,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-long-f25-s0",
+      "arm": "long",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssl-f25-s0",
+      "arm": "ssl",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f25-s0",
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sup-f25-s1",
+      "arm": "sup",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "predict_nonvulnerable_ratio": 15,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-long-f25-s1",
+      "arm": "long",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssl-f25-s1",
+      "arm": "ssl",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f25-s1"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sup-f25-s2",
+      "arm": "sup",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "predict_nonvulnerable_ratio": 15,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-long-f25-s2",
+      "arm": "long",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssl-f25-s2",
+      "arm": "ssl",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f25-s2"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sup-f25-s3",
+      "arm": "sup",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "predict_nonvulnerable_ratio": 15,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-long-f25-s3",
+      "arm": "long",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssl-f25-s3",
+      "arm": "ssl",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f25-s3"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sup-f25-s4",
+      "arm": "sup",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "predict_nonvulnerable_ratio": 15,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-long-f25-s4",
+      "arm": "long",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "validation_budget_checkpoint": true,
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssl-f25-s4",
+      "arm": "ssl",
+      "tier": "core",
+      "priority": 10,
+      "adviser_items": "B1;B3 (long teacher);C3;E1;E3",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f25-s4"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslclass-f05-s0",
+      "arm": "sslclass",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B2",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "controlled-codebert-sup-f05-s0"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssllong-f05-s0",
+      "arm": "ssllong",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B3",
+      "depends_on": [
+        "controlled-codebert-long-f05-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-codebert-long-f05-s0"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslpool-f05-s0",
+      "arm": "sslpool",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B4",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "controlled-codebert-sup-f05-s0"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslclass-f05-s1",
+      "arm": "sslclass",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B2",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "controlled-codebert-sup-f05-s1"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssllong-f05-s1",
+      "arm": "ssllong",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B3",
+      "depends_on": [
+        "controlled-codebert-long-f05-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-codebert-long-f05-s1"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslpool-f05-s1",
+      "arm": "sslpool",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B4",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "controlled-codebert-sup-f05-s1"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslclass-f05-s2",
+      "arm": "sslclass",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B2",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "controlled-codebert-sup-f05-s2"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssllong-f05-s2",
+      "arm": "ssllong",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B3",
+      "depends_on": [
+        "controlled-codebert-long-f05-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-codebert-long-f05-s2"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslpool-f05-s2",
+      "arm": "sslpool",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B4",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "controlled-codebert-sup-f05-s2"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslclass-f05-s3",
+      "arm": "sslclass",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B2",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "controlled-codebert-sup-f05-s3"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssllong-f05-s3",
+      "arm": "ssllong",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B3",
+      "depends_on": [
+        "controlled-codebert-long-f05-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-codebert-long-f05-s3"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslpool-f05-s3",
+      "arm": "sslpool",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B4",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "controlled-codebert-sup-f05-s3"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslclass-f05-s4",
+      "arm": "sslclass",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B2",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "controlled-codebert-sup-f05-s4"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssllong-f05-s4",
+      "arm": "ssllong",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B3",
+      "depends_on": [
+        "controlled-codebert-long-f05-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-codebert-long-f05-s4"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslpool-f05-s4",
+      "arm": "sslpool",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B4",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "controlled-codebert-sup-f05-s4"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslclass-f10-s0",
+      "arm": "sslclass",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B2",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "controlled-codebert-sup-f10-s0"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssllong-f10-s0",
+      "arm": "ssllong",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B3",
+      "depends_on": [
+        "controlled-codebert-long-f10-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-codebert-long-f10-s0"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslpool-f10-s0",
+      "arm": "sslpool",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B4",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "controlled-codebert-sup-f10-s0"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslclass-f10-s1",
+      "arm": "sslclass",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B2",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "controlled-codebert-sup-f10-s1"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssllong-f10-s1",
+      "arm": "ssllong",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B3",
+      "depends_on": [
+        "controlled-codebert-long-f10-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-codebert-long-f10-s1"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslpool-f10-s1",
+      "arm": "sslpool",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B4",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "controlled-codebert-sup-f10-s1"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslclass-f10-s2",
+      "arm": "sslclass",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B2",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "controlled-codebert-sup-f10-s2"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssllong-f10-s2",
+      "arm": "ssllong",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B3",
+      "depends_on": [
+        "controlled-codebert-long-f10-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-codebert-long-f10-s2"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslpool-f10-s2",
+      "arm": "sslpool",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B4",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "controlled-codebert-sup-f10-s2"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslclass-f10-s3",
+      "arm": "sslclass",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B2",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "controlled-codebert-sup-f10-s3"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssllong-f10-s3",
+      "arm": "ssllong",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B3",
+      "depends_on": [
+        "controlled-codebert-long-f10-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-codebert-long-f10-s3"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslpool-f10-s3",
+      "arm": "sslpool",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B4",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "controlled-codebert-sup-f10-s3"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslclass-f10-s4",
+      "arm": "sslclass",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B2",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "controlled-codebert-sup-f10-s4"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssllong-f10-s4",
+      "arm": "ssllong",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B3",
+      "depends_on": [
+        "controlled-codebert-long-f10-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-codebert-long-f10-s4"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslpool-f10-s4",
+      "arm": "sslpool",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B4",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "controlled-codebert-sup-f10-s4"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslclass-f25-s0",
+      "arm": "sslclass",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B2",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "controlled-codebert-sup-f25-s0",
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssllong-f25-s0",
+      "arm": "ssllong",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B3",
+      "depends_on": [
+        "controlled-codebert-long-f25-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-codebert-long-f25-s0",
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslpool-f25-s0",
+      "arm": "sslpool",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B4",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "controlled-codebert-sup-f25-s0",
+        "keep_model": true
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslclass-f25-s1",
+      "arm": "sslclass",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B2",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "controlled-codebert-sup-f25-s1"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssllong-f25-s1",
+      "arm": "ssllong",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B3",
+      "depends_on": [
+        "controlled-codebert-long-f25-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-codebert-long-f25-s1"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslpool-f25-s1",
+      "arm": "sslpool",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B4",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "controlled-codebert-sup-f25-s1"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslclass-f25-s2",
+      "arm": "sslclass",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B2",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "controlled-codebert-sup-f25-s2"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssllong-f25-s2",
+      "arm": "ssllong",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B3",
+      "depends_on": [
+        "controlled-codebert-long-f25-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-codebert-long-f25-s2"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslpool-f25-s2",
+      "arm": "sslpool",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B4",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "controlled-codebert-sup-f25-s2"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslclass-f25-s3",
+      "arm": "sslclass",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B2",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "controlled-codebert-sup-f25-s3"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssllong-f25-s3",
+      "arm": "ssllong",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B3",
+      "depends_on": [
+        "controlled-codebert-long-f25-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-codebert-long-f25-s3"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslpool-f25-s3",
+      "arm": "sslpool",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B4",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "controlled-codebert-sup-f25-s3"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslclass-f25-s4",
+      "arm": "sslclass",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B2",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "controlled-codebert-sup-f25-s4"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-ssllong-f25-s4",
+      "arm": "ssllong",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B3",
+      "depends_on": [
+        "controlled-codebert-long-f25-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-codebert-long-f25-s4"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslpool-f25-s4",
+      "arm": "sslpool",
+      "tier": "core",
+      "priority": 20,
+      "adviser_items": "B4",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "controlled-codebert-sup-f25-s4"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-fullsup-full-s0",
+      "arm": "fullsup",
+      "tier": "core",
+      "priority": 30,
+      "adviser_items": "context (B1)",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 1,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "full_supervised",
+        "class_weight_source": "train_set"
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-sup-f05-s0",
+      "arm": "sup",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "unixcoder",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-long-f05-s0",
+      "arm": "long",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "unixcoder",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-ssl-f05-s0",
+      "arm": "ssl",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [
+        "controlled-unixcoder-sup-f05-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "unixcoder",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-unixcoder-sup-f05-s0"
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-sup-f05-s1",
+      "arm": "sup",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 1,
+        "encoder": "unixcoder",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-long-f05-s1",
+      "arm": "long",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 1,
+        "encoder": "unixcoder",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-ssl-f05-s1",
+      "arm": "ssl",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [
+        "controlled-unixcoder-sup-f05-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 1,
+        "encoder": "unixcoder",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-unixcoder-sup-f05-s1"
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-sup-f05-s2",
+      "arm": "sup",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 2,
+        "encoder": "unixcoder",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-long-f05-s2",
+      "arm": "long",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 2,
+        "encoder": "unixcoder",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-ssl-f05-s2",
+      "arm": "ssl",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [
+        "controlled-unixcoder-sup-f05-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 2,
+        "encoder": "unixcoder",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-unixcoder-sup-f05-s2"
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-sup-f05-s3",
+      "arm": "sup",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 3,
+        "encoder": "unixcoder",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-long-f05-s3",
+      "arm": "long",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 3,
+        "encoder": "unixcoder",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-ssl-f05-s3",
+      "arm": "ssl",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [
+        "controlled-unixcoder-sup-f05-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 3,
+        "encoder": "unixcoder",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-unixcoder-sup-f05-s3"
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-sup-f05-s4",
+      "arm": "sup",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 4,
+        "encoder": "unixcoder",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-long-f05-s4",
+      "arm": "long",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 4,
+        "encoder": "unixcoder",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-ssl-f05-s4",
+      "arm": "ssl",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [
+        "controlled-unixcoder-sup-f05-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 4,
+        "encoder": "unixcoder",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-unixcoder-sup-f05-s4"
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-sup-f10-s0",
+      "arm": "sup",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 0,
+        "encoder": "unixcoder",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-long-f10-s0",
+      "arm": "long",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 0,
+        "encoder": "unixcoder",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-ssl-f10-s0",
+      "arm": "ssl",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [
+        "controlled-unixcoder-sup-f10-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 0,
+        "encoder": "unixcoder",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-unixcoder-sup-f10-s0"
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-sup-f10-s1",
+      "arm": "sup",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 1,
+        "encoder": "unixcoder",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-long-f10-s1",
+      "arm": "long",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 1,
+        "encoder": "unixcoder",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-ssl-f10-s1",
+      "arm": "ssl",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [
+        "controlled-unixcoder-sup-f10-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 1,
+        "encoder": "unixcoder",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-unixcoder-sup-f10-s1"
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-sup-f10-s2",
+      "arm": "sup",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 2,
+        "encoder": "unixcoder",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-long-f10-s2",
+      "arm": "long",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 2,
+        "encoder": "unixcoder",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-ssl-f10-s2",
+      "arm": "ssl",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [
+        "controlled-unixcoder-sup-f10-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 2,
+        "encoder": "unixcoder",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-unixcoder-sup-f10-s2"
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-sup-f10-s3",
+      "arm": "sup",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 3,
+        "encoder": "unixcoder",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-long-f10-s3",
+      "arm": "long",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 3,
+        "encoder": "unixcoder",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-ssl-f10-s3",
+      "arm": "ssl",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [
+        "controlled-unixcoder-sup-f10-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 3,
+        "encoder": "unixcoder",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-unixcoder-sup-f10-s3"
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-sup-f10-s4",
+      "arm": "sup",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 4,
+        "encoder": "unixcoder",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-long-f10-s4",
+      "arm": "long",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 4,
+        "encoder": "unixcoder",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-ssl-f10-s4",
+      "arm": "ssl",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [
+        "controlled-unixcoder-sup-f10-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 4,
+        "encoder": "unixcoder",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-unixcoder-sup-f10-s4"
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-sup-f25-s0",
+      "arm": "sup",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 0,
+        "encoder": "unixcoder",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-long-f25-s0",
+      "arm": "long",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 0,
+        "encoder": "unixcoder",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-ssl-f25-s0",
+      "arm": "ssl",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [
+        "controlled-unixcoder-sup-f25-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 0,
+        "encoder": "unixcoder",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-unixcoder-sup-f25-s0"
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-sup-f25-s1",
+      "arm": "sup",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 1,
+        "encoder": "unixcoder",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-long-f25-s1",
+      "arm": "long",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 1,
+        "encoder": "unixcoder",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-ssl-f25-s1",
+      "arm": "ssl",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [
+        "controlled-unixcoder-sup-f25-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 1,
+        "encoder": "unixcoder",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-unixcoder-sup-f25-s1"
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-sup-f25-s2",
+      "arm": "sup",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 2,
+        "encoder": "unixcoder",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-long-f25-s2",
+      "arm": "long",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 2,
+        "encoder": "unixcoder",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-ssl-f25-s2",
+      "arm": "ssl",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [
+        "controlled-unixcoder-sup-f25-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 2,
+        "encoder": "unixcoder",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-unixcoder-sup-f25-s2"
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-sup-f25-s3",
+      "arm": "sup",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 3,
+        "encoder": "unixcoder",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-long-f25-s3",
+      "arm": "long",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 3,
+        "encoder": "unixcoder",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-ssl-f25-s3",
+      "arm": "ssl",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [
+        "controlled-unixcoder-sup-f25-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 3,
+        "encoder": "unixcoder",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-unixcoder-sup-f25-s3"
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-sup-f25-s4",
+      "arm": "sup",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 4,
+        "encoder": "unixcoder",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-long-f25-s4",
+      "arm": "long",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 4,
+        "encoder": "unixcoder",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-ssl-f25-s4",
+      "arm": "ssl",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2",
+      "depends_on": [
+        "controlled-unixcoder-sup-f25-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 4,
+        "encoder": "unixcoder",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "controlled-unixcoder-sup-f25-s4"
+      }
+    },
+    {
+      "run_id": "controlled-unixcoder-fullsup-full-s0",
+      "arm": "fullsup",
+      "tier": "baselines",
+      "priority": 10,
+      "adviser_items": "D2 (context)",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 1,
+        "seed": 0,
+        "encoder": "unixcoder",
+        "method": "full_supervised",
+        "class_weight_source": "train_set"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-moevdrouter-f05-s0",
+      "arm": "moevdrouter",
+      "tier": "baselines",
+      "priority": 20,
+      "adviser_items": "D1",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "supervised",
+        "loss": "focal",
+        "focal_gamma": 1.0,
+        "learning_rate": 1e-05,
+        "batch_size": 32,
+        "preprocessing": "clean_lines"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-moevdrouter-f05-s1",
+      "arm": "moevdrouter",
+      "tier": "baselines",
+      "priority": 20,
+      "adviser_items": "D1",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "supervised",
+        "loss": "focal",
+        "focal_gamma": 1.0,
+        "learning_rate": 1e-05,
+        "batch_size": 32,
+        "preprocessing": "clean_lines"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-moevdrouter-f05-s2",
+      "arm": "moevdrouter",
+      "tier": "baselines",
+      "priority": 20,
+      "adviser_items": "D1",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "supervised",
+        "loss": "focal",
+        "focal_gamma": 1.0,
+        "learning_rate": 1e-05,
+        "batch_size": 32,
+        "preprocessing": "clean_lines"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-moevdrouter-f05-s3",
+      "arm": "moevdrouter",
+      "tier": "baselines",
+      "priority": 20,
+      "adviser_items": "D1",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "supervised",
+        "loss": "focal",
+        "focal_gamma": 1.0,
+        "learning_rate": 1e-05,
+        "batch_size": 32,
+        "preprocessing": "clean_lines"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-moevdrouter-f05-s4",
+      "arm": "moevdrouter",
+      "tier": "baselines",
+      "priority": 20,
+      "adviser_items": "D1",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "supervised",
+        "loss": "focal",
+        "focal_gamma": 1.0,
+        "learning_rate": 1e-05,
+        "batch_size": 32,
+        "preprocessing": "clean_lines"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-moevdrouter-f10-s0",
+      "arm": "moevdrouter",
+      "tier": "baselines",
+      "priority": 20,
+      "adviser_items": "D1",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "supervised",
+        "loss": "focal",
+        "focal_gamma": 1.0,
+        "learning_rate": 1e-05,
+        "batch_size": 32,
+        "preprocessing": "clean_lines"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-moevdrouter-f10-s1",
+      "arm": "moevdrouter",
+      "tier": "baselines",
+      "priority": 20,
+      "adviser_items": "D1",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "supervised",
+        "loss": "focal",
+        "focal_gamma": 1.0,
+        "learning_rate": 1e-05,
+        "batch_size": 32,
+        "preprocessing": "clean_lines"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-moevdrouter-f10-s2",
+      "arm": "moevdrouter",
+      "tier": "baselines",
+      "priority": 20,
+      "adviser_items": "D1",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "supervised",
+        "loss": "focal",
+        "focal_gamma": 1.0,
+        "learning_rate": 1e-05,
+        "batch_size": 32,
+        "preprocessing": "clean_lines"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-moevdrouter-f10-s3",
+      "arm": "moevdrouter",
+      "tier": "baselines",
+      "priority": 20,
+      "adviser_items": "D1",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "supervised",
+        "loss": "focal",
+        "focal_gamma": 1.0,
+        "learning_rate": 1e-05,
+        "batch_size": 32,
+        "preprocessing": "clean_lines"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-moevdrouter-f10-s4",
+      "arm": "moevdrouter",
+      "tier": "baselines",
+      "priority": 20,
+      "adviser_items": "D1",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "supervised",
+        "loss": "focal",
+        "focal_gamma": 1.0,
+        "learning_rate": 1e-05,
+        "batch_size": 32,
+        "preprocessing": "clean_lines"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-moevdrouter-f25-s0",
+      "arm": "moevdrouter",
+      "tier": "baselines",
+      "priority": 20,
+      "adviser_items": "D1",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "supervised",
+        "loss": "focal",
+        "focal_gamma": 1.0,
+        "learning_rate": 1e-05,
+        "batch_size": 32,
+        "preprocessing": "clean_lines"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-moevdrouter-f25-s1",
+      "arm": "moevdrouter",
+      "tier": "baselines",
+      "priority": 20,
+      "adviser_items": "D1",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "supervised",
+        "loss": "focal",
+        "focal_gamma": 1.0,
+        "learning_rate": 1e-05,
+        "batch_size": 32,
+        "preprocessing": "clean_lines"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-moevdrouter-f25-s2",
+      "arm": "moevdrouter",
+      "tier": "baselines",
+      "priority": 20,
+      "adviser_items": "D1",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "supervised",
+        "loss": "focal",
+        "focal_gamma": 1.0,
+        "learning_rate": 1e-05,
+        "batch_size": 32,
+        "preprocessing": "clean_lines"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-moevdrouter-f25-s3",
+      "arm": "moevdrouter",
+      "tier": "baselines",
+      "priority": 20,
+      "adviser_items": "D1",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "supervised",
+        "loss": "focal",
+        "focal_gamma": 1.0,
+        "learning_rate": 1e-05,
+        "batch_size": 32,
+        "preprocessing": "clean_lines"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-moevdrouter-f25-s4",
+      "arm": "moevdrouter",
+      "tier": "baselines",
+      "priority": 20,
+      "adviser_items": "D1",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "supervised",
+        "loss": "focal",
+        "focal_gamma": 1.0,
+        "learning_rate": 1e-05,
+        "batch_size": 32,
+        "preprocessing": "clean_lines"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-moevdrouter-full-s0",
+      "arm": "moevdrouter",
+      "tier": "baselines",
+      "priority": 20,
+      "adviser_items": "D1 (context)",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 1,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "full_supervised",
+        "loss": "focal",
+        "focal_gamma": 1.0,
+        "learning_rate": 1e-05,
+        "batch_size": 32,
+        "preprocessing": "clean_lines",
+        "class_weight_source": "train_set"
+      }
+    },
+    {
+      "run_id": "controlled-llm-llmzero-full-s0",
+      "arm": "llmzero",
+      "tier": "baselines",
+      "priority": 30,
+      "adviser_items": "D3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 1,
+        "seed": 0,
+        "encoder": "llm",
+        "method": "llm",
+        "llm": {
+          "name": "Qwen/Qwen2.5-Coder-7B-Instruct",
+          "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+          "batch_size": 8,
+          "minimum_gpu_gib": 22
+        },
+        "shots": 0,
+        "predict": [
+          "test"
+        ]
+      }
+    },
+    {
+      "run_id": "controlled-llm-llmfew-f05-s0",
+      "arm": "llmfew",
+      "tier": "baselines",
+      "priority": 30,
+      "adviser_items": "D3",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "llm",
+        "method": "llm",
+        "llm": {
+          "name": "Qwen/Qwen2.5-Coder-7B-Instruct",
+          "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+          "batch_size": 8,
+          "minimum_gpu_gib": 22
+        },
+        "shots": 5,
+        "predict": [
+          "test"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sup-f05-s0",
+      "arm": "sup",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-long-f05-s0",
+      "arm": "long",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssl-f05-s0",
+      "arm": "ssl",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [
+        "confirmation-codebert-sup-f05-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-sup-f05-s0"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sup-f05-s1",
+      "arm": "sup",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-long-f05-s1",
+      "arm": "long",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssl-f05-s1",
+      "arm": "ssl",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [
+        "confirmation-codebert-sup-f05-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-sup-f05-s1"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sup-f05-s2",
+      "arm": "sup",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-long-f05-s2",
+      "arm": "long",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssl-f05-s2",
+      "arm": "ssl",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [
+        "confirmation-codebert-sup-f05-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-sup-f05-s2"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sup-f05-s3",
+      "arm": "sup",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-long-f05-s3",
+      "arm": "long",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssl-f05-s3",
+      "arm": "ssl",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [
+        "confirmation-codebert-sup-f05-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-sup-f05-s3"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sup-f05-s4",
+      "arm": "sup",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-long-f05-s4",
+      "arm": "long",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssl-f05-s4",
+      "arm": "ssl",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [
+        "confirmation-codebert-sup-f05-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-sup-f05-s4"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sup-f10-s0",
+      "arm": "sup",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-long-f10-s0",
+      "arm": "long",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssl-f10-s0",
+      "arm": "ssl",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [
+        "confirmation-codebert-sup-f10-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-sup-f10-s0"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sup-f10-s1",
+      "arm": "sup",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-long-f10-s1",
+      "arm": "long",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssl-f10-s1",
+      "arm": "ssl",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [
+        "confirmation-codebert-sup-f10-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-sup-f10-s1"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sup-f10-s2",
+      "arm": "sup",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-long-f10-s2",
+      "arm": "long",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssl-f10-s2",
+      "arm": "ssl",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [
+        "confirmation-codebert-sup-f10-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-sup-f10-s2"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sup-f10-s3",
+      "arm": "sup",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-long-f10-s3",
+      "arm": "long",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssl-f10-s3",
+      "arm": "ssl",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [
+        "confirmation-codebert-sup-f10-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-sup-f10-s3"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sup-f10-s4",
+      "arm": "sup",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-long-f10-s4",
+      "arm": "long",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssl-f10-s4",
+      "arm": "ssl",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [
+        "confirmation-codebert-sup-f10-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-sup-f10-s4"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sup-f25-s0",
+      "arm": "sup",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-long-f25-s0",
+      "arm": "long",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssl-f25-s0",
+      "arm": "ssl",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [
+        "confirmation-codebert-sup-f25-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-sup-f25-s0"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sup-f25-s1",
+      "arm": "sup",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-long-f25-s1",
+      "arm": "long",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssl-f25-s1",
+      "arm": "ssl",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [
+        "confirmation-codebert-sup-f25-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-sup-f25-s1"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sup-f25-s2",
+      "arm": "sup",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-long-f25-s2",
+      "arm": "long",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssl-f25-s2",
+      "arm": "ssl",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [
+        "confirmation-codebert-sup-f25-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-sup-f25-s2"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sup-f25-s3",
+      "arm": "sup",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-long-f25-s3",
+      "arm": "long",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssl-f25-s3",
+      "arm": "ssl",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [
+        "confirmation-codebert-sup-f25-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-sup-f25-s3"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sup-f25-s4",
+      "arm": "sup",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-long-f25-s4",
+      "arm": "long",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssl-f25-s4",
+      "arm": "ssl",
+      "tier": "confirmation",
+      "priority": 10,
+      "adviser_items": "C2",
+      "depends_on": [
+        "confirmation-codebert-sup-f25-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-sup-f25-s4"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-fullsup-full-s0",
+      "arm": "fullsup",
+      "tier": "confirmation",
+      "priority": 20,
+      "adviser_items": "C2 (context)",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 1,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "full_supervised",
+        "class_weight_source": "train_set"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslclass-f05-s0",
+      "arm": "sslclass",
+      "tier": "confirm_sslclass",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-sup-f05-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "confirmation-codebert-sup-f05-s0"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssllong-f05-s0",
+      "arm": "ssllong",
+      "tier": "confirm_ssllong",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-long-f05-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-long-f05-s0"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-suppool-f05-s0",
+      "arm": "suppool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule): teacher with pool predictions",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "predict_nonvulnerable_ratio": 15
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslpool-f05-s0",
+      "arm": "sslpool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-suppool-f05-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "confirmation-codebert-suppool-f05-s0"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslclass-f05-s1",
+      "arm": "sslclass",
+      "tier": "confirm_sslclass",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-sup-f05-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "confirmation-codebert-sup-f05-s1"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssllong-f05-s1",
+      "arm": "ssllong",
+      "tier": "confirm_ssllong",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-long-f05-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-long-f05-s1"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-suppool-f05-s1",
+      "arm": "suppool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule): teacher with pool predictions",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "predict_nonvulnerable_ratio": 15
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslpool-f05-s1",
+      "arm": "sslpool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-suppool-f05-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "confirmation-codebert-suppool-f05-s1"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslclass-f05-s2",
+      "arm": "sslclass",
+      "tier": "confirm_sslclass",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-sup-f05-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "confirmation-codebert-sup-f05-s2"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssllong-f05-s2",
+      "arm": "ssllong",
+      "tier": "confirm_ssllong",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-long-f05-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-long-f05-s2"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-suppool-f05-s2",
+      "arm": "suppool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule): teacher with pool predictions",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "predict_nonvulnerable_ratio": 15
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslpool-f05-s2",
+      "arm": "sslpool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-suppool-f05-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "confirmation-codebert-suppool-f05-s2"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslclass-f05-s3",
+      "arm": "sslclass",
+      "tier": "confirm_sslclass",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-sup-f05-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "confirmation-codebert-sup-f05-s3"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssllong-f05-s3",
+      "arm": "ssllong",
+      "tier": "confirm_ssllong",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-long-f05-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-long-f05-s3"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-suppool-f05-s3",
+      "arm": "suppool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule): teacher with pool predictions",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "predict_nonvulnerable_ratio": 15
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslpool-f05-s3",
+      "arm": "sslpool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-suppool-f05-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "confirmation-codebert-suppool-f05-s3"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslclass-f05-s4",
+      "arm": "sslclass",
+      "tier": "confirm_sslclass",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-sup-f05-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "confirmation-codebert-sup-f05-s4"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssllong-f05-s4",
+      "arm": "ssllong",
+      "tier": "confirm_ssllong",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-long-f05-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-long-f05-s4"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-suppool-f05-s4",
+      "arm": "suppool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule): teacher with pool predictions",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "predict_nonvulnerable_ratio": 15
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslpool-f05-s4",
+      "arm": "sslpool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-suppool-f05-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.05,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "confirmation-codebert-suppool-f05-s4"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslclass-f10-s0",
+      "arm": "sslclass",
+      "tier": "confirm_sslclass",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-sup-f10-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "confirmation-codebert-sup-f10-s0"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssllong-f10-s0",
+      "arm": "ssllong",
+      "tier": "confirm_ssllong",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-long-f10-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-long-f10-s0"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-suppool-f10-s0",
+      "arm": "suppool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule): teacher with pool predictions",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "predict_nonvulnerable_ratio": 15
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslpool-f10-s0",
+      "arm": "sslpool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-suppool-f10-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "confirmation-codebert-suppool-f10-s0"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslclass-f10-s1",
+      "arm": "sslclass",
+      "tier": "confirm_sslclass",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-sup-f10-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "confirmation-codebert-sup-f10-s1"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssllong-f10-s1",
+      "arm": "ssllong",
+      "tier": "confirm_ssllong",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-long-f10-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-long-f10-s1"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-suppool-f10-s1",
+      "arm": "suppool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule): teacher with pool predictions",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "predict_nonvulnerable_ratio": 15
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslpool-f10-s1",
+      "arm": "sslpool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-suppool-f10-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "confirmation-codebert-suppool-f10-s1"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslclass-f10-s2",
+      "arm": "sslclass",
+      "tier": "confirm_sslclass",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-sup-f10-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "confirmation-codebert-sup-f10-s2"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssllong-f10-s2",
+      "arm": "ssllong",
+      "tier": "confirm_ssllong",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-long-f10-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-long-f10-s2"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-suppool-f10-s2",
+      "arm": "suppool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule): teacher with pool predictions",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "predict_nonvulnerable_ratio": 15
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslpool-f10-s2",
+      "arm": "sslpool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-suppool-f10-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "confirmation-codebert-suppool-f10-s2"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslclass-f10-s3",
+      "arm": "sslclass",
+      "tier": "confirm_sslclass",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-sup-f10-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "confirmation-codebert-sup-f10-s3"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssllong-f10-s3",
+      "arm": "ssllong",
+      "tier": "confirm_ssllong",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-long-f10-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-long-f10-s3"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-suppool-f10-s3",
+      "arm": "suppool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule): teacher with pool predictions",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "predict_nonvulnerable_ratio": 15
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslpool-f10-s3",
+      "arm": "sslpool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-suppool-f10-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "confirmation-codebert-suppool-f10-s3"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslclass-f10-s4",
+      "arm": "sslclass",
+      "tier": "confirm_sslclass",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-sup-f10-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "confirmation-codebert-sup-f10-s4"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssllong-f10-s4",
+      "arm": "ssllong",
+      "tier": "confirm_ssllong",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-long-f10-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-long-f10-s4"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-suppool-f10-s4",
+      "arm": "suppool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule): teacher with pool predictions",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "predict_nonvulnerable_ratio": 15
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslpool-f10-s4",
+      "arm": "sslpool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-suppool-f10-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.1,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "confirmation-codebert-suppool-f10-s4"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslclass-f25-s0",
+      "arm": "sslclass",
+      "tier": "confirm_sslclass",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-sup-f25-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "confirmation-codebert-sup-f25-s0"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssllong-f25-s0",
+      "arm": "ssllong",
+      "tier": "confirm_ssllong",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-long-f25-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-long-f25-s0"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-suppool-f25-s0",
+      "arm": "suppool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule): teacher with pool predictions",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "predict_nonvulnerable_ratio": 15
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslpool-f25-s0",
+      "arm": "sslpool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-suppool-f25-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "confirmation-codebert-suppool-f25-s0"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslclass-f25-s1",
+      "arm": "sslclass",
+      "tier": "confirm_sslclass",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-sup-f25-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "confirmation-codebert-sup-f25-s1"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssllong-f25-s1",
+      "arm": "ssllong",
+      "tier": "confirm_ssllong",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-long-f25-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-long-f25-s1"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-suppool-f25-s1",
+      "arm": "suppool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule): teacher with pool predictions",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "predict_nonvulnerable_ratio": 15
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslpool-f25-s1",
+      "arm": "sslpool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-suppool-f25-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "confirmation-codebert-suppool-f25-s1"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslclass-f25-s2",
+      "arm": "sslclass",
+      "tier": "confirm_sslclass",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-sup-f25-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "confirmation-codebert-sup-f25-s2"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssllong-f25-s2",
+      "arm": "ssllong",
+      "tier": "confirm_ssllong",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-long-f25-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-long-f25-s2"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-suppool-f25-s2",
+      "arm": "suppool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule): teacher with pool predictions",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "predict_nonvulnerable_ratio": 15
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslpool-f25-s2",
+      "arm": "sslpool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-suppool-f25-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "confirmation-codebert-suppool-f25-s2"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslclass-f25-s3",
+      "arm": "sslclass",
+      "tier": "confirm_sslclass",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-sup-f25-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "confirmation-codebert-sup-f25-s3"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssllong-f25-s3",
+      "arm": "ssllong",
+      "tier": "confirm_ssllong",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-long-f25-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-long-f25-s3"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-suppool-f25-s3",
+      "arm": "suppool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule): teacher with pool predictions",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "predict_nonvulnerable_ratio": 15
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslpool-f25-s3",
+      "arm": "sslpool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-suppool-f25-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "confirmation-codebert-suppool-f25-s3"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslclass-f25-s4",
+      "arm": "sslclass",
+      "tier": "confirm_sslclass",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-sup-f25-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "selector": {
+          "name": "class_quota",
+          "fraction": 0.2,
+          "alpha": 0.3333333333333333
+        },
+        "teacher": "confirmation-codebert-sup-f25-s4"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-ssllong-f25-s4",
+      "arm": "ssllong",
+      "tier": "confirm_ssllong",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-long-f25-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "confirmation-codebert-long-f25-s4"
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-suppool-f25-s4",
+      "arm": "suppool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule): teacher with pool predictions",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ],
+        "predict_nonvulnerable_ratio": 15
+      }
+    },
+    {
+      "run_id": "confirmation-codebert-sslpool-f25-s4",
+      "arm": "sslpool",
+      "tier": "confirm_sslpool",
+      "priority": 10,
+      "adviser_items": "C2 (improved SSL, chosen by validation rule)",
+      "depends_on": [
+        "confirmation-codebert-suppool-f25-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "confirmation",
+        "label_fraction": 0.25,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "nonvulnerable_ratio": 15,
+        "teacher": "confirmation-codebert-suppool-f25-s4"
+      }
+    },
+    {
+      "run_id": "single_label-codebert-sup-f05-s0",
+      "arm": "sup",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-long-f05-s0",
+      "arm": "long",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-ssl-f05-s0",
+      "arm": "ssl",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [
+        "single_label-codebert-sup-f05-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "single_label-codebert-sup-f05-s0"
+      }
+    },
+    {
+      "run_id": "single_label-codebert-sup-f05-s1",
+      "arm": "sup",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.05,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-long-f05-s1",
+      "arm": "long",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.05,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-ssl-f05-s1",
+      "arm": "ssl",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [
+        "single_label-codebert-sup-f05-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.05,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "single_label-codebert-sup-f05-s1"
+      }
+    },
+    {
+      "run_id": "single_label-codebert-sup-f05-s2",
+      "arm": "sup",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.05,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-long-f05-s2",
+      "arm": "long",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.05,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-ssl-f05-s2",
+      "arm": "ssl",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [
+        "single_label-codebert-sup-f05-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.05,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "single_label-codebert-sup-f05-s2"
+      }
+    },
+    {
+      "run_id": "single_label-codebert-sup-f05-s3",
+      "arm": "sup",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.05,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-long-f05-s3",
+      "arm": "long",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.05,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-ssl-f05-s3",
+      "arm": "ssl",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [
+        "single_label-codebert-sup-f05-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.05,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "single_label-codebert-sup-f05-s3"
+      }
+    },
+    {
+      "run_id": "single_label-codebert-sup-f05-s4",
+      "arm": "sup",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.05,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-long-f05-s4",
+      "arm": "long",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.05,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-ssl-f05-s4",
+      "arm": "ssl",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [
+        "single_label-codebert-sup-f05-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.05,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "single_label-codebert-sup-f05-s4"
+      }
+    },
+    {
+      "run_id": "single_label-codebert-sup-f10-s0",
+      "arm": "sup",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.1,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-long-f10-s0",
+      "arm": "long",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.1,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-ssl-f10-s0",
+      "arm": "ssl",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [
+        "single_label-codebert-sup-f10-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.1,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "single_label-codebert-sup-f10-s0"
+      }
+    },
+    {
+      "run_id": "single_label-codebert-sup-f10-s1",
+      "arm": "sup",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.1,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-long-f10-s1",
+      "arm": "long",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.1,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-ssl-f10-s1",
+      "arm": "ssl",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [
+        "single_label-codebert-sup-f10-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.1,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "single_label-codebert-sup-f10-s1"
+      }
+    },
+    {
+      "run_id": "single_label-codebert-sup-f10-s2",
+      "arm": "sup",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.1,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-long-f10-s2",
+      "arm": "long",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.1,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-ssl-f10-s2",
+      "arm": "ssl",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [
+        "single_label-codebert-sup-f10-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.1,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "single_label-codebert-sup-f10-s2"
+      }
+    },
+    {
+      "run_id": "single_label-codebert-sup-f10-s3",
+      "arm": "sup",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.1,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-long-f10-s3",
+      "arm": "long",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.1,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-ssl-f10-s3",
+      "arm": "ssl",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [
+        "single_label-codebert-sup-f10-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.1,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "single_label-codebert-sup-f10-s3"
+      }
+    },
+    {
+      "run_id": "single_label-codebert-sup-f10-s4",
+      "arm": "sup",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.1,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-long-f10-s4",
+      "arm": "long",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.1,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-ssl-f10-s4",
+      "arm": "ssl",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [
+        "single_label-codebert-sup-f10-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.1,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "single_label-codebert-sup-f10-s4"
+      }
+    },
+    {
+      "run_id": "single_label-codebert-sup-f25-s0",
+      "arm": "sup",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.25,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-long-f25-s0",
+      "arm": "long",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.25,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-ssl-f25-s0",
+      "arm": "ssl",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [
+        "single_label-codebert-sup-f25-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.25,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "single_label-codebert-sup-f25-s0"
+      }
+    },
+    {
+      "run_id": "single_label-codebert-sup-f25-s1",
+      "arm": "sup",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.25,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-long-f25-s1",
+      "arm": "long",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.25,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-ssl-f25-s1",
+      "arm": "ssl",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [
+        "single_label-codebert-sup-f25-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.25,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "single_label-codebert-sup-f25-s1"
+      }
+    },
+    {
+      "run_id": "single_label-codebert-sup-f25-s2",
+      "arm": "sup",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.25,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-long-f25-s2",
+      "arm": "long",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.25,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-ssl-f25-s2",
+      "arm": "ssl",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [
+        "single_label-codebert-sup-f25-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.25,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "single_label-codebert-sup-f25-s2"
+      }
+    },
+    {
+      "run_id": "single_label-codebert-sup-f25-s3",
+      "arm": "sup",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.25,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-long-f25-s3",
+      "arm": "long",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.25,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-ssl-f25-s3",
+      "arm": "ssl",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [
+        "single_label-codebert-sup-f25-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.25,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "single_label-codebert-sup-f25-s3"
+      }
+    },
+    {
+      "run_id": "single_label-codebert-sup-f25-s4",
+      "arm": "sup",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.25,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "supervised",
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-long-f25-s4",
+      "arm": "long",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.25,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "long_supervised",
+        "evaluations": 10,
+        "predict": [
+          "val",
+          "test",
+          "external",
+          "unlabeled"
+        ]
+      }
+    },
+    {
+      "run_id": "single_label-codebert-ssl-f25-s4",
+      "arm": "ssl",
+      "tier": "labels",
+      "priority": 10,
+      "adviser_items": "E5",
+      "depends_on": [
+        "single_label-codebert-sup-f25-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "single_label",
+        "label_fraction": 0.25,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher": "single_label-codebert-sup-f25-s4"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslreweight-f05-s0",
+      "arm": "sslreweight",
+      "tier": "optional",
+      "priority": 20,
+      "adviser_items": "B1 (ablation: class weights from labeled plus pseudo labels)",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "class_weight_source": "train_set",
+        "teacher": "controlled-codebert-sup-f05-s0"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslbudgetteacher-f05-s0",
+      "arm": "sslbudgetteacher",
+      "tier": "optional",
+      "priority": 30,
+      "adviser_items": "C3 (SSL teacher chosen with the small validation set)",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher_checkpoint": "budget",
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f05-s0"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslreweight-f05-s1",
+      "arm": "sslreweight",
+      "tier": "optional",
+      "priority": 20,
+      "adviser_items": "B1 (ablation: class weights from labeled plus pseudo labels)",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "class_weight_source": "train_set",
+        "teacher": "controlled-codebert-sup-f05-s1"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslbudgetteacher-f05-s1",
+      "arm": "sslbudgetteacher",
+      "tier": "optional",
+      "priority": 30,
+      "adviser_items": "C3 (SSL teacher chosen with the small validation set)",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher_checkpoint": "budget",
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f05-s1"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslreweight-f05-s2",
+      "arm": "sslreweight",
+      "tier": "optional",
+      "priority": 20,
+      "adviser_items": "B1 (ablation: class weights from labeled plus pseudo labels)",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "class_weight_source": "train_set",
+        "teacher": "controlled-codebert-sup-f05-s2"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslbudgetteacher-f05-s2",
+      "arm": "sslbudgetteacher",
+      "tier": "optional",
+      "priority": 30,
+      "adviser_items": "C3 (SSL teacher chosen with the small validation set)",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher_checkpoint": "budget",
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f05-s2"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslreweight-f05-s3",
+      "arm": "sslreweight",
+      "tier": "optional",
+      "priority": 20,
+      "adviser_items": "B1 (ablation: class weights from labeled plus pseudo labels)",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "class_weight_source": "train_set",
+        "teacher": "controlled-codebert-sup-f05-s3"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslbudgetteacher-f05-s3",
+      "arm": "sslbudgetteacher",
+      "tier": "optional",
+      "priority": 30,
+      "adviser_items": "C3 (SSL teacher chosen with the small validation set)",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher_checkpoint": "budget",
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f05-s3"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslreweight-f05-s4",
+      "arm": "sslreweight",
+      "tier": "optional",
+      "priority": 20,
+      "adviser_items": "B1 (ablation: class weights from labeled plus pseudo labels)",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "class_weight_source": "train_set",
+        "teacher": "controlled-codebert-sup-f05-s4"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslbudgetteacher-f05-s4",
+      "arm": "sslbudgetteacher",
+      "tier": "optional",
+      "priority": 30,
+      "adviser_items": "C3 (SSL teacher chosen with the small validation set)",
+      "depends_on": [
+        "controlled-codebert-sup-f05-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.05,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher_checkpoint": "budget",
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f05-s4"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslreweight-f10-s0",
+      "arm": "sslreweight",
+      "tier": "optional",
+      "priority": 20,
+      "adviser_items": "B1 (ablation: class weights from labeled plus pseudo labels)",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "class_weight_source": "train_set",
+        "teacher": "controlled-codebert-sup-f10-s0"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslbudgetteacher-f10-s0",
+      "arm": "sslbudgetteacher",
+      "tier": "optional",
+      "priority": 30,
+      "adviser_items": "C3 (SSL teacher chosen with the small validation set)",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher_checkpoint": "budget",
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f10-s0"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslreweight-f10-s1",
+      "arm": "sslreweight",
+      "tier": "optional",
+      "priority": 20,
+      "adviser_items": "B1 (ablation: class weights from labeled plus pseudo labels)",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "class_weight_source": "train_set",
+        "teacher": "controlled-codebert-sup-f10-s1"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslbudgetteacher-f10-s1",
+      "arm": "sslbudgetteacher",
+      "tier": "optional",
+      "priority": 30,
+      "adviser_items": "C3 (SSL teacher chosen with the small validation set)",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher_checkpoint": "budget",
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f10-s1"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslreweight-f10-s2",
+      "arm": "sslreweight",
+      "tier": "optional",
+      "priority": 20,
+      "adviser_items": "B1 (ablation: class weights from labeled plus pseudo labels)",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "class_weight_source": "train_set",
+        "teacher": "controlled-codebert-sup-f10-s2"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslbudgetteacher-f10-s2",
+      "arm": "sslbudgetteacher",
+      "tier": "optional",
+      "priority": 30,
+      "adviser_items": "C3 (SSL teacher chosen with the small validation set)",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher_checkpoint": "budget",
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f10-s2"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslreweight-f10-s3",
+      "arm": "sslreweight",
+      "tier": "optional",
+      "priority": 20,
+      "adviser_items": "B1 (ablation: class weights from labeled plus pseudo labels)",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "class_weight_source": "train_set",
+        "teacher": "controlled-codebert-sup-f10-s3"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslbudgetteacher-f10-s3",
+      "arm": "sslbudgetteacher",
+      "tier": "optional",
+      "priority": 30,
+      "adviser_items": "C3 (SSL teacher chosen with the small validation set)",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher_checkpoint": "budget",
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f10-s3"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslreweight-f10-s4",
+      "arm": "sslreweight",
+      "tier": "optional",
+      "priority": 20,
+      "adviser_items": "B1 (ablation: class weights from labeled plus pseudo labels)",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "class_weight_source": "train_set",
+        "teacher": "controlled-codebert-sup-f10-s4"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslbudgetteacher-f10-s4",
+      "arm": "sslbudgetteacher",
+      "tier": "optional",
+      "priority": 30,
+      "adviser_items": "C3 (SSL teacher chosen with the small validation set)",
+      "depends_on": [
+        "controlled-codebert-sup-f10-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.1,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher_checkpoint": "budget",
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f10-s4"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslreweight-f25-s0",
+      "arm": "sslreweight",
+      "tier": "optional",
+      "priority": 20,
+      "adviser_items": "B1 (ablation: class weights from labeled plus pseudo labels)",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "class_weight_source": "train_set",
+        "teacher": "controlled-codebert-sup-f25-s0"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslbudgetteacher-f25-s0",
+      "arm": "sslbudgetteacher",
+      "tier": "optional",
+      "priority": 30,
+      "adviser_items": "C3 (SSL teacher chosen with the small validation set)",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s0"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 0,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher_checkpoint": "budget",
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f25-s0"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslreweight-f25-s1",
+      "arm": "sslreweight",
+      "tier": "optional",
+      "priority": 20,
+      "adviser_items": "B1 (ablation: class weights from labeled plus pseudo labels)",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "class_weight_source": "train_set",
+        "teacher": "controlled-codebert-sup-f25-s1"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslbudgetteacher-f25-s1",
+      "arm": "sslbudgetteacher",
+      "tier": "optional",
+      "priority": 30,
+      "adviser_items": "C3 (SSL teacher chosen with the small validation set)",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s1"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 1,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher_checkpoint": "budget",
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f25-s1"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslreweight-f25-s2",
+      "arm": "sslreweight",
+      "tier": "optional",
+      "priority": 20,
+      "adviser_items": "B1 (ablation: class weights from labeled plus pseudo labels)",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "class_weight_source": "train_set",
+        "teacher": "controlled-codebert-sup-f25-s2"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslbudgetteacher-f25-s2",
+      "arm": "sslbudgetteacher",
+      "tier": "optional",
+      "priority": 30,
+      "adviser_items": "C3 (SSL teacher chosen with the small validation set)",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s2"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 2,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher_checkpoint": "budget",
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f25-s2"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslreweight-f25-s3",
+      "arm": "sslreweight",
+      "tier": "optional",
+      "priority": 20,
+      "adviser_items": "B1 (ablation: class weights from labeled plus pseudo labels)",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "class_weight_source": "train_set",
+        "teacher": "controlled-codebert-sup-f25-s3"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslbudgetteacher-f25-s3",
+      "arm": "sslbudgetteacher",
+      "tier": "optional",
+      "priority": 30,
+      "adviser_items": "C3 (SSL teacher chosen with the small validation set)",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s3"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 3,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher_checkpoint": "budget",
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f25-s3"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslreweight-f25-s4",
+      "arm": "sslreweight",
+      "tier": "optional",
+      "priority": 20,
+      "adviser_items": "B1 (ablation: class weights from labeled plus pseudo labels)",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "class_weight_source": "train_set",
+        "teacher": "controlled-codebert-sup-f25-s4"
+      }
+    },
+    {
+      "run_id": "controlled-codebert-sslbudgetteacher-f25-s4",
+      "arm": "sslbudgetteacher",
+      "tier": "optional",
+      "priority": 30,
+      "adviser_items": "C3 (SSL teacher chosen with the small validation set)",
+      "depends_on": [
+        "controlled-codebert-sup-f25-s4"
+      ],
+      "note": "",
+      "config": {
+        "protocol": "controlled",
+        "label_fraction": 0.25,
+        "seed": 4,
+        "encoder": "codebert",
+        "method": "ssl",
+        "evaluations": 10,
+        "teacher_checkpoint": "budget",
+        "validation_budget_checkpoint": true,
+        "teacher": "controlled-codebert-sup-f25-s4"
+      }
+    }
+  ]
+}

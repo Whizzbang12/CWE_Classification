@@ -1,0 +1,25 @@
+quantity,value
+raw rows,330492
+vulnerable rows,18945
+"vulnerable, with code and a CWE",16109
+after dropping classes with 1 function,16098
+projects,739
+commits,6566
+CWE classes,139
+classes in training projects,129
+kept classes (at least 10 training functions),82
+rare classes (10 to 49),47
+common classes (50 or more),35
+functions in kept classes,15597
+train functions,11484
+val functions,1689
+test functions,2424
+train projects,509
+val projects,107
+test projects,108
+train commits,4620
+val commits,625
+test commits,1105
+train classes,82
+val classes,55
+test classes,65

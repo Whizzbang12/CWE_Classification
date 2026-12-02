@@ -1,0 +1,4 @@
+splits,shared_raw_project_names,shared_normalized_project_names,shared_commits,identical_normalized_codes,near_pairs_0.80
+train and val,0,1,0,0,99
+train and test,0,2,0,0,7
+val and test,0,0,0,0,0

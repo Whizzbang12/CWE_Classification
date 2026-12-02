@@ -1,0 +1,5 @@
+split in seed 1060,test,train,val
+not in original,6,181,15
+test,156,1989,237
+train,948,9919,555
+val,206,1261,219

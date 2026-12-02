@@ -1,0 +1,9 @@
+step,removed,remaining
+all non-vulnerable rows,0,311547
+"empty code, missing project or missing commit identifier",15,311532
+project not only in training,78491,233041
+commit also in a validation or test project,0,233041
+same normalized code as a vulnerable function,749,232292
+same normalized code as an external evaluation function,532,231760
+identical normalized code already in the pool,2018,229742
+"near duplicate (0.80) of a validation, test or external evaluation function",2410,227332
